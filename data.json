@@ -1,120 +1,102 @@
 {
   "breaches": [
     {
-      "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "tldr": "A cyberattack on pCloud Password Manager exposed user email addresses and led to suspicious login attempts. Users reported unauthorized access to their accounts, some despite having 2FA enabled.",
+      "action": "Users should immediately reset their pCloud passwords, verify 2FA settings, and monitor all associated online accounts for suspicious activity. Organizations using pCloud should assess potential user exposure.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
+      "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "source": "The Hacker News"
     },
     {
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "tldr": "The College Board confirmed a data breach after students reported unexpected password changes. Attackers gained access to account registration and financial aid application systems, potentially exposing sensitive information.",
+      "action": "Individuals with College Board accounts must immediately reset their passwords and enable two-factor authentication. Monitor credit reports and financial accounts for any suspicious activity.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "source": "The Hacker News"
+      "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "source": "BleepingComputer"
     },
     {
       "title": "New Boston Scientific data breach exposes personal, medical info",
-      "tldr": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Medical technology company Boston Scientific is notifying individuals impacted by a recent cyberattack that resulted in the exposure of personal and medical information. The breach affects an unspecified number of individuals.",
+      "action": "Individuals who receive notice from Boston Scientific should closely monitor their credit reports and medical statements for fraudulent activity. Organizations should review third-party vendor security protocols.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
       "source": "BleepingComputer"
     },
     {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "tldr": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
+      "tldr": "1Password, a prominent password manager, has experienced a data breach that reportedly exposed customer data and internal source code. This incident poses a critical security risk for user credentials and internal systems.",
+      "action": "All 1Password users should immediately reset their master passwords and review their security logs for suspicious activity. Organizations using 1Password should assess the impact on their secrets management practices and employee credentials.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+      "source": "SecurityWeek"
     }
   ],
-  "ransomware": [
-    {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
-      "cve_ids": [],
-      "source_url": "",
-      "source": "System"
-    }
-  ],
+  "ransomware": [],
   "vulns": [
     {
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
+      "tldr": "An unpatched zero-day vulnerability in the Cacti network monitoring platform allows for Remote Code Execution (RCE) with just four HTTP requests, even through guest access. This critical flaw has a public proof-of-concept (PoC) available.",
+      "action": "Immediately apply any available patches or vendor-provided mitigation steps for Cacti. If no patch is available, restrict all public and guest access to Cacti instances until a fix is deployed. Monitor Cacti servers for unusual activity.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
+      "source_url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "active_exploitation": true,
+      "affected_versions": "All unpatched versions of Cacti, especially those configured with guest access.",
+      "how_to_determine_impact": "Identify all Cacti installations within your environment. Check current version numbers and verify if any patches have been applied. Confirm if guest access is enabled for any Cacti instance and review access logs for suspicious activity or exploitation attempts.",
+      "tanium_query_hint": "Get Installed Applications with Name contains 'Cacti'. Get Running Processes with Command Line contains 'cacti'. Check configuration files for 'guest' user settings or enabled external access parameters.",
+      "rapid7_query_hint": "Search for 'Cacti' vulnerabilities, specifically related to RCE. Use an authenticated scan to verify Cacti version numbers. Query InsightAgent logs for network connections to Cacti instances from untrusted sources or unusual process activity on Cacti servers.",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical (Estimated - unauthenticated RCE zero-day with public PoC)"
     },
     {
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Drupal warns of new site takeover flaw exploited in attacks",
+      "tldr": "The Drupal security team has issued a warning about a new critical access bypass flaw that attackers are actively exploiting to breach and hijack unpatched websites. This vulnerability allows for unauthorized site takeover.",
+      "action": "Immediately update all Drupal installations to the latest patched version to address this critical vulnerability. Review Drupal access logs and web server logs for suspicious activity, unauthorized administrative access, or indicators of compromise.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "source_url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Unpatched Drupal websites. Specific vulnerable versions should be referenced in official Drupal security advisories.",
+      "how_to_determine_impact": "Identify all Drupal installations across your infrastructure. Check the installed Drupal version and patch level against vendor advisories. Review website logs for any unusual administrative access, unauthorized content modifications, or suspicious HTTP requests indicative of exploitation.",
+      "tanium_query_hint": "Get Installed Applications with Name contains 'Drupal'. Get File Content of 'core/CHANGELOG.txt' (or similar version indicator file) to determine specific patch level. Scan web server access logs for known exploitation patterns targeting access bypass flaws.",
+      "rapid7_query_hint": "Search for 'Drupal' vulnerabilities, specifically related to access bypass or site takeover flaws. Use authenticated web application scans to identify vulnerable Drupal versions. Query InsightAgent logs for unexpected file modifications, process execution, or user activity on Drupal web servers.",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical (Estimated - actively exploited site takeover flaw)"
     },
     {
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "tldr": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them up, and presents a picture of a program that is,",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
+      "tldr": "A critical vulnerability in Juniper Session Smart Conductor is currently being actively exploited in attacks. This flaw could allow unauthorized access or control over network infrastructure managed by the Conductor.",
+      "action": "Immediately apply all available patches from Juniper for Session Smart Conductor. Monitor network traffic and system logs of Juniper Session Smart Conductor instances for indicators of compromise, unauthorized access, or unusual configuration changes.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "source_url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "Juniper Session Smart Conductor. Refer to Juniper's official security advisories for specific vulnerable versions and patch information.",
+      "how_to_determine_impact": "Identify all Juniper Session Smart Conductor instances deployed within your network. Check the software version against Juniper's latest security advisories. Review system and network logs for any unauthorized access attempts, suspicious commands executed, or unusual administrative activity.",
+      "tanium_query_hint": "Get Installed Applications with Name contains 'Juniper Session Smart Conductor'. Get File Version of relevant Juniper binaries. Check system logs for unauthorized access patterns or unexpected process creations.",
+      "rapid7_query_hint": "Search for 'Juniper Session Smart Conductor' vulnerabilities in InsightVM. Perform authenticated scans to verify patch levels. Query InsightAgent logs for unusual process activity or network connections originating from or targeting Juniper Session Smart Conductor devices.",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical (Estimated - critical flaw actively exploited)"
     },
     {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+      "tldr": "Multiple zero-day vulnerabilities in Mitel MiCollab are being actively exploited in suspected AI-assisted attacks. These critical flaws could lead to remote compromise of voice and communication systems.",
+      "action": "Apply all available patches and security updates for Mitel MiCollab immediately. Implement strict network segmentation for MiCollab systems and enhance monitoring for unusual traffic patterns, unauthorized access attempts, or process anomalies.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "source_url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "Mitel MiCollab. Refer to Mitel's official security advisories for specific vulnerable versions and patch information.",
+      "how_to_determine_impact": "Identify all Mitel MiCollab deployments within your organization. Check current software versions and apply all recommended patch levels. Review system and network logs for any signs of compromise, such as unusual process execution, unauthorized access attempts, or C2 communication patterns.",
+      "tanium_query_hint": "Get Installed Applications with Name contains 'Mitel MiCollab'. Get File Version of relevant Mitel binaries. Check network connections for outbound activity to unknown destinations from MiCollab servers or unusual inbound connections.",
+      "rapid7_query_hint": "Search for 'Mitel MiCollab' vulnerabilities in InsightVM. Perform authenticated scans to verify patch levels. Query InsightAgent for unusual process activity or network connections on MiCollab servers, looking for signs of exploitation and AI-assisted attack patterns.",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical (Estimated - multiple zero-days exploited in AI-assisted attacks)"
     }
   ],
-  "insurance": [
-    {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
-      "cve_ids": [],
-      "source_url": "",
-      "source": "System"
-    }
-  ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -32953,6 +32935,33 @@
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
         "category": "vulns"
+      },
+      {
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "tldr": "A cyberattack on pCloud Password Manager exposed user email addresses and led to suspicious login attempts. Users reported unauthorized access to their accounts, some despite having 2FA enabled.",
+        "action": "Users should immediately reset their pCloud passwords, verify 2FA settings, and monitor all associated online accounts for suspicious activity. Organizations using pCloud should assess potential user exposure.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "College Board confirms data breach after unauthorized password changes",
+        "tldr": "The College Board confirmed a data breach after students reported unexpected password changes. Attackers gained access to account registration and financial aid application systems, potentially exposing sensitive information.",
+        "action": "Individuals with College Board accounts must immediately reset their passwords and enable two-factor authentication. Monitor credit reports and financial accounts for any suspicious activity.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "1Password Breach Exposes Customer Data, Internal Source Code",
+        "tldr": "1Password, a prominent password manager, has experienced a data breach that reportedly exposed customer data and internal source code. This incident poses a critical security risk for user credentials and internal systems.",
+        "action": "All 1Password users should immediately reset their master passwords and review their security logs for suspicious activity. Organizations using 1Password should assess the impact on their secrets management practices and employee credentials.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+        "source": "SecurityWeek",
+        "category": "breaches"
       }
     ]
   }
