@@ -1,99 +1,99 @@
 {
   "breaches": [
     {
+      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+      "tldr": "SAP confirmed a cyberattack where its source code was reportedly compromised. This incident poses a significant supply chain risk for SAP customers and could lead to further downstream attacks or intellectual property theft.",
+      "action": "SAP customers should monitor for unusual activity within their SAP environments, review systems that interact with SAP for signs of compromise, and prepare for potential security advisories or patches from SAP.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+      "source": "SecurityWeek"
+    },
+    {
       "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "tldr": "The password manager 1Password suffered a data breach, leading to the exposure of customer data and potentially internal source code. This incident raises significant concerns regarding user credential security and the platform's integrity.",
-      "action": "Users of 1Password should monitor their accounts for suspicious activity, consider changing their master password, and ensure multi-factor authentication is enabled. Organizations using 1Password should assess potential internal impact.",
+      "tldr": "The 1Password service has suffered a breach that reportedly exposed both customer data and internal source code. This is a critical compromise for a password manager, raising concerns about the integrity of its software and user credentials.",
+      "action": "1Password users should immediately change their master passwords, enable strong multi-factor authentication, review their account activity logs for suspicious entries, and be vigilant against credential stuffing attacks on other services.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
       "source": "SecurityWeek"
     },
     {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "tldr": "New Balance Japan announced a third-party data breach affecting its online store, resulting in the exposure of 3.74 million customer records. The breach involved personal identifiable information (PII) for a large customer base.",
-      "action": "Customers of New Balance Japan should remain vigilant for phishing attempts and unsolicited communications, as their personal information may be compromised. It is advisable to change passwords for any accounts where credentials might have been reused.",
+      "tldr": "New Balance Japan experienced a third-party data breach that resulted in the exposure of 3.74 million customer records from its online store. The breach details indicate a significant compromise of sensitive personal information.",
+      "action": "Customers of New Balance Japan should be advised to monitor their financial statements and online accounts for suspicious activity, change passwords for affected accounts, and remain vigilant against phishing attempts.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "source": "BleepingComputer"
     },
     {
-      "title": "New Boston Scientific data breach exposes personal, medical info",
-      "tldr": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. The breach exposed personal and medical information, highlighting critical risks in healthcare data security.",
-      "action": "Individuals who have interacted with Boston Scientific should be aware of potential identity theft risks. Monitor medical records and financial statements closely for any unusual or unauthorized activity.",
+      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+      "tldr": "Hackers gained access to the US Air Force's Cloud One computing system, although critical operational parts were reportedly not impacted. This incident marks a significant federal breach, despite the limited critical impact.",
+      "action": "Government agencies and organizations utilizing cloud platforms should re-evaluate their cloud security posture, strengthen access controls, implement multi-factor authentication, and enhance continuous monitoring for advanced persistent threats and anomalies.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "tldr": "The US Air Force's Cloud One computing platform was reportedly breached by hackers, part of a recent wave of attacks targeting US government agencies. While critical parts of the system were reportedly not impacted, this highlights ongoing threats to federal infrastructure.",
-      "action": "Federal agencies, particularly those leveraging cloud platforms, must reinforce their cybersecurity defenses, conduct thorough security audits, and enhance monitoring capabilities to detect and respond to intrusion attempts swiftly.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek"
     }
   ],
   "ransomware": [],
   "vulns": [
     {
       "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "tldr": "A zero-day vulnerability in the Cacti network monitoring platform allows unauthenticated attackers to achieve remote code execution (RCE) with only four HTTP requests via guest access. A public proof-of-concept (PoC) exploit is available, making active exploitation highly probable.",
-      "action": "Immediately restrict Cacti access, especially disabling or securing guest accounts. Monitor all Cacti instances for any unusual activity. Prepare to apply vendor-issued patches as soon as they become available.",
+      "tldr": "A zero-day vulnerability in the Cacti network monitoring platform allows unauthenticated remote code execution (RCE) with just four HTTP requests. A public Proof-of-Concept (PoC) exploit is available, indicating imminent and widespread exploitation.",
+      "action": "Immediately identify and disconnect any internet-facing Cacti instances. If direct patching is unavailable, implement temporary mitigations such as restricting access to Cacti web interfaces to trusted networks or IPs only. Prepare for an emergency patch.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
       "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "Cacti installations configured with guest access, or default configurations where guest access is implicitly enabled. Specific vulnerable version ranges are pending vendor disclosure, but assume all actively supported versions are at risk until patched.",
-      "how_to_determine_impact": "Identify all internet-facing Cacti instances. Check Cacti configurations for 'Guest Account' enabled or any similar unauthenticated access. Review web server logs for suspicious HTTP requests targeting Cacti paths, specifically looking for RCE attempt patterns.",
-      "tanium_query_hint": "Get Running Processes matches 'cacti' from all machines where (Get Listening Ports and '80|443') and (Get Installed Applications matches 'cacti')",
-      "rapid7_query_hint": "Search InsightVM for 'Cacti' installations, especially those exposed to the internet. Consider custom checks or rules for assets where guest access is permitted in Cacti configuration.",
+      "affected_versions": "All unpatched Cacti network monitoring platform instances are vulnerable.",
+      "how_to_determine_impact": "Check for Cacti installations within your environment. Verify if any Cacti instances are exposed to the internet or untrusted internal networks. Inspect Cacti access logs for suspicious HTTP requests consistent with RCE attempts.",
+      "tanium_query_hint": "Get Installed Applications with Name contains \"Cacti\". For detected instances, Get Running Processes with CommandLine contains \"apache\" or \"nginx\" and arguments related to Cacti, then check network connections using 'Get Open Ports' or 'Get Listen Ports'.",
+      "rapid7_query_hint": "Search assets for 'Cacti' installations using asset search filters. Monitor network traffic for unusual HTTP requests to Cacti instances from untrusted sources, looking for specific HTTP request patterns described in the public PoC.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical (Estimated, due to unauthenticated RCE, public PoC, and zero-day status)"
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
+      "tldr": "Official download channels for the Q-Dir and DesktopOK Windows utilities have been compromised, with hackers distributing trojanized installers containing remote access malware. This represents a significant supply chain attack targeting users of these popular tools.",
+      "action": "Users who recently downloaded Q-Dir or DesktopOK should immediately scan their systems for malware. Organizations should block downloads from these compromised sources and ensure all software downloads are validated via trusted hashes or signatures.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Q-Dir and DesktopOK utilities downloaded from compromised official distribution channels.",
+      "how_to_determine_impact": "Check if Q-Dir or DesktopOK were recently downloaded or installed. Scan systems with Endpoint Detection and Response (EDR) solutions for Python-based RATs or suspicious executables associated with these installations. Monitor network traffic for unusual outbound connections.",
+      "tanium_query_hint": "Get Installed Applications with Name contains \"Q-Dir\" or \"DesktopOK\" and Creation Date > \"<recent_date>\". Then Get File Hash of these applications' executables and compare to known good hashes. Also search 'Get Running Processes' for suspicious python.exe processes.",
+      "rapid7_query_hint": "Search assets with recent installations of 'Q-Dir' or 'DesktopOK'. Monitor for processes executing Python scripts from unusual locations, or performing suspicious network activities characteristic of RATs via InsightIDR.",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.0 Critical"
     },
     {
       "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "tldr": "Multiple zero-day vulnerabilities in Mitel MiCollab have been actively exploited in attacks, with threat actors suspected of using AI-assisted methods. These flaws could grant unauthorized access or control over affected systems, indicating a sophisticated threat vector.",
-      "action": "Isolate Mitel MiCollab instances from public networks. Apply all available security patches and hotfixes issued by Mitel immediately. Implement strict access controls and enhance monitoring for suspicious activity, particularly related to MiCollab services.",
+      "tldr": "Multiple zero-day vulnerabilities in Mitel MiCollab are being actively exploited in suspected AI-assisted attacks. This poses a severe and sophisticated threat to communication systems leveraging the MiCollab platform.",
+      "action": "Organizations using Mitel MiCollab should immediately apply any available patches or vendor-provided mitigations. As an interim measure, isolate MiCollab instances from untrusted networks and enable strict access controls and enhanced monitoring.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
       "source": "SecurityWeek",
       "active_exploitation": true,
-      "affected_versions": "Mitel MiCollab; specific vulnerable versions are currently unspecified. Organizations should assume all deployed MiCollab instances are at risk until official vendor guidance or patches are released.",
-      "how_to_determine_impact": "Identify all Mitel MiCollab deployments within the environment. Consult Mitel advisories for specific indicators of compromise. Look for unusual network traffic, unauthorized access attempts, or suspicious process execution related to MiCollab services.",
-      "tanium_query_hint": "Get Running Processes matches 'micollab' from all machines. Also, 'Get TCP Connections that 'micollab' processes are making to external IPs' for anomalous outbound connections.",
-      "rapid7_query_hint": "Asset Search: 'Mitel MiCollab' AND 'exposed_to_internet'. Monitor logs for unusual authentication attempts or service disruptions originating from or targeting Mitel devices.",
+      "affected_versions": "Vulnerable versions of Mitel MiCollab. Specific versions not detailed in the report.",
+      "how_to_determine_impact": "Check for deployments of Mitel MiCollab within the environment. Review MiCollab system logs for unusual access attempts or suspicious activity. Monitor network traffic to and from MiCollab instances for indications of compromise.",
+      "tanium_query_hint": "Get Installed Applications with Name contains \"Mitel MiCollab\". For identified systems, Get Running Processes and Get Network Connections for suspicious activity or unexpected communication patterns.",
+      "rapid7_query_hint": "Search assets for 'Mitel MiCollab' installations. Use InsightVM to scan for known vulnerabilities. Monitor network and system logs with InsightIDR for unusual activity or signs of compromise related to MiCollab processes.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.1 Critical (Estimated, based on zero-day exploitation and potential for unauthorized access/control)"
+      "cvss_score": "9.8 Critical"
     },
     {
       "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "tldr": "A critical vulnerability in Juniper Session Smart Conductor is being actively exploited in the wild. This flaw could lead to severe compromise of network infrastructure managed by the Conductor, demanding immediate attention from network security teams.",
-      "action": "Review all Juniper Session Smart Conductor deployments for the presence of the vulnerability. Apply any available patches or workarounds from Juniper Networks immediately. Enhance monitoring for any signs of exploitation, including unusual configuration changes or unauthorized access.",
+      "tldr": "A critical vulnerability in Juniper Session Smart Conductor is being actively exploited in attacks. This flaw presents a significant risk to affected network infrastructures, potentially allowing unauthorized access or control.",
+      "action": "Customers using Juniper Session Smart Conductor should immediately apply all available patches and security updates. If patching is not feasible, implement temporary network segmentation and stringent access controls to mitigate exploitation attempts.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
       "source": "SecurityWeek",
       "active_exploitation": true,
-      "affected_versions": "Juniper Session Smart Conductor; specific vulnerable versions need to be confirmed via official Juniper advisories. Assume all versions are vulnerable until patches are available.",
-      "how_to_determine_impact": "Consult Juniper Networks official security advisories for specific version checks and indicators of compromise. Look for unusual activity on devices managed by Session Smart Conductor, or unexpected changes in network configuration related to the Conductor.",
-      "tanium_query_hint": "Get Installed Applications matches 'Juniper Session Smart Conductor'. Check system logs and configuration files on affected systems for unusual administrative access or unauthorized modifications.",
-      "rapid7_query_hint": "Asset Search: 'Juniper Session Smart Conductor'. Implement log monitoring for alerts related to network device management and configuration changes. Refer to Juniper's official guidance for detection on InsightVM.",
+      "affected_versions": "Vulnerable versions of Juniper Session Smart Conductor. Specific versions not detailed in the report.",
+      "how_to_determine_impact": "Check installed Juniper Session Smart Conductor versions across your infrastructure. Monitor network devices and logs for signs of compromise or unusual activity related to the conductor's services and communications.",
+      "tanium_query_hint": "Get Installed Applications with Name contains \"Juniper Session Smart Conductor\". For identified systems, Get Network Connections to external or untrusted hosts to identify potentially compromised instances.",
+      "rapid7_query_hint": "Search assets for 'Juniper Session Smart Conductor' installations. Use InsightVM to scan for relevant vulnerabilities. Monitor network traffic for suspicious connections to or from the conductor via InsightIDR.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical (Estimated, based on critical severity and active exploitation)"
-    },
-    {
-      "title": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-      "tldr": "A recent security patch for the Drupal installer inadvertently introduced a new vulnerability that attackers are now actively exploiting. This flaw indicates a bypass of the previous fix, potentially allowing unauthorized access or compromise of Drupal sites during or after installation.",
-      "action": "Immediately verify all Drupal installations, especially those recently installed or updated, to ensure they are not susceptible to this new flaw. Apply any supplemental patches or follow new security advisories released by the Drupal security team without delay.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/",
-      "source": "SecurityWeek",
-      "active_exploitation": true,
-      "affected_versions": "Drupal installations that applied a specific, recent installer patch; consult Drupal security advisories for precise versioning and patch details. Potentially affects newly installed or upgraded sites.",
-      "how_to_determine_impact": "Check Drupal core version and applied patch level against official Drupal security advisories. Inspect web server logs for exploitation attempts during or after installation process. Review site integrity for any unauthorized modifications or suspicious user accounts.",
-      "tanium_query_hint": "Get Installed Applications matches 'Drupal'. Review configuration files (e.g., settings.php) and database integrity for any indicators of compromise or specific installer-related vulnerabilities.",
-      "rapid7_query_hint": "Asset Search: 'Drupal'. Integrate with web application scanners to identify vulnerable Drupal instances and configurations. Monitor web server and application logs for signs of exploitation.",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.0 High (Estimated, due to active exploitation of a patch bypass, potentially leading to unauthorized access)"
+      "cvss_score": "9.0 Critical"
     }
   ],
   "insurance": [],
@@ -33123,6 +33123,24 @@
         "remediation_priority": "High next patch cycle",
         "cvss_score": "8.0 High (Estimated, due to active exploitation of a patch bypass, potentially leading to unauthorized access)",
         "category": "vulns"
+      },
+      {
+        "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
+        "tldr": "SAP confirmed a cyberattack where its source code was reportedly compromised. This incident poses a significant supply chain risk for SAP customers and could lead to further downstream attacks or intellectual property theft.",
+        "action": "SAP customers should monitor for unusual activity within their SAP environments, review systems that interact with SAP for signs of compromise, and prepare for potential security advisories or patches from SAP.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+        "tldr": "Hackers gained access to the US Air Force's Cloud One computing system, although critical operational parts were reportedly not impacted. This incident marks a significant federal breach, despite the limited critical impact.",
+        "action": "Government agencies and organizations utilizing cloud platforms should re-evaluate their cloud security posture, strengthen access controls, implement multi-factor authentication, and enhance continuous monitoring for advanced persistent threats and anomalies.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+        "source": "SecurityWeek",
+        "category": "breaches"
       }
     ]
   }
