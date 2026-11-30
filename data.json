@@ -1,99 +1,99 @@
 {
   "breaches": [
     {
-      "title": "SAP Confirms Cyberattack, Source Code Reportedly Compromised",
-      "tldr": "SAP confirmed a cyberattack where its source code was reportedly compromised. This incident poses a significant supply chain risk for SAP customers and could lead to further downstream attacks or intellectual property theft.",
-      "action": "SAP customers should monitor for unusual activity within their SAP environments, review systems that interact with SAP for signs of compromise, and prepare for potential security advisories or patches from SAP.",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "tldr": "pCloud's password manager was impacted by a cyber attack, leading to the exposure of email addresses and suspicious login attempts. Users reported unauthorized access even with 2FA enabled, indicating a significant compromise of account security.",
+      "action": "Users of pCloud should immediately change their master password and enable or verify 2FA. Organizations should monitor for suspicious login attempts related to pCloud accounts and advise employees to take similar precautions.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "tldr": "The 1Password service has suffered a breach that reportedly exposed both customer data and internal source code. This is a critical compromise for a password manager, raising concerns about the integrity of its software and user credentials.",
-      "action": "1Password users should immediately change their master passwords, enable strong multi-factor authentication, review their account activity logs for suspicious entries, and be vigilant against credential stuffing attacks on other services.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-      "source": "SecurityWeek"
+      "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News"
     },
     {
       "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "tldr": "New Balance Japan experienced a third-party data breach that resulted in the exposure of 3.74 million customer records from its online store. The breach details indicate a significant compromise of sensitive personal information.",
-      "action": "Customers of New Balance Japan should be advised to monitor their financial statements and online accounts for suspicious activity, change passwords for affected accounts, and remain vigilant against phishing attempts.",
+      "tldr": "New Balance Japan experienced a third-party data breach, resulting in the exposure of 3.74 million customer records from its online store. This incident highlights the critical risks associated with third-party vendor security and personal data handling.",
+      "action": "Customers of New Balance Japan should be advised to change passwords for their online accounts and remain vigilant against phishing attempts. Organizations should reassess the security posture of their third-party vendors and contracts.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "source": "BleepingComputer"
     },
     {
       "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "tldr": "Hackers gained access to the US Air Force's Cloud One computing system, although critical operational parts were reportedly not impacted. This incident marks a significant federal breach, despite the limited critical impact.",
-      "action": "Government agencies and organizations utilizing cloud platforms should re-evaluate their cloud security posture, strengthen access controls, implement multi-factor authentication, and enhance continuous monitoring for advanced persistent threats and anomalies.",
+      "tldr": "Hackers successfully breached the US Air Force's Cloud One computing platform. While the system was compromised, officials reported that critical parts of the platform were not impacted, indicating potential segmentation and containment measures were effective.",
+      "action": "Organizations leveraging cloud platforms, especially government entities, must ensure robust segmentation, identity and access management, and continuous monitoring are in place to limit the impact of a breach, even if initial access is gained.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
+      "tldr": "The 1Password service has reportedly suffered a breach, leading to the exposure of customer data and internal source code. This represents a significant security incident for a password management service, potentially impacting user trust and product integrity.",
+      "action": "1Password users should change their master password immediately and ensure two-factor authentication (2FA) is enabled for their accounts. Organizations should assess the risk associated with 1Password usage and monitor for related phishing or credential stuffing attempts.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
       "source": "SecurityWeek"
     }
   ],
   "ransomware": [],
   "vulns": [
     {
-      "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
-      "tldr": "A zero-day vulnerability in the Cacti network monitoring platform allows unauthenticated remote code execution (RCE) with just four HTTP requests. A public Proof-of-Concept (PoC) exploit is available, indicating imminent and widespread exploitation.",
-      "action": "Immediately identify and disconnect any internet-facing Cacti instances. If direct patching is unavailable, implement temporary mitigations such as restricting access to Cacti web interfaces to trusted networks or IPs only. Prepare for an emergency patch.",
+      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+      "tldr": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept (PoC) exploit, allowing unauthenticated attackers to achieve Remote Code Execution (RCE) with just four HTTP requests, specifically via guest access. This poses an immediate, critical threat due to ease of exploitation and public availability of the PoC.",
+      "action": "Immediately restrict or disable guest access to Cacti instances. Apply vendor patches as soon as they are available. Monitor Cacti instances for suspicious activity and RCE attempts, specifically looking for HTTP requests matching the known exploit patterns.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
-      "source": "The Hacker News",
+      "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "All unpatched Cacti network monitoring platform instances are vulnerable.",
-      "how_to_determine_impact": "Check for Cacti installations within your environment. Verify if any Cacti instances are exposed to the internet or untrusted internal networks. Inspect Cacti access logs for suspicious HTTP requests consistent with RCE attempts.",
-      "tanium_query_hint": "Get Installed Applications with Name contains \"Cacti\". For detected instances, Get Running Processes with CommandLine contains \"apache\" or \"nginx\" and arguments related to Cacti, then check network connections using 'Get Open Ports' or 'Get Listen Ports'.",
-      "rapid7_query_hint": "Search assets for 'Cacti' installations using asset search filters. Monitor network traffic for unusual HTTP requests to Cacti instances from untrusted sources, looking for specific HTTP request patterns described in the public PoC.",
+      "affected_versions": "Cacti network monitoring platform, all unpatched versions susceptible to RCE via publicly available exploit. Specific version ranges are not detailed but assume all currently deployed instances lacking a patch.",
+      "how_to_determine_impact": "Identify all Cacti installations within your environment. Verify if guest access is enabled or configured. Review web server access logs for HTTP requests matching known exploit patterns (e.g., suspicious URL parameters or POST data targeting Cacti's authentication or command execution functions).",
+      "tanium_query_hint": "Get Installed Applications matches \"Cacti\". Get Network Connections from Cacti servers to identify unusual outbound connections to external IPs. Use \"Get File Content\" on Cacti log files (e.g., Apache/Nginx logs) for specific exploit attempt strings or unusual command executions.",
+      "rapid7_query_hint": "Search assets with \"Cacti\" installed. Use custom vulnerability checks for known exploit signatures or specific HTTP request patterns identified in the PoC. Monitor Cacti web server logs and endpoint activity via InsightIDR for signs of compromise or RCE attempts.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
+      "cvss_score": "9.8 Critical (Estimated)"
     },
     {
-      "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
-      "tldr": "Official download channels for the Q-Dir and DesktopOK Windows utilities have been compromised, with hackers distributing trojanized installers containing remote access malware. This represents a significant supply chain attack targeting users of these popular tools.",
-      "action": "Users who recently downloaded Q-Dir or DesktopOK should immediately scan their systems for malware. Organizations should block downloads from these compromised sources and ensure all software downloads are validated via trusted hashes or signatures.",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "tldr": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised, leading to the delivery of trojanized installers containing a Python-based Remote Access Trojan (RAT). This represents a significant supply chain attack vector, potentially allowing attackers full remote control over affected systems.",
+      "action": "Audit all systems that have recently downloaded or installed Q-Dir or DesktopOK. Verify application integrity using digital signatures or hashes (if available). Immediately remove trojanized versions and perform comprehensive endpoint scans for the Python RAT and other indicators of compromise.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
-      "source": "The Hacker News",
+      "source_url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Q-Dir and DesktopOK utilities downloaded from compromised official distribution channels.",
-      "how_to_determine_impact": "Check if Q-Dir or DesktopOK were recently downloaded or installed. Scan systems with Endpoint Detection and Response (EDR) solutions for Python-based RATs or suspicious executables associated with these installations. Monitor network traffic for unusual outbound connections.",
-      "tanium_query_hint": "Get Installed Applications with Name contains \"Q-Dir\" or \"DesktopOK\" and Creation Date > \"<recent_date>\". Then Get File Hash of these applications' executables and compare to known good hashes. Also search 'Get Running Processes' for suspicious python.exe processes.",
-      "rapid7_query_hint": "Search assets with recent installations of 'Q-Dir' or 'DesktopOK'. Monitor for processes executing Python scripts from unusual locations, or performing suspicious network activities characteristic of RATs via InsightIDR.",
+      "affected_versions": "Q-Dir and DesktopOK Windows utilities, specifically compromised installer versions distributed from official channels during the period of compromise. Specific affected version numbers for the utilities are not detailed.",
+      "how_to_determine_impact": "Query endpoint inventory for installations of Q-Dir or DesktopOK, particularly recent ones. Check for the presence of suspicious Python processes or files in unusual directories (e.g., %TEMP%, AppData). Compare file hashes of installed executables against known good and bad indicators, and review process trees for suspicious child processes.",
+      "tanium_query_hint": "Get Installed Applications matches \"Q-Dir\" or \"DesktopOK\". Get Running Processes with CommandLine contains \"python.exe\" and exclude legitimate paths. Get File Hash[\"C:\\Path\\to\\Q-Dir.exe\"] from all machines. Search for known Python RAT filenames or registry keys.",
+      "rapid7_query_hint": "Search assets for installed software \"Q-Dir\" or \"DesktopOK\" with recent installation dates. Use InsightIDR to monitor for unusual Python process executions, suspicious network connections, or known Python RAT indicators of compromise including file creations and registry modifications.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.0 Critical"
+      "cvss_score": "9.8 Critical (Estimated)"
     },
     {
       "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "tldr": "Multiple zero-day vulnerabilities in Mitel MiCollab are being actively exploited in suspected AI-assisted attacks. This poses a severe and sophisticated threat to communication systems leveraging the MiCollab platform.",
-      "action": "Organizations using Mitel MiCollab should immediately apply any available patches or vendor-provided mitigations. As an interim measure, isolate MiCollab instances from untrusted networks and enable strict access controls and enhanced monitoring.",
+      "tldr": "Multiple zero-day vulnerabilities in Mitel MiCollab are actively being exploited by threat actors, with suspicions that AI assistance is being used in these sophisticated attacks. This poses a severe, unpatched risk to affected communication systems, potentially allowing advanced adversaries to maintain persistence or exfiltrate data.",
+      "action": "If immediate vendor patches are unavailable, isolate or disable Mitel MiCollab instances from public networks. Implement strict network segmentation and enhance monitoring for suspicious activity, especially anomalous login attempts, unusual process executions, or outbound connections from MiCollab servers.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
       "source": "SecurityWeek",
       "active_exploitation": true,
-      "affected_versions": "Vulnerable versions of Mitel MiCollab. Specific versions not detailed in the report.",
-      "how_to_determine_impact": "Check for deployments of Mitel MiCollab within the environment. Review MiCollab system logs for unusual access attempts or suspicious activity. Monitor network traffic to and from MiCollab instances for indications of compromise.",
-      "tanium_query_hint": "Get Installed Applications with Name contains \"Mitel MiCollab\". For identified systems, Get Running Processes and Get Network Connections for suspicious activity or unexpected communication patterns.",
-      "rapid7_query_hint": "Search assets for 'Mitel MiCollab' installations. Use InsightVM to scan for known vulnerabilities. Monitor network and system logs with InsightIDR for unusual activity or signs of compromise related to MiCollab processes.",
+      "affected_versions": "Mitel MiCollab, all unpatched versions affected by the zero-day vulnerabilities. Specific vulnerable components or modules are not detailed but the impact is system-wide.",
+      "how_to_determine_impact": "Identify all Mitel MiCollab deployments within the environment. Review system and application logs for any signs of unauthorized access, unusual process execution, anomalous network traffic originating from MiCollab servers, or unexpected configuration changes. Look for activity indicative of AI-assisted reconnaissance or exploitation.",
+      "tanium_query_hint": "Get Installed Applications matches \"Mitel MiCollab\". Get Network Connections from Mitel servers to identify unusual outbound C2 communications or data exfiltration attempts. Search logs for suspicious authentication attempts, error messages, or unusual API calls related to MiCollab services.",
+      "rapid7_query_hint": "Search assets for \"Mitel MiCollab\" installations. Use InsightIDR to monitor logs for unusual activity patterns, suspicious process creations, or network connections from MiCollab servers indicative of exploitation, C2, or AI-assisted attack signatures.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
+      "cvss_score": "9.8 Critical (Estimated)"
     },
     {
-      "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-      "tldr": "A critical vulnerability in Juniper Session Smart Conductor is being actively exploited in attacks. This flaw presents a significant risk to affected network infrastructures, potentially allowing unauthorized access or control.",
-      "action": "Customers using Juniper Session Smart Conductor should immediately apply all available patches and security updates. If patching is not feasible, implement temporary network segmentation and stringent access controls to mitigate exploitation attempts.",
+      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+      "tldr": "The North Korea-linked group PolinRider has conducted a widespread supply chain attack by injecting malicious code into over 7,600 GitHub repositories, subsequently using them for malware distribution. This impacts development environments and deployed applications that rely on these compromised dependencies, posing a severe threat to software integrity.",
+      "action": "Developers must audit all project dependencies, especially those sourced from GitHub, for links to potentially compromised repositories. Implement strict supply chain security measures, such as software composition analysis (SCA) and integrity checks. Scan development and production systems for PolinRider malware indicators of compromise.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-      "source": "SecurityWeek",
+      "source_url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "Vulnerable versions of Juniper Session Smart Conductor. Specific versions not detailed in the report.",
-      "how_to_determine_impact": "Check installed Juniper Session Smart Conductor versions across your infrastructure. Monitor network devices and logs for signs of compromise or unusual activity related to the conductor's services and communications.",
-      "tanium_query_hint": "Get Installed Applications with Name contains \"Juniper Session Smart Conductor\". For identified systems, Get Network Connections to external or untrusted hosts to identify potentially compromised instances.",
-      "rapid7_query_hint": "Search assets for 'Juniper Session Smart Conductor' installations. Use InsightVM to scan for relevant vulnerabilities. Monitor network traffic for suspicious connections to or from the conductor via InsightIDR.",
+      "affected_versions": "Software projects and development environments that utilize dependencies from any of the over 7,600 identified compromised GitHub repositories. The specific versions of affected dependencies would vary.",
+      "how_to_determine_impact": "Perform a comprehensive audit of all software dependencies used across projects, mapping them to source GitHub repositories. Use dependency scanning tools (SCA) to detect known malicious packages or injected code. Monitor developer workstations and CI/CD pipelines for suspicious activity, anomalous network connections, or unexpected file changes during dependency fetching or build processes.",
+      "tanium_query_hint": "Get Running Processes from developer workstations. Get File Hash[\"path\\to\\dependency.dll\"] for critical third-party dependencies. Search for known malware hashes or network connections associated with PolinRider C2 infrastructure on developer and build servers.",
+      "rapid7_query_hint": "Monitor developer workstations and build servers via InsightIDR for anomalous process executions, suspicious network connections, or file modifications related to dependency installations. Use vulnerability scanning and custom checks to identify potentially compromised components if specific signatures or vulnerability IDs become available for the injected malware.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.0 Critical"
+      "cvss_score": "9.5 Critical (Estimated)"
     }
   ],
   "insurance": [],
@@ -33141,6 +33141,108 @@
         "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
         "source": "SecurityWeek",
         "category": "breaches"
+      }
+    ],
+    "2026-11-30": [
+      {
+        "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+        "tldr": "pCloud's password manager was impacted by a cyber attack, leading to the exposure of email addresses and suspicious login attempts. Users reported unauthorized access even with 2FA enabled, indicating a significant compromise of account security.",
+        "action": "Users of pCloud should immediately change their master password and enable or verify 2FA. Organizations should monitor for suspicious login attempts related to pCloud accounts and advise employees to take similar precautions.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+        "tldr": "New Balance Japan experienced a third-party data breach, resulting in the exposure of 3.74 million customer records from its online store. This incident highlights the critical risks associated with third-party vendor security and personal data handling.",
+        "action": "Customers of New Balance Japan should be advised to change passwords for their online accounts and remain vigilant against phishing attempts. Organizations should reassess the security posture of their third-party vendors and contracts.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
+        "tldr": "Hackers successfully breached the US Air Force's Cloud One computing platform. While the system was compromised, officials reported that critical parts of the platform were not impacted, indicating potential segmentation and containment measures were effective.",
+        "action": "Organizations leveraging cloud platforms, especially government entities, must ensure robust segmentation, identity and access management, and continuous monitoring are in place to limit the impact of a breach, even if initial access is gained.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "1Password Breach Exposes Customer Data, Internal Source Code",
+        "tldr": "The 1Password service has reportedly suffered a breach, leading to the exposure of customer data and internal source code. This represents a significant security incident for a password management service, potentially impacting user trust and product integrity.",
+        "action": "1Password users should change their master password immediately and ensure two-factor authentication (2FA) is enabled for their accounts. Organizations should assess the risk associated with 1Password usage and monitor for related phishing or credential stuffing attempts.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
+        "tldr": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept (PoC) exploit, allowing unauthenticated attackers to achieve Remote Code Execution (RCE) with just four HTTP requests, specifically via guest access. This poses an immediate, critical threat due to ease of exploitation and public availability of the PoC.",
+        "action": "Immediately restrict or disable guest access to Cacti instances. Apply vendor patches as soon as they are available. Monitor Cacti instances for suspicious activity and RCE attempts, specifically looking for HTTP requests matching the known exploit patterns.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Cacti network monitoring platform, all unpatched versions susceptible to RCE via publicly available exploit. Specific version ranges are not detailed but assume all currently deployed instances lacking a patch.",
+        "how_to_determine_impact": "Identify all Cacti installations within your environment. Verify if guest access is enabled or configured. Review web server access logs for HTTP requests matching known exploit patterns (e.g., suspicious URL parameters or POST data targeting Cacti's authentication or command execution functions).",
+        "tanium_query_hint": "Get Installed Applications matches \"Cacti\". Get Network Connections from Cacti servers to identify unusual outbound connections to external IPs. Use \"Get File Content\" on Cacti log files (e.g., Apache/Nginx logs) for specific exploit attempt strings or unusual command executions.",
+        "rapid7_query_hint": "Search assets with \"Cacti\" installed. Use custom vulnerability checks for known exploit signatures or specific HTTP request patterns identified in the PoC. Monitor Cacti web server logs and endpoint activity via InsightIDR for signs of compromise or RCE attempts.",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical (Estimated)",
+        "category": "vulns"
+      },
+      {
+        "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+        "tldr": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised, leading to the delivery of trojanized installers containing a Python-based Remote Access Trojan (RAT). This represents a significant supply chain attack vector, potentially allowing attackers full remote control over affected systems.",
+        "action": "Audit all systems that have recently downloaded or installed Q-Dir or DesktopOK. Verify application integrity using digital signatures or hashes (if available). Immediately remove trojanized versions and perform comprehensive endpoint scans for the Python RAT and other indicators of compromise.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Q-Dir and DesktopOK Windows utilities, specifically compromised installer versions distributed from official channels during the period of compromise. Specific affected version numbers for the utilities are not detailed.",
+        "how_to_determine_impact": "Query endpoint inventory for installations of Q-Dir or DesktopOK, particularly recent ones. Check for the presence of suspicious Python processes or files in unusual directories (e.g., %TEMP%, AppData). Compare file hashes of installed executables against known good and bad indicators, and review process trees for suspicious child processes.",
+        "tanium_query_hint": "Get Installed Applications matches \"Q-Dir\" or \"DesktopOK\". Get Running Processes with CommandLine contains \"python.exe\" and exclude legitimate paths. Get File Hash[\"C:\\Path\\to\\Q-Dir.exe\"] from all machines. Search for known Python RAT filenames or registry keys.",
+        "rapid7_query_hint": "Search assets for installed software \"Q-Dir\" or \"DesktopOK\" with recent installation dates. Use InsightIDR to monitor for unusual Python process executions, suspicious network connections, or known Python RAT indicators of compromise including file creations and registry modifications.",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical (Estimated)",
+        "category": "vulns"
+      },
+      {
+        "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
+        "tldr": "Multiple zero-day vulnerabilities in Mitel MiCollab are actively being exploited by threat actors, with suspicions that AI assistance is being used in these sophisticated attacks. This poses a severe, unpatched risk to affected communication systems, potentially allowing advanced adversaries to maintain persistence or exfiltrate data.",
+        "action": "If immediate vendor patches are unavailable, isolate or disable Mitel MiCollab instances from public networks. Implement strict network segmentation and enhance monitoring for suspicious activity, especially anomalous login attempts, unusual process executions, or outbound connections from MiCollab servers.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "Mitel MiCollab, all unpatched versions affected by the zero-day vulnerabilities. Specific vulnerable components or modules are not detailed but the impact is system-wide.",
+        "how_to_determine_impact": "Identify all Mitel MiCollab deployments within the environment. Review system and application logs for any signs of unauthorized access, unusual process execution, anomalous network traffic originating from MiCollab servers, or unexpected configuration changes. Look for activity indicative of AI-assisted reconnaissance or exploitation.",
+        "tanium_query_hint": "Get Installed Applications matches \"Mitel MiCollab\". Get Network Connections from Mitel servers to identify unusual outbound C2 communications or data exfiltration attempts. Search logs for suspicious authentication attempts, error messages, or unusual API calls related to MiCollab services.",
+        "rapid7_query_hint": "Search assets for \"Mitel MiCollab\" installations. Use InsightIDR to monitor logs for unusual activity patterns, suspicious process creations, or network connections from MiCollab servers indicative of exploitation, C2, or AI-assisted attack signatures.",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical (Estimated)",
+        "category": "vulns"
+      },
+      {
+        "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
+        "tldr": "The North Korea-linked group PolinRider has conducted a widespread supply chain attack by injecting malicious code into over 7,600 GitHub repositories, subsequently using them for malware distribution. This impacts development environments and deployed applications that rely on these compromised dependencies, posing a severe threat to software integrity.",
+        "action": "Developers must audit all project dependencies, especially those sourced from GitHub, for links to potentially compromised repositories. Implement strict supply chain security measures, such as software composition analysis (SCA) and integrity checks. Scan development and production systems for PolinRider malware indicators of compromise.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Software projects and development environments that utilize dependencies from any of the over 7,600 identified compromised GitHub repositories. The specific versions of affected dependencies would vary.",
+        "how_to_determine_impact": "Perform a comprehensive audit of all software dependencies used across projects, mapping them to source GitHub repositories. Use dependency scanning tools (SCA) to detect known malicious packages or injected code. Monitor developer workstations and CI/CD pipelines for suspicious activity, anomalous network connections, or unexpected file changes during dependency fetching or build processes.",
+        "tanium_query_hint": "Get Running Processes from developer workstations. Get File Hash[\"path\\to\\dependency.dll\"] for critical third-party dependencies. Search for known malware hashes or network connections associated with PolinRider C2 infrastructure on developer and build servers.",
+        "rapid7_query_hint": "Monitor developer workstations and build servers via InsightIDR for anomalous process executions, suspicious network connections, or file modifications related to dependency installations. Use vulnerability scanning and custom checks to identify potentially compromised components if specific signatures or vulnerability IDs become available for the injected malware.",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.5 Critical (Estimated)",
+        "category": "vulns"
       }
     ]
   }
