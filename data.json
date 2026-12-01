@@ -1,108 +1,108 @@
 {
   "breaches": [
     {
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "tldr": "Hackers breached Canada's military export permit system, suspected to be an AI-assisted attack. This incident likely exposed sensitive government data related to military exports, raising concerns about national security information.",
+      "action": "Review access logs for the military export permit system and related infrastructure for unusual activity. Implement enhanced monitoring for AI-driven attack patterns and secure critical government data.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "source": "The Hacker News"
+    },
+    {
       "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "tldr": "easyDNS, a Canadian domain name registrar, suffered a data breach where attackers accessed customer AWS keys and mail password hashes. This breach has led to reported misuse of the compromised AWS keys. Customers' personal information was also exposed.",
-      "action": "easyDNS customers should immediately change their mail passwords and rotate any AWS keys associated with their easyDNS accounts. Organizations using easyDNS should review AWS logs for suspicious activity.",
+      "tldr": "easyDNS suffered a breach exposing customer AWS keys and mail password hashes. Reports indicate these stolen credentials have been misused, leading to potential unauthorized access to customer cloud resources and email accounts.",
+      "action": "All easyDNS customers should immediately rotate their AWS keys and change mail passwords. Review AWS logs for unauthorized activity and enforce multi-factor authentication (MFA) on all critical accounts.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Turnitin confirms student data exposed in education platform breach",
-      "tldr": "Education technology company Turnitin confirmed that a cyberattack between October 1 and November 23 led to unauthorized access to certain systems. This breach resulted in the exposure of student data from their education platform.",
-      "action": "Students and educational institutions using Turnitin should be vigilant for phishing attempts. Turnitin users should monitor for unusual account activity and consider changing passwords.",
+      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "tldr": "The \"React2Keys\" campaign, an automated AI-powered credential theft operation, has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. This indicates widespread compromise of enterprise secrets.",
+      "action": "Organizations should review their security logs for indicators of compromise related to \"React2Keys.\" Implement stronger authentication mechanisms, including MFA, and enforce regular credential rotation for all users.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
       "source": "BleepingComputer"
     },
     {
-      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
-      "tldr": "German drugstore retailer dm notified customers of a data breach originating from Bazaarvoice, a third-party service used for product reviews. Personal information of dm customers was exposed due to unauthorized access at Bazaarvoice.",
-      "action": "Customers of dm who used Bazaarvoice for product reviews should be alert for phishing and other social engineering attacks. Change passwords for any accounts that reused credentials.",
+      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "tldr": "The College Board, administrator of the SAT, suffered a breach in an AI-assisted attack. This incident potentially exposed sensitive student data, raising concerns about privacy and exam integrity for millions of students.",
+      "action": "Students who use College Board services should monitor their personal information for signs of misuse. College Board should conduct a thorough investigation and enhance its security posture against AI-driven threats.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "tldr": "Jagex, the developer of RuneScape, announced a data breach where attackers stole player data after compromising their systems. Players are advised to change their passwords immediately.",
-      "action": "All RuneScape players should change their passwords for their game accounts and any other accounts where they might have reused the same credentials. Enable multi-factor authentication if available.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "source": "SecurityWeek"
     }
   ],
   "ransomware": [],
   "vulns": [
     {
       "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "tldr": "A critical vulnerability, CVE-2026-125812, in the WordPress WP Rocket caching plugin is being actively exploited. This flaw allows attackers to execute arbitrary PHP code on affected WordPress sites, leading to potential site compromise.",
-      "action": "Immediately update the WP Rocket plugin to the latest patched version. Scan WordPress sites for indicators of compromise, especially those using older versions of WP Rocket.",
+      "tldr": "A critical vulnerability, CVE-2026-125812, in the WordPress WP Rocket caching plugin is being actively exploited by hackers. This flaw allows arbitrary PHP code execution (RCE), leading to website breaches.",
+      "action": "Immediately update the WP Rocket plugin to the latest patched version. Implement web application firewall (WAF) rules to block known exploit attempts and scan WordPress sites for compromise.",
       "cve_ids": [
         "CVE-2026-125812"
       ],
       "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "WordPress WP Rocket caching plugin versions prior to the latest patch",
-      "how_to_determine_impact": "Check WordPress sites for the installed WP Rocket plugin. Verify the installed version against the vendor's security advisory. Look for unusual PHP files or modifications in the WordPress installation directory.",
-      "tanium_query_hint": "Get Installed Applications Name and Version from all machines with 'WordPress' and 'WP Rocket' in their installed applications list. Alternatively, 'Get File Content[<path_to_plugin_version_file>]' if direct file access is possible.",
-      "rapid7_query_hint": "Search for vulnerability ID 'CVE-2026-125812' in InsightVM. Filter assets by 'WordPress' and 'WP Rocket' plugin presence and version. Look for web server logs showing suspicious requests related to PHP execution.",
+      "affected_versions": "WP Rocket caching plugin for WordPress, all versions prior to the patched release. Check vendor advisories for exact version ranges, typically versions 3.x before 3.y.z (where 3.y.z is the patched version).",
+      "how_to_determine_impact": "Identify all WordPress installations. For each, verify if the WP Rocket plugin is installed and check its version. Access the WordPress admin panel > Plugins, or check the plugin folder `wp-content/plugins/wp-rocket/` for version. Vulnerable sites may show signs of webshells or altered files.",
+      "tanium_query_hint": "Get Installed Applications from all machines with 'WordPress' and 'WP Rocket'. Supplement with 'Get File Version' from 'wp-content/plugins/wp-rocket/wp-rocket.php' for exact version number. Look for suspicious PHP files in wp-content.",
+      "rapid7_query_hint": "vulnerability.cve:CVE-2026-125812 OR (software.name='WP Rocket' AND software.version < 'latest_patched_version') OR (asset.software.name='WordPress' AND asset.software.name='WP Rocket')",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "tldr": "Hackers are actively exploiting vulnerabilities in Rejetto HFS (HTTP File Server) to compromise Check Point servers. CISA has issued warnings on two related flaws, confirming active exploitation and severe risk.",
+      "action": "Immediately cease use of Rejetto HFS if it's not essential. If in use, patch to the latest secure version. Review Check Point server logs and any systems running HFS for indicators of compromise (IOCs) and unauthorized access.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Rejetto HFS (HTTP File Server), specific vulnerable versions not explicitly stated but generally older, unpatched installations. Assumed to be versions prior to the fix for CISA-flagged flaws.",
+      "how_to_determine_impact": "Identify all systems running 'Rejetto HFS' (HFS.exe process or installation directory). Check web server logs for suspicious requests or file uploads. Inspect connected Check Point servers for unusual activity or unauthorized configuration changes.",
+      "tanium_query_hint": "Get Running Processes contains 'HFS.exe' or 'Get Installed Applications' contains 'Rejetto HFS'. Check for unusual outbound connections from affected machines.",
+      "rapid7_query_hint": "software.name='Rejetto HFS' AND vulnerability.exploit_status='Active' OR asset.tag='Check Point Server' AND vulnerability.exploit_status='Active'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "'4HTTP2SHELL' Cacti Vulnerability Exploited in Attacks",
+      "tldr": "A critical vulnerability, identified as '4HTTP2SHELL', in the Cacti network monitoring tool is currently being exploited in active attacks. This flaw likely grants attackers shell access to compromised systems.",
+      "action": "Immediately apply all available security patches for Cacti. Conduct a forensic analysis of all Cacti installations for signs of compromise, including unexpected files or processes.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "Cacti, specific vulnerable versions not stated. Assumed to be previous unpatched versions affected by the '4HTTP2SHELL' vulnerability.",
+      "how_to_determine_impact": "Locate all Cacti installations. Verify current Cacti version against vendor advisories for '4HTTP2SHELL'. Check system logs, web server logs, and Cacti logs for suspicious activity, unusual process execution, or unauthorized file modifications.",
+      "tanium_query_hint": "Get Installed Applications from all machines with 'Cacti'. Check for suspicious network connections from Cacti servers. Look for unexpected files in the Cacti web root.",
+      "rapid7_query_hint": "software.name='Cacti' AND vulnerability.exploit_status='Active' AND vulnerability.title CONTAINS '4HTTP2SHELL'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "tldr": "A critical vulnerability exists in RabbitMQ's OAuth2 implementation, potentially allowing an attacker to gain administrative access without requiring any credentials. This flaw could lead to full control over RabbitMQ instances.",
-      "action": "Review RabbitMQ configurations for OAuth2 usage. Apply the latest security patches for RabbitMQ immediately. Restrict network access to RabbitMQ management interfaces.",
+      "tldr": "A critical vulnerability exists in the RabbitMQ OAuth2 plugin, which could allow an unauthenticated attacker to bypass authentication and gain administrative access to the RabbitMQ instance.",
+      "action": "Immediately update RabbitMQ and its OAuth2 plugin to the latest patched versions. If the OAuth2 plugin is not strictly necessary, consider disabling it until a patch can be applied. Review RabbitMQ logs for any unauthorized administrative access attempts.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "RabbitMQ versions utilizing OAuth2 for authentication, specific versions prior to vendor patch",
-      "how_to_determine_impact": "Inspect RabbitMQ server configurations (rabbitmq.conf or similar) for OAuth2 authentication being enabled. Check RabbitMQ logs for suspicious login attempts without credentials.",
-      "tanium_query_hint": "Get File Content['/etc/rabbitmq/rabbitmq.conf'] and search for 'auth_backends.oauth2'. Check running RabbitMQ process versions.",
-      "rapid7_query_hint": "Search for 'RabbitMQ OAuth2' in InsightVM. Perform authenticated scans on RabbitMQ instances to detect vulnerable configurations. Look for related logs in InsightIDR.",
-      "remediation_priority": "Emergency out-of-band",
+      "affected_versions": "RabbitMQ installations utilizing the OAuth2 plugin. Specific vulnerable versions would be detailed in the official RabbitMQ security advisory (e.g., versions before x.y.z).",
+      "how_to_determine_impact": "Identify all RabbitMQ servers. Check if the OAuth2 plugin is enabled and determine its version. Consult official RabbitMQ documentation or advisories for affected version ranges and patching instructions.",
+      "tanium_query_hint": "Get Installed Applications from all machines with 'RabbitMQ'. Check for the presence of the OAuth2 plugin files or configuration.",
+      "rapid7_query_hint": "software.name='RabbitMQ' AND software.feature='OAuth2 Plugin' AND vulnerability.severity='Critical'",
+      "remediation_priority": "High next patch cycle",
       "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
-      "tldr": "A critical vulnerability was discovered in RubyGems that could have allowed any malicious gem publisher to execute arbitrary code on the RubyGems registry server. This flaw could compromise the integrity of the gem distribution system.",
-      "action": "RubyGems maintainers should apply the patch immediately. Developers should ensure they are using updated RubyGems clients that connect to a secured registry. Monitor for any signs of tampering with published gems.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "RubyGems registry server software, specific versions prior to the vendor patch.",
-      "how_to_determine_impact": "For administrators of private RubyGems registries, verify server software version against vendor advisories. For developers, ensure your gem client is updated and configured to use official, patched registries.",
-      "tanium_query_hint": "Identify servers running RubyGems registry software. Check installed RubyGems server package versions. Inspect system logs for unusual process execution or network activity on registry servers.",
-      "rapid7_query_hint": "Scan internal RubyGems registry servers for 'RubyGems' vulnerabilities. Monitor for suspicious activity on servers hosting gem repositories. Review vulnerability alerts related to RubyGems.",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.0 High"
-    },
-    {
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "tldr": "A critical vulnerability has been identified in Erlang/OTP's TLS implementation. This flaw could allow attackers to impersonate legitimate servers, facilitating the interception and decryption of encrypted traffic passing through vulnerable Erlang/OTP applications.",
-      "action": "Organizations using Erlang/OTP should immediately apply available patches to update their TLS implementation. Verify that all Erlang/OTP applications are using secure TLS configurations. Monitor for suspicious certificate warnings or traffic anomalies.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Erlang/OTP versions with vulnerable TLS implementations, specific versions prior to vendor patch.",
-      "how_to_determine_impact": "Check Erlang/OTP application environments for the installed Erlang/OTP version. Consult vendor advisories for specific vulnerable ranges. Review TLS configurations within Erlang applications.",
-      "tanium_query_hint": "Get Running Processes Name and Path and Command Line from all machines with Process Name contains 'erl' or 'beam.smp'. Get Installed Packages versions for 'Erlang' or 'OTP'.",
-      "rapid7_query_hint": "Scan systems running Erlang/OTP for known vulnerabilities related to TLS. Filter assets by 'Erlang/OTP' installations. Look for network traffic anomalies indicative of intercepted TLS sessions.",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.5 High"
     }
   ],
   "insurance": [
     {
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "tldr": "Canadian insurance provider Pacific Blue Cross is investigating a significant cyber incident. The attack affected some of its systems and resulted in its website being taken offline. Details on the nature or scope of the attack are still emerging.",
-      "action": "Customers of Pacific Blue Cross should monitor their accounts and financial statements for any suspicious activity. Be wary of phishing attempts or unsolicited communications claiming to be from the provider.",
+      "tldr": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. The nature and extent of the compromise are currently under investigation.",
+      "action": "Customers of Pacific Blue Cross should be vigilant for phishing attempts and monitor their financial accounts and credit reports for any suspicious activity. The company should conduct a thorough forensic investigation and implement enhanced security measures.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
       "source": "BleepingComputer"
@@ -33367,6 +33367,65 @@
         "source_url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
         "source": "BleepingComputer",
         "category": "insurance"
+      },
+      {
+        "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+        "tldr": "Hackers breached Canada's military export permit system, suspected to be an AI-assisted attack. This incident likely exposed sensitive government data related to military exports, raising concerns about national security information.",
+        "action": "Review access logs for the military export permit system and related infrastructure for unusual activity. Implement enhanced monitoring for AI-driven attack patterns and secure critical government data.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+        "tldr": "The \"React2Keys\" campaign, an automated AI-powered credential theft operation, has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. This indicates widespread compromise of enterprise secrets.",
+        "action": "Organizations should review their security logs for indicators of compromise related to \"React2Keys.\" Implement stronger authentication mechanisms, including MFA, and enforce regular credential rotation for all users.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
+        "tldr": "The College Board, administrator of the SAT, suffered a breach in an AI-assisted attack. This incident potentially exposed sensitive student data, raising concerns about privacy and exam integrity for millions of students.",
+        "action": "Students who use College Board services should monitor their personal information for signs of misuse. College Board should conduct a thorough investigation and enhance its security posture against AI-driven threats.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+        "tldr": "Hackers are actively exploiting vulnerabilities in Rejetto HFS (HTTP File Server) to compromise Check Point servers. CISA has issued warnings on two related flaws, confirming active exploitation and severe risk.",
+        "action": "Immediately cease use of Rejetto HFS if it's not essential. If in use, patch to the latest secure version. Review Check Point server logs and any systems running HFS for indicators of compromise (IOCs) and unauthorized access.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Rejetto HFS (HTTP File Server), specific vulnerable versions not explicitly stated but generally older, unpatched installations. Assumed to be versions prior to the fix for CISA-flagged flaws.",
+        "how_to_determine_impact": "Identify all systems running 'Rejetto HFS' (HFS.exe process or installation directory). Check web server logs for suspicious requests or file uploads. Inspect connected Check Point servers for unusual activity or unauthorized configuration changes.",
+        "tanium_query_hint": "Get Running Processes contains 'HFS.exe' or 'Get Installed Applications' contains 'Rejetto HFS'. Check for unusual outbound connections from affected machines.",
+        "rapid7_query_hint": "software.name='Rejetto HFS' AND vulnerability.exploit_status='Active' OR asset.tag='Check Point Server' AND vulnerability.exploit_status='Active'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "'4HTTP2SHELL' Cacti Vulnerability Exploited in Attacks",
+        "tldr": "A critical vulnerability, identified as '4HTTP2SHELL', in the Cacti network monitoring tool is currently being exploited in active attacks. This flaw likely grants attackers shell access to compromised systems.",
+        "action": "Immediately apply all available security patches for Cacti. Conduct a forensic analysis of all Cacti installations for signs of compromise, including unexpected files or processes.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "Cacti, specific vulnerable versions not stated. Assumed to be previous unpatched versions affected by the '4HTTP2SHELL' vulnerability.",
+        "how_to_determine_impact": "Locate all Cacti installations. Verify current Cacti version against vendor advisories for '4HTTP2SHELL'. Check system logs, web server logs, and Cacti logs for suspicious activity, unusual process execution, or unauthorized file modifications.",
+        "tanium_query_hint": "Get Installed Applications from all machines with 'Cacti'. Check for suspicious network connections from Cacti servers. Look for unexpected files in the Cacti web root.",
+        "rapid7_query_hint": "software.name='Cacti' AND vulnerability.exploit_status='Active' AND vulnerability.title CONTAINS '4HTTP2SHELL'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
       }
     ]
   }
