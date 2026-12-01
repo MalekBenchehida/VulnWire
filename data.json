@@ -1,102 +1,113 @@
 {
   "breaches": [
     {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "tldr": "pCloud's password manager was impacted by a cyber attack, leading to the exposure of email addresses and suspicious login attempts. Users reported unauthorized access even with 2FA enabled, indicating a significant compromise of account security.",
-      "action": "Users of pCloud should immediately change their master password and enable or verify 2FA. Organizations should monitor for suspicious login attempts related to pCloud accounts and advise employees to take similar precautions.",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "tldr": "easyDNS, a Canadian domain name registrar, suffered a data breach where attackers accessed customer AWS keys and mail password hashes. This breach has led to reported misuse of the compromised AWS keys. Customers' personal information was also exposed.",
+      "action": "easyDNS customers should immediately change their mail passwords and rotate any AWS keys associated with their easyDNS accounts. Organizations using easyDNS should review AWS logs for suspicious activity.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
       "source": "The Hacker News"
     },
     {
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "tldr": "New Balance Japan experienced a third-party data breach, resulting in the exposure of 3.74 million customer records from its online store. This incident highlights the critical risks associated with third-party vendor security and personal data handling.",
-      "action": "Customers of New Balance Japan should be advised to change passwords for their online accounts and remain vigilant against phishing attempts. Organizations should reassess the security posture of their third-party vendors and contracts.",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "tldr": "Education technology company Turnitin confirmed that a cyberattack between October 1 and November 23 led to unauthorized access to certain systems. This breach resulted in the exposure of student data from their education platform.",
+      "action": "Students and educational institutions using Turnitin should be vigilant for phishing attempts. Turnitin users should monitor for unusual account activity and consider changing passwords.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
-      "tldr": "Hackers successfully breached the US Air Force's Cloud One computing platform. While the system was compromised, officials reported that critical parts of the platform were not impacted, indicating potential segmentation and containment measures were effective.",
-      "action": "Organizations leveraging cloud platforms, especially government entities, must ensure robust segmentation, identity and access management, and continuous monitoring are in place to limit the impact of a breach, even if initial access is gained.",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "tldr": "German drugstore retailer dm notified customers of a data breach originating from Bazaarvoice, a third-party service used for product reviews. Personal information of dm customers was exposed due to unauthorized access at Bazaarvoice.",
+      "action": "Customers of dm who used Bazaarvoice for product reviews should be alert for phishing and other social engineering attacks. Change passwords for any accounts that reused credentials.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
-      "source": "SecurityWeek"
+      "source_url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "1Password Breach Exposes Customer Data, Internal Source Code",
-      "tldr": "The 1Password service has reportedly suffered a breach, leading to the exposure of customer data and internal source code. This represents a significant security incident for a password management service, potentially impacting user trust and product integrity.",
-      "action": "1Password users should change their master password immediately and ensure two-factor authentication (2FA) is enabled for their accounts. Organizations should assess the risk associated with 1Password usage and monitor for related phishing or credential stuffing attempts.",
+      "title": "RuneScape dev discloses breach, warns players to change passwords",
+      "tldr": "Jagex, the developer of RuneScape, announced a data breach where attackers stole player data after compromising their systems. Players are advised to change their passwords immediately.",
+      "action": "All RuneScape players should change their passwords for their game accounts and any other accounts where they might have reused the same credentials. Enable multi-factor authentication if available.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/",
-      "source": "SecurityWeek"
+      "source_url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "source": "BleepingComputer"
     }
   ],
   "ransomware": [],
   "vulns": [
     {
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "tldr": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept (PoC) exploit, allowing unauthenticated attackers to achieve Remote Code Execution (RCE) with just four HTTP requests, specifically via guest access. This poses an immediate, critical threat due to ease of exploitation and public availability of the PoC.",
-      "action": "Immediately restrict or disable guest access to Cacti instances. Apply vendor patches as soon as they are available. Monitor Cacti instances for suspicious activity and RCE attempts, specifically looking for HTTP requests matching the known exploit patterns.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "tldr": "A critical vulnerability, CVE-2026-125812, in the WordPress WP Rocket caching plugin is being actively exploited. This flaw allows attackers to execute arbitrary PHP code on affected WordPress sites, leading to potential site compromise.",
+      "action": "Immediately update the WP Rocket plugin to the latest patched version. Scan WordPress sites for indicators of compromise, especially those using older versions of WP Rocket.",
+      "cve_ids": [
+        "CVE-2026-125812"
+      ],
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Cacti network monitoring platform, all unpatched versions susceptible to RCE via publicly available exploit. Specific version ranges are not detailed but assume all currently deployed instances lacking a patch.",
-      "how_to_determine_impact": "Identify all Cacti installations within your environment. Verify if guest access is enabled or configured. Review web server access logs for HTTP requests matching known exploit patterns (e.g., suspicious URL parameters or POST data targeting Cacti's authentication or command execution functions).",
-      "tanium_query_hint": "Get Installed Applications matches \"Cacti\". Get Network Connections from Cacti servers to identify unusual outbound connections to external IPs. Use \"Get File Content\" on Cacti log files (e.g., Apache/Nginx logs) for specific exploit attempt strings or unusual command executions.",
-      "rapid7_query_hint": "Search assets with \"Cacti\" installed. Use custom vulnerability checks for known exploit signatures or specific HTTP request patterns identified in the PoC. Monitor Cacti web server logs and endpoint activity via InsightIDR for signs of compromise or RCE attempts.",
+      "affected_versions": "WordPress WP Rocket caching plugin versions prior to the latest patch",
+      "how_to_determine_impact": "Check WordPress sites for the installed WP Rocket plugin. Verify the installed version against the vendor's security advisory. Look for unusual PHP files or modifications in the WordPress installation directory.",
+      "tanium_query_hint": "Get Installed Applications Name and Version from all machines with 'WordPress' and 'WP Rocket' in their installed applications list. Alternatively, 'Get File Content[<path_to_plugin_version_file>]' if direct file access is possible.",
+      "rapid7_query_hint": "Search for vulnerability ID 'CVE-2026-125812' in InsightVM. Filter assets by 'WordPress' and 'WP Rocket' plugin presence and version. Look for web server logs showing suspicious requests related to PHP execution.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical (Estimated)"
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
-      "tldr": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised, leading to the delivery of trojanized installers containing a Python-based Remote Access Trojan (RAT). This represents a significant supply chain attack vector, potentially allowing attackers full remote control over affected systems.",
-      "action": "Audit all systems that have recently downloaded or installed Q-Dir or DesktopOK. Verify application integrity using digital signatures or hashes (if available). Immediately remove trojanized versions and perform comprehensive endpoint scans for the Python RAT and other indicators of compromise.",
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "tldr": "A critical vulnerability exists in RabbitMQ's OAuth2 implementation, potentially allowing an attacker to gain administrative access without requiring any credentials. This flaw could lead to full control over RabbitMQ instances.",
+      "action": "Review RabbitMQ configurations for OAuth2 usage. Apply the latest security patches for RabbitMQ immediately. Restrict network access to RabbitMQ management interfaces.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "Q-Dir and DesktopOK Windows utilities, specifically compromised installer versions distributed from official channels during the period of compromise. Specific affected version numbers for the utilities are not detailed.",
-      "how_to_determine_impact": "Query endpoint inventory for installations of Q-Dir or DesktopOK, particularly recent ones. Check for the presence of suspicious Python processes or files in unusual directories (e.g., %TEMP%, AppData). Compare file hashes of installed executables against known good and bad indicators, and review process trees for suspicious child processes.",
-      "tanium_query_hint": "Get Installed Applications matches \"Q-Dir\" or \"DesktopOK\". Get Running Processes with CommandLine contains \"python.exe\" and exclude legitimate paths. Get File Hash[\"C:\\Path\\to\\Q-Dir.exe\"] from all machines. Search for known Python RAT filenames or registry keys.",
-      "rapid7_query_hint": "Search assets for installed software \"Q-Dir\" or \"DesktopOK\" with recent installation dates. Use InsightIDR to monitor for unusual Python process executions, suspicious network connections, or known Python RAT indicators of compromise including file creations and registry modifications.",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical (Estimated)"
-    },
-    {
-      "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "tldr": "Multiple zero-day vulnerabilities in Mitel MiCollab are actively being exploited by threat actors, with suspicions that AI assistance is being used in these sophisticated attacks. This poses a severe, unpatched risk to affected communication systems, potentially allowing advanced adversaries to maintain persistence or exfiltrate data.",
-      "action": "If immediate vendor patches are unavailable, isolate or disable Mitel MiCollab instances from public networks. Implement strict network segmentation and enhance monitoring for suspicious activity, especially anomalous login attempts, unusual process executions, or outbound connections from MiCollab servers.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-      "source": "SecurityWeek",
-      "active_exploitation": true,
-      "affected_versions": "Mitel MiCollab, all unpatched versions affected by the zero-day vulnerabilities. Specific vulnerable components or modules are not detailed but the impact is system-wide.",
-      "how_to_determine_impact": "Identify all Mitel MiCollab deployments within the environment. Review system and application logs for any signs of unauthorized access, unusual process execution, anomalous network traffic originating from MiCollab servers, or unexpected configuration changes. Look for activity indicative of AI-assisted reconnaissance or exploitation.",
-      "tanium_query_hint": "Get Installed Applications matches \"Mitel MiCollab\". Get Network Connections from Mitel servers to identify unusual outbound C2 communications or data exfiltration attempts. Search logs for suspicious authentication attempts, error messages, or unusual API calls related to MiCollab services.",
-      "rapid7_query_hint": "Search assets for \"Mitel MiCollab\" installations. Use InsightIDR to monitor logs for unusual activity patterns, suspicious process creations, or network connections from MiCollab servers indicative of exploitation, C2, or AI-assisted attack signatures.",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical (Estimated)"
-    },
-    {
-      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
-      "tldr": "The North Korea-linked group PolinRider has conducted a widespread supply chain attack by injecting malicious code into over 7,600 GitHub repositories, subsequently using them for malware distribution. This impacts development environments and deployed applications that rely on these compromised dependencies, posing a severe threat to software integrity.",
-      "action": "Developers must audit all project dependencies, especially those sourced from GitHub, for links to potentially compromised repositories. Implement strict supply chain security measures, such as software composition analysis (SCA) and integrity checks. Scan development and production systems for PolinRider malware indicators of compromise.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "source_url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
       "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "Software projects and development environments that utilize dependencies from any of the over 7,600 identified compromised GitHub repositories. The specific versions of affected dependencies would vary.",
-      "how_to_determine_impact": "Perform a comprehensive audit of all software dependencies used across projects, mapping them to source GitHub repositories. Use dependency scanning tools (SCA) to detect known malicious packages or injected code. Monitor developer workstations and CI/CD pipelines for suspicious activity, anomalous network connections, or unexpected file changes during dependency fetching or build processes.",
-      "tanium_query_hint": "Get Running Processes from developer workstations. Get File Hash[\"path\\to\\dependency.dll\"] for critical third-party dependencies. Search for known malware hashes or network connections associated with PolinRider C2 infrastructure on developer and build servers.",
-      "rapid7_query_hint": "Monitor developer workstations and build servers via InsightIDR for anomalous process executions, suspicious network connections, or file modifications related to dependency installations. Use vulnerability scanning and custom checks to identify potentially compromised components if specific signatures or vulnerability IDs become available for the injected malware.",
+      "active_exploitation": false,
+      "affected_versions": "RabbitMQ versions utilizing OAuth2 for authentication, specific versions prior to vendor patch",
+      "how_to_determine_impact": "Inspect RabbitMQ server configurations (rabbitmq.conf or similar) for OAuth2 authentication being enabled. Check RabbitMQ logs for suspicious login attempts without credentials.",
+      "tanium_query_hint": "Get File Content['/etc/rabbitmq/rabbitmq.conf'] and search for 'auth_backends.oauth2'. Check running RabbitMQ process versions.",
+      "rapid7_query_hint": "Search for 'RabbitMQ OAuth2' in InsightVM. Perform authenticated scans on RabbitMQ instances to detect vulnerable configurations. Look for related logs in InsightIDR.",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.5 Critical (Estimated)"
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "tldr": "A critical vulnerability was discovered in RubyGems that could have allowed any malicious gem publisher to execute arbitrary code on the RubyGems registry server. This flaw could compromise the integrity of the gem distribution system.",
+      "action": "RubyGems maintainers should apply the patch immediately. Developers should ensure they are using updated RubyGems clients that connect to a secured registry. Monitor for any signs of tampering with published gems.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "RubyGems registry server software, specific versions prior to the vendor patch.",
+      "how_to_determine_impact": "For administrators of private RubyGems registries, verify server software version against vendor advisories. For developers, ensure your gem client is updated and configured to use official, patched registries.",
+      "tanium_query_hint": "Identify servers running RubyGems registry software. Check installed RubyGems server package versions. Inspect system logs for unusual process execution or network activity on registry servers.",
+      "rapid7_query_hint": "Scan internal RubyGems registry servers for 'RubyGems' vulnerabilities. Monitor for suspicious activity on servers hosting gem repositories. Review vulnerability alerts related to RubyGems.",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "9.0 High"
+    },
+    {
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "tldr": "A critical vulnerability has been identified in Erlang/OTP's TLS implementation. This flaw could allow attackers to impersonate legitimate servers, facilitating the interception and decryption of encrypted traffic passing through vulnerable Erlang/OTP applications.",
+      "action": "Organizations using Erlang/OTP should immediately apply available patches to update their TLS implementation. Verify that all Erlang/OTP applications are using secure TLS configurations. Monitor for suspicious certificate warnings or traffic anomalies.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Erlang/OTP versions with vulnerable TLS implementations, specific versions prior to vendor patch.",
+      "how_to_determine_impact": "Check Erlang/OTP application environments for the installed Erlang/OTP version. Consult vendor advisories for specific vulnerable ranges. Review TLS configurations within Erlang applications.",
+      "tanium_query_hint": "Get Running Processes Name and Path and Command Line from all machines with Process Name contains 'erl' or 'beam.smp'. Get Installed Packages versions for 'Erlang' or 'OTP'.",
+      "rapid7_query_hint": "Scan systems running Erlang/OTP for known vulnerabilities related to TLS. Filter assets by 'Erlang/OTP' installations. Look for network traffic anomalies indicative of intercepted TLS sessions.",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "8.5 High"
     }
   ],
-  "insurance": [],
+  "insurance": [
+    {
+      "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "tldr": "Canadian insurance provider Pacific Blue Cross is investigating a significant cyber incident. The attack affected some of its systems and resulted in its website being taken offline. Details on the nature or scope of the attack are still emerging.",
+      "action": "Customers of Pacific Blue Cross should monitor their accounts and financial statements for any suspicious activity. Be wary of phishing attempts or unsolicited communications claiming to be from the provider.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "source": "BleepingComputer"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -33243,6 +33254,119 @@
         "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.5 Critical (Estimated)",
         "category": "vulns"
+      }
+    ],
+    "2026-12-01": [
+      {
+        "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+        "tldr": "easyDNS, a Canadian domain name registrar, suffered a data breach where attackers accessed customer AWS keys and mail password hashes. This breach has led to reported misuse of the compromised AWS keys. Customers' personal information was also exposed.",
+        "action": "easyDNS customers should immediately change their mail passwords and rotate any AWS keys associated with their easyDNS accounts. Organizations using easyDNS should review AWS logs for suspicious activity.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Turnitin confirms student data exposed in education platform breach",
+        "tldr": "Education technology company Turnitin confirmed that a cyberattack between October 1 and November 23 led to unauthorized access to certain systems. This breach resulted in the exposure of student data from their education platform.",
+        "action": "Students and educational institutions using Turnitin should be vigilant for phishing attempts. Turnitin users should monitor for unusual account activity and consider changing passwords.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+        "tldr": "German drugstore retailer dm notified customers of a data breach originating from Bazaarvoice, a third-party service used for product reviews. Personal information of dm customers was exposed due to unauthorized access at Bazaarvoice.",
+        "action": "Customers of dm who used Bazaarvoice for product reviews should be alert for phishing and other social engineering attacks. Change passwords for any accounts that reused credentials.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "RuneScape dev discloses breach, warns players to change passwords",
+        "tldr": "Jagex, the developer of RuneScape, announced a data breach where attackers stole player data after compromising their systems. Players are advised to change their passwords immediately.",
+        "action": "All RuneScape players should change their passwords for their game accounts and any other accounts where they might have reused the same credentials. Enable multi-factor authentication if available.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+        "tldr": "A critical vulnerability, CVE-2026-125812, in the WordPress WP Rocket caching plugin is being actively exploited. This flaw allows attackers to execute arbitrary PHP code on affected WordPress sites, leading to potential site compromise.",
+        "action": "Immediately update the WP Rocket plugin to the latest patched version. Scan WordPress sites for indicators of compromise, especially those using older versions of WP Rocket.",
+        "cve_ids": [
+          "CVE-2026-125812"
+        ],
+        "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "WordPress WP Rocket caching plugin versions prior to the latest patch",
+        "how_to_determine_impact": "Check WordPress sites for the installed WP Rocket plugin. Verify the installed version against the vendor's security advisory. Look for unusual PHP files or modifications in the WordPress installation directory.",
+        "tanium_query_hint": "Get Installed Applications Name and Version from all machines with 'WordPress' and 'WP Rocket' in their installed applications list. Alternatively, 'Get File Content[<path_to_plugin_version_file>]' if direct file access is possible.",
+        "rapid7_query_hint": "Search for vulnerability ID 'CVE-2026-125812' in InsightVM. Filter assets by 'WordPress' and 'WP Rocket' plugin presence and version. Look for web server logs showing suspicious requests related to PHP execution.",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+        "tldr": "A critical vulnerability exists in RabbitMQ's OAuth2 implementation, potentially allowing an attacker to gain administrative access without requiring any credentials. This flaw could lead to full control over RabbitMQ instances.",
+        "action": "Review RabbitMQ configurations for OAuth2 usage. Apply the latest security patches for RabbitMQ immediately. Restrict network access to RabbitMQ management interfaces.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "RabbitMQ versions utilizing OAuth2 for authentication, specific versions prior to vendor patch",
+        "how_to_determine_impact": "Inspect RabbitMQ server configurations (rabbitmq.conf or similar) for OAuth2 authentication being enabled. Check RabbitMQ logs for suspicious login attempts without credentials.",
+        "tanium_query_hint": "Get File Content['/etc/rabbitmq/rabbitmq.conf'] and search for 'auth_backends.oauth2'. Check running RabbitMQ process versions.",
+        "rapid7_query_hint": "Search for 'RabbitMQ OAuth2' in InsightVM. Perform authenticated scans on RabbitMQ instances to detect vulnerable configurations. Look for related logs in InsightIDR.",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+        "tldr": "A critical vulnerability was discovered in RubyGems that could have allowed any malicious gem publisher to execute arbitrary code on the RubyGems registry server. This flaw could compromise the integrity of the gem distribution system.",
+        "action": "RubyGems maintainers should apply the patch immediately. Developers should ensure they are using updated RubyGems clients that connect to a secured registry. Monitor for any signs of tampering with published gems.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "RubyGems registry server software, specific versions prior to the vendor patch.",
+        "how_to_determine_impact": "For administrators of private RubyGems registries, verify server software version against vendor advisories. For developers, ensure your gem client is updated and configured to use official, patched registries.",
+        "tanium_query_hint": "Identify servers running RubyGems registry software. Check installed RubyGems server package versions. Inspect system logs for unusual process execution or network activity on registry servers.",
+        "rapid7_query_hint": "Scan internal RubyGems registry servers for 'RubyGems' vulnerabilities. Monitor for suspicious activity on servers hosting gem repositories. Review vulnerability alerts related to RubyGems.",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "9.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+        "tldr": "A critical vulnerability has been identified in Erlang/OTP's TLS implementation. This flaw could allow attackers to impersonate legitimate servers, facilitating the interception and decryption of encrypted traffic passing through vulnerable Erlang/OTP applications.",
+        "action": "Organizations using Erlang/OTP should immediately apply available patches to update their TLS implementation. Verify that all Erlang/OTP applications are using secure TLS configurations. Monitor for suspicious certificate warnings or traffic anomalies.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Erlang/OTP versions with vulnerable TLS implementations, specific versions prior to vendor patch.",
+        "how_to_determine_impact": "Check Erlang/OTP application environments for the installed Erlang/OTP version. Consult vendor advisories for specific vulnerable ranges. Review TLS configurations within Erlang applications.",
+        "tanium_query_hint": "Get Running Processes Name and Path and Command Line from all machines with Process Name contains 'erl' or 'beam.smp'. Get Installed Packages versions for 'Erlang' or 'OTP'.",
+        "rapid7_query_hint": "Scan systems running Erlang/OTP for known vulnerabilities related to TLS. Filter assets by 'Erlang/OTP' installations. Look for network traffic anomalies indicative of intercepted TLS sessions.",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.5 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
+        "tldr": "Canadian insurance provider Pacific Blue Cross is investigating a significant cyber incident. The attack affected some of its systems and resulted in its website being taken offline. Details on the nature or scope of the attack are still emerging.",
+        "action": "Customers of Pacific Blue Cross should monitor their accounts and financial statements for any suspicious activity. Be wary of phishing attempts or unsolicited communications claiming to be from the provider.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+        "source": "BleepingComputer",
+        "category": "insurance"
       }
     ]
   }
