@@ -2,107 +2,114 @@
   "breaches": [
     {
       "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-      "tldr": "Hackers breached Canada's military export permit system, suspected to be an AI-assisted attack. This incident likely exposed sensitive government data related to military exports, raising concerns about national security information.",
-      "action": "Review access logs for the military export permit system and related infrastructure for unusual activity. Implement enhanced monitoring for AI-driven attack patterns and secure critical government data.",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
       "source": "The Hacker News"
     },
     {
       "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "tldr": "easyDNS suffered a breach exposing customer AWS keys and mail password hashes. Reports indicate these stolen credentials have been misused, leading to potential unauthorized access to customer cloud resources and email accounts.",
-      "action": "All easyDNS customers should immediately rotate their AWS keys and change mail passwords. Review AWS logs for unauthorized activity and enforce multi-factor authentication (MFA) on all critical accounts.",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
       "source": "The Hacker News"
     },
     {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "tldr": "The \"React2Keys\" campaign, an automated AI-powered credential theft operation, has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. This indicates widespread compromise of enterprise secrets.",
-      "action": "Organizations should review their security logs for indicators of compromise related to \"React2Keys.\" Implement stronger authentication mechanisms, including MFA, and enforce regular credential rotation for all users.",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-      "source": "BleepingComputer"
+      "source_url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "source": "The Hacker News"
     },
     {
-      "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
-      "tldr": "The College Board, administrator of the SAT, suffered a breach in an AI-assisted attack. This incident potentially exposed sensitive student data, raising concerns about privacy and exam integrity for millions of students.",
-      "action": "Students who use College Board services should monitor their personal information for signs of misuse. College Board should conduct a thorough investigation and enhance its security posture against AI-driven threats.",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "tldr": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "source": "BleepingComputer"
+    }
+  ],
+  "ransomware": [
+    {
+      "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
       "source": "SecurityWeek"
     }
   ],
-  "ransomware": [],
   "vulns": [
     {
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
-      "tldr": "A critical vulnerability, CVE-2026-125812, in the WordPress WP Rocket caching plugin is being actively exploited by hackers. This flaw allows arbitrary PHP code execution (RCE), leading to website breaches.",
-      "action": "Immediately update the WP Rocket plugin to the latest patched version. Implement web application firewall (WAF) rules to block known exploit attempts and scan WordPress sites for compromise.",
-      "cve_ids": [
-        "CVE-2026-125812"
-      ],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "WP Rocket caching plugin for WordPress, all versions prior to the patched release. Check vendor advisories for exact version ranges, typically versions 3.x before 3.y.z (where 3.y.z is the patched version).",
-      "how_to_determine_impact": "Identify all WordPress installations. For each, verify if the WP Rocket plugin is installed and check its version. Access the WordPress admin panel > Plugins, or check the plugin folder `wp-content/plugins/wp-rocket/` for version. Vulnerable sites may show signs of webshells or altered files.",
-      "tanium_query_hint": "Get Installed Applications from all machines with 'WordPress' and 'WP Rocket'. Supplement with 'Get File Version' from 'wp-content/plugins/wp-rocket/wp-rocket.php' for exact version number. Look for suspicious PHP files in wp-content.",
-      "rapid7_query_hint": "vulnerability.cve:CVE-2026-125812 OR (software.name='WP Rocket' AND software.version < 'latest_patched_version') OR (asset.software.name='WordPress' AND asset.software.name='WP Rocket')",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
+      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
+    },
+    {
+      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
+    },
+    {
+      "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
     },
     {
       "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-      "tldr": "Hackers are actively exploiting vulnerabilities in Rejetto HFS (HTTP File Server) to compromise Check Point servers. CISA has issued warnings on two related flaws, confirming active exploitation and severe risk.",
-      "action": "Immediately cease use of Rejetto HFS if it's not essential. If in use, patch to the latest secure version. Review Check Point server logs and any systems running HFS for indicators of compromise (IOCs) and unauthorized access.",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
       "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "Rejetto HFS (HTTP File Server), specific vulnerable versions not explicitly stated but generally older, unpatched installations. Assumed to be versions prior to the fix for CISA-flagged flaws.",
-      "how_to_determine_impact": "Identify all systems running 'Rejetto HFS' (HFS.exe process or installation directory). Check web server logs for suspicious requests or file uploads. Inspect connected Check Point servers for unusual activity or unauthorized configuration changes.",
-      "tanium_query_hint": "Get Running Processes contains 'HFS.exe' or 'Get Installed Applications' contains 'Rejetto HFS'. Check for unusual outbound connections from affected machines.",
-      "rapid7_query_hint": "software.name='Rejetto HFS' AND vulnerability.exploit_status='Active' OR asset.tag='Check Point Server' AND vulnerability.exploit_status='Active'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "'4HTTP2SHELL' Cacti Vulnerability Exploited in Attacks",
-      "tldr": "A critical vulnerability, identified as '4HTTP2SHELL', in the Cacti network monitoring tool is currently being exploited in active attacks. This flaw likely grants attackers shell access to compromised systems.",
-      "action": "Immediately apply all available security patches for Cacti. Conduct a forensic analysis of all Cacti installations for signs of compromise, including unexpected files or processes.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "active_exploitation": true,
-      "affected_versions": "Cacti, specific vulnerable versions not stated. Assumed to be previous unpatched versions affected by the '4HTTP2SHELL' vulnerability.",
-      "how_to_determine_impact": "Locate all Cacti installations. Verify current Cacti version against vendor advisories for '4HTTP2SHELL'. Check system logs, web server logs, and Cacti logs for suspicious activity, unusual process execution, or unauthorized file modifications.",
-      "tanium_query_hint": "Get Installed Applications from all machines with 'Cacti'. Check for suspicious network connections from Cacti servers. Look for unexpected files in the Cacti web root.",
-      "rapid7_query_hint": "software.name='Cacti' AND vulnerability.exploit_status='Active' AND vulnerability.title CONTAINS '4HTTP2SHELL'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "tldr": "A critical vulnerability exists in the RabbitMQ OAuth2 plugin, which could allow an unauthenticated attacker to bypass authentication and gain administrative access to the RabbitMQ instance.",
-      "action": "Immediately update RabbitMQ and its OAuth2 plugin to the latest patched versions. If the OAuth2 plugin is not strictly necessary, consider disabling it until a patch can be applied. Review RabbitMQ logs for any unauthorized administrative access attempts.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "RabbitMQ installations utilizing the OAuth2 plugin. Specific vulnerable versions would be detailed in the official RabbitMQ security advisory (e.g., versions before x.y.z).",
-      "how_to_determine_impact": "Identify all RabbitMQ servers. Check if the OAuth2 plugin is enabled and determine its version. Consult official RabbitMQ documentation or advisories for affected version ranges and patching instructions.",
-      "tanium_query_hint": "Get Installed Applications from all machines with 'RabbitMQ'. Check for the presence of the OAuth2 plugin files or configuration.",
-      "rapid7_query_hint": "software.name='RabbitMQ' AND software.feature='OAuth2 Plugin' AND vulnerability.severity='Critical'",
+      "affected_versions": "Check vendor advisories for specific version ranges.",
+      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+      "tanium_query_hint": "Get Running Processes matching service name",
+      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.8 Critical"
+      "cvss_score": "7.8 High"
     }
   ],
   "insurance": [
     {
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
-      "tldr": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. The nature and extent of the compromise are currently under investigation.",
-      "action": "Customers of Pacific Blue Cross should be vigilant for phishing attempts and monitor their financial accounts and credit reports for any suspicious activity. The company should conduct a thorough forensic investigation and implement enhanced security measures.",
+      "tldr": "Canadian insurance provider Pacific Blue Cross is investigating a major cyber incident that affected some of its systems and took its website offline. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
       "source": "BleepingComputer"
@@ -33425,6 +33432,72 @@
         "rapid7_query_hint": "software.name='Cacti' AND vulnerability.exploit_status='Active' AND vulnerability.title CONTAINS '4HTTP2SHELL'",
         "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+        "source": "SecurityWeek",
+        "category": "ransomware"
+      },
+      {
+        "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
         "category": "vulns"
       }
     ]
