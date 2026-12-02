@@ -1,94 +1,120 @@
 {
   "breaches": [
     {
-      "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
-      "tldr": "Osaic Wealth suffered a significant data breach impacting approximately 3.3 million individuals, exposing sensitive personal and financial data. The incident highlights ongoing risks to financial institution repositories and third-party data handlers.",
-      "action": "Review data loss prevention policies, audit access logs for affected systems, and notify impacted customers according to regulatory requirements.",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "easyDNS Data Breach Impacts Customer Information",
-      "tldr": "easyDNS suffered a security breach that exposed customer account and configuration information. Attackers leveraged unauthorized access vectors to exfiltrate proprietary data from the domain management infrastructure.",
-      "action": "Enforce multi-factor authentication for all DNS administrative accounts, audit API keys, and review recent account activity logs.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
-      "tldr": "The Canadian government confirmed that sensitive data was stolen during a sophisticated cyberattack affecting its export permit system. Officials noted the growing prevalence of AI-assisted tactics used by threat actors.",
-      "action": "Perform immediate threat hunting across federal and critical infrastructure networks for anomalous API queries and unauthorized data staging.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-      "source": "SecurityWeek"
-    }
-  ],
-  "ransomware": [],
-  "vulns": [
-    {
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "tldr": "Hewlett Packard Enterprise released emergency patches to resolve 21 vulnerabilities in its Networking Central On-Premises management platform, which includes two maximum-severity hardcoded credential flaws allowing unauthenticated access.",
-      "action": "Apply the latest security updates immediately and inspect the network infrastructure for exposed management interfaces.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-      "source": "BleepingComputer",
-      "active_exploitation": false,
-      "affected_versions": "HPE Networking Central On-Premises (COP) platform prior to patched versions",
-      "how_to_determine_impact": "Query asset management databases to identify instances of HPE Networking COP deployed within the environment and verify build versions.",
-      "tanium_query_hint": "Get Installed Applications with Software Name containing 'HPE Networking COP'",
-      "rapid7_query_hint": "vulnerability.title ~ 'HPE Networking COP' OR software ~ 'HPE Networking COP'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-      "tldr": "A critical vulnerability affecting the Typo3 Content Management System has been actively targeted in malicious exploitation campaigns in the wild. Attackers are leveraging the flaw to compromise website integrity and execute unauthorized actions.",
-      "action": "Update Typo3 CMS instances to the latest secure release and inspect web server logs for suspicious payload injections.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "active_exploitation": true,
-      "affected_versions": "Typo3 CMS versions prior to the latest vendor security patch",
-      "how_to_determine_impact": "Scan web hosting directories and application inventories to detect running versions of Typo3 CMS.",
-      "tanium_query_hint": "Get File Version['*/typo3/sysext/*']",
-      "rapid7_query_hint": "vulnerability.title ~ 'Typo3' OR software ~ 'Typo3'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.8 High"
-    },
-    {
-      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-      "tldr": "A critical vulnerability in the popular WordPress plugin WP Rocket is actively being exploited in the wild just days after vendor patches were released. The flaw allows attackers to bypass security controls and compromise target websites.",
-      "action": "Immediately update the WP Rocket plugin to the latest patched version across all managed WordPress installations.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-      "source": "SecurityWeek",
-      "active_exploitation": true,
-      "affected_versions": "WP Rocket WordPress plugin versions prior to patch",
-      "how_to_determine_impact": "Audit WordPress plugin inventories via database queries or file system scans to locate vulnerable WP Rocket versions.",
-      "tanium_query_hint": "Get File Version['*/wp-content/plugins/wp-rocket/*']",
-      "rapid7_query_hint": "vulnerability.title ~ 'WP Rocket' OR plugin ~ 'wp-rocket'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.1 Critical"
+      "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News"
     },
     {
       "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "tldr": "A security vulnerability in Docker Sandboxes allows malicious agent kit updates to compromise isolated development environments and exfiltrate developers' AI API keys. Threat actors are distributing tainted code updates to capture credentials.",
-      "action": "Update Docker Sandboxes and review all third-party AI coding agent packages for unauthorized modifications or credential exposure.",
+      "tldr": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "Docker Sandboxes versions prior to fix",
-      "how_to_determine_impact": "Inspect developer workstations and build nodes running Docker Sandboxes and verify installed agent kit versions.",
-      "tanium_query_hint": "Get Process Running with Name containing 'docker'",
-      "rapid7_query_hint": "vulnerability.title ~ 'Docker Sandboxes' OR software ~ 'Docker'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "tldr": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+      "source": "SecurityWeek"
     }
   ],
-  "insurance": [],
+  "ransomware": [
+    {
+      "title": "Awaiting Fresh Intelligence",
+      "tldr": "No automated categorization found for this cycle.",
+      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "cve_ids": [],
+      "source_url": "",
+      "source": "System"
+    }
+  ],
+  "vulns": [
+    {
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
+    },
+    {
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
+    },
+    {
+      "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
+    },
+    {
+      "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
+    }
+  ],
+  "insurance": [
+    {
+      "title": "Awaiting Fresh Intelligence",
+      "tldr": "No automated categorization found for this cycle.",
+      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "cve_ids": [],
+      "source_url": "",
+      "source": "System"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -33565,6 +33591,97 @@
         "rapid7_query_hint": "vulnerability.title ~ 'Docker Sandboxes' OR software ~ 'Docker'",
         "remediation_priority": "High next patch cycle",
         "cvss_score": "7.8 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Canada says AI-driven attack breached its export permit system",
+        "tldr": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
         "category": "vulns"
       }
     ]
