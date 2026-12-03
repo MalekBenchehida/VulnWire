@@ -2,16 +2,16 @@
   "breaches": [
     {
       "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
-      "tldr": "The Port of Rotterdam Authority suffered a cyberattack resulting in threat actors gaining unauthorized access to employees' personal information. Investigations are ongoing to determine the full scope and impact of the compromised data.",
-      "action": "Notify potentially affected personnel, review access controls to human resources systems, and monitor for downstream credential stuffing or phishing attempts using stolen employee details.",
+      "tldr": "Threat actors gained unauthorized access to the Port of Rotterdam Authority's networks, resulting in the exposure of sensitive employee personal information. Investigations are currently underway to scope the full extent of the data exfiltration.",
+      "action": "Review employee data access controls, audit authentication logs for anomalous access patterns, and monitor for leaked credentials related to organizational assets.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
       "source": "BleepingComputer"
     },
     {
       "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
-      "tldr": "Independent broker-dealer and investment adviser Osaic Wealth experienced a major security breach that exposed sensitive personal information belonging to approximately 3.3 million individuals. The firm has begun notifying impacted customers regarding the exposure.",
-      "action": "Ensure strict monitoring of accounts associated with affected clients, offer credit monitoring services, and review perimeter defenses for compromised broker-dealer system endpoints.",
+      "tldr": "Independent broker-dealer and investment adviser Osaic Wealth experienced a security breach that compromised sensitive personal information belonging to approximately 3.3 million individuals. The firm has begun notifying affected customers.",
+      "action": "Ensure all impacted individuals and customers are alerted, enforce strict credential resets, and verify third-party data storage protections.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
       "source": "BleepingComputer"
@@ -20,16 +20,16 @@
   "ransomware": [
     {
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "tldr": "Foxconn confirmed experiencing a server compromise accompanied by a $15 million extortion demand from cybercriminals. Threat actors typically attempt to exfiltrate proprietary data and deploy ransomware in such campaigns.",
-      "action": "Review enterprise network segmentation, ensure robust offline backups are maintained, and audit privileged accounts for unauthorized access.",
+      "tldr": "Electronics manufacturing giant Foxconn confirmed a server breach after threat actors launched a $15 million extortion attempt. The attackers claim to have exfiltrated proprietary data and internal systems files.",
+      "action": "Isolate targeted network segments, check backups for integrity, and monitor for unauthorized data egress or extortion communications.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
       "source": "SecurityWeek"
     },
     {
       "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "tldr": "Professional services giant Accenture responded to public data theft claims made by the INC Ransomware group. The group alleges it successfully stole internal data during a targeted intrusion.",
-      "action": "Audit external-facing infrastructure, verify incident response readiness, and ensure continuous monitoring for anomalous data staging and egress traffic.",
+      "tldr": "Accenture is actively responding to claims made by the INC Ransomware group asserting they stole internal data from the professional services firm. Incident response teams are investigating the legitimacy and scope of the alleged compromise.",
+      "action": "Audit endpoint detection mechanisms for INC ransomware artifacts and verify segmentation between corporate IT and client delivery environments.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
       "source": "SecurityWeek"
@@ -38,70 +38,70 @@
   "vulns": [
     {
       "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-      "tldr": "A critical vulnerability in CODESYS industrial automation software allows unauthenticated remote attackers to take complete control of industrial controllers. This poses severe safety and operational risks to affected manufacturing and critical infrastructure environments.",
-      "action": "Apply vendor-supplied patches immediately and restrict network access to industrial control systems using strict firewall rules and network segmentation.",
+      "tldr": "A critical vulnerability in CODESYS industrial controllers permits unauthenticated attackers to execute commands and take over operational devices without requiring any administrative password.",
+      "action": "Apply vendor-supplied patches immediately and ensure industrial control systems are isolated from external networks and direct internet exposure.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "CODESYS Control runtime versions prior to patched releases",
-      "how_to_determine_impact": "Inspect software inventory for CODESYS Control runtime deployments on industrial automation hardware and PLCs.",
-      "tanium_query_hint": "Get Installed Applications from all machines where Application Name contains 'CODESYS'",
-      "rapid7_query_hint": "vulnerability.title ~ 'CODESYS'",
+      "affected_versions": "CODESYS Control runtime environments prior to official security patch releases",
+      "how_to_determine_impact": "Inspect network boundaries for exposed CODESYS management ports and review software inventory reports for deployed CODESYS runtime versions.",
+      "tanium_query_hint": "Get Installed Applications containing 'CODESYS' or query file paths for CODESYS control components.",
+      "rapid7_query_hint": "search=codesys or vulnerability.title ~ 'CODESYS'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "tldr": "A critical vulnerability affecting vBulletin discussion board software has received a public exploit enabling unauthenticated remote code execution (RCE). Attackers can leverage this flaw to fully compromise underlying web servers.",
-      "action": "Apply the latest security patches from vBulletin immediately or temporarily disable vulnerable forum instances until updates can be deployed.",
+      "tldr": "A critical vulnerability affecting vBulletin forum software has received a public exploit, allowing unauthenticated remote code execution on vulnerable installations.",
+      "action": "Apply emergency patches provided by vBulletin or temporarily take affected forum instances offline until updates are verified and deployed.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
       "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "vBulletin versions prior to the latest security patch",
-      "how_to_determine_impact": "Scan web servers and application inventories for instances running vBulletin software.",
-      "tanium_query_hint": "Get File Version from paths containing 'vbulletin' or search web root directories",
-      "rapid7_query_hint": "vulnerability.title ~ 'vBulletin'",
+      "affected_versions": "vBulletin versions prior to the latest security advisory patch level",
+      "how_to_determine_impact": "Check web server directories and asset management inventories for active vBulletin installations and verify package versions via administrative panels or file signatures.",
+      "tanium_query_hint": "Get File Version['/var/www/html/includes/version.php'] or query for processes running PHP web applications.",
+      "rapid7_query_hint": "vulnerability.title ~ 'vBulletin' and root_site contains web servers",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-      "tldr": "A critical vulnerability in JetBrains TeamCity permits unauthenticated threat actors to hijack build agents. This flaw can allow malicious actors to inject code into software supply chain build pipelines.",
-      "action": "Update JetBrains TeamCity servers to the latest fixed version and audit build agent execution logs for unauthorized activities.",
+      "tldr": "An unauthenticated vulnerability in JetBrains TeamCity enables remote attackers to hijack continuous integration build agents, potentially leading to supply chain compromise.",
+      "action": "Upgrade TeamCity servers immediately to the patched vendor version and restrict network access to TeamCity management interfaces.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "JetBrains TeamCity versions prior to patched releases",
-      "how_to_determine_impact": "Query software inventory or server processes for JetBrains TeamCity server and agent installations.",
-      "tanium_query_hint": "Get Installed Applications where Application Name contains 'TeamCity'",
-      "rapid7_query_hint": "vulnerability.title ~ 'TeamCity'",
+      "affected_versions": "JetBrains TeamCity versions prior to recent patch releases",
+      "how_to_determine_impact": "Query software asset databases for instances running JetBrains TeamCity and inspect build agent logs for unauthorized task execution.",
+      "tanium_query_hint": "Get Installed Applications containing 'TeamCity' or check service names matching 'JetBrains TeamCity'.",
+      "rapid7_query_hint": "vulnerability.title ~ 'TeamCity' or service.name = 'teamcity'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.0 Critical"
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Django Patches 'Django4Shell' Flaw Leading to RCE",
-      "tldr": "The Django software foundation released security updates to patch the 'Django4Shell' vulnerability, which can lead to remote code execution. Web applications utilizing affected versions of the framework are at high risk.",
-      "action": "Upgrade Django frameworks across all Python-based web applications to the patched version immediately.",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "tldr": "A long-standing Linux kernel vulnerability dating back 21 years allows remote attackers to bypass packet filter firewall rules by leveraging specially crafted IPv6 packets.",
+      "action": "Update the Linux kernel to the latest distribution-provided packages that include the security fix for the IPv6 packet parsing issue.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-      "source": "SecurityWeek",
+      "source_url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaws-lets-hackers-bypass-firewall-rules/",
+      "source": "BleepingComputer",
       "active_exploitation": false,
-      "affected_versions": "Django web framework versions vulnerable to Django4Shell",
-      "how_to_determine_impact": "Inspect Python environment dependency files (e.g., requirements.txt, poetry.lock) for vulnerable Django package versions.",
-      "tanium_query_hint": "Get File Details from paths containing 'django' and check version metadata",
-      "rapid7_query_hint": "vulnerability.title ~ 'Django'",
+      "affected_versions": "Linux kernel versions spanning the past 21 years prior to current distribution backports",
+      "how_to_determine_impact": "Run kernel version check scripts across Linux server fleets to identify unpatched operating system kernels.",
+      "tanium_query_hint": "Get Computer Details matching Linux OS and check kernel release sensor version.",
+      "rapid7_query_hint": "os.family = 'Linux' and vulnerability.title ~ 'kernel'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.8 High"
+      "cvss_score": "8.5 High"
     }
   ],
   "insurance": [
     {
       "title": "UK announces ransomware payment ban for public sector orgs",
-      "tldr": "The United Kingdom government has announced an official ban preventing public sector organizations and critical national infrastructure providers from making extortion payments to ransomware gangs. This policy shift aims to reduce the financial incentive for cybercriminal groups.",
-      "action": "Review public sector and critical infrastructure compliance frameworks to ensure incident response playbooks align with the new ransomware payment prohibition.",
+      "tldr": "The United Kingdom government officially announced a ban preventing public sector organizations and critical national infrastructure providers from paying extortion demands to ransomware gangs.",
+      "action": "Review organizational incident response plans, update legal and compliance risk registers, and ensure robust, immutable backup architectures are in place to guarantee recoverability without ransom payments.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
       "source": "BleepingComputer"
@@ -33842,6 +33842,22 @@
         "rapid7_query_hint": "vulnerability.title ~ 'CODESYS'",
         "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+        "tldr": "A long-standing Linux kernel vulnerability dating back 21 years allows remote attackers to bypass packet filter firewall rules by leveraging specially crafted IPv6 packets.",
+        "action": "Update the Linux kernel to the latest distribution-provided packages that include the security fix for the IPv6 packet parsing issue.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaws-lets-hackers-bypass-firewall-rules/",
+        "source": "BleepingComputer",
+        "active_exploitation": false,
+        "affected_versions": "Linux kernel versions spanning the past 21 years prior to current distribution backports",
+        "how_to_determine_impact": "Run kernel version check scripts across Linux server fleets to identify unpatched operating system kernels.",
+        "tanium_query_hint": "Get Computer Details matching Linux OS and check kernel release sensor version.",
+        "rapid7_query_hint": "os.family = 'Linux' and vulnerability.title ~ 'kernel'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.5 High",
         "category": "vulns"
       }
     ]
