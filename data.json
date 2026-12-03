@@ -1,120 +1,103 @@
 {
   "breaches": [
     {
-      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "tldr": "Threat actors successfully infiltrated the Port of Rotterdam Authority network and accessed sensitive employee personal information. Investigations are ongoing to determine the full scope of the unauthorized access and data exfiltration.",
+      "action": "Review access logs for anomalous behavior, check for compromised credentials, and notify potentially affected employees in accordance with local data protection regulations.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "tldr": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "tldr": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "tldr": "Independent broker-dealer and investment adviser Osaic Wealth experienced a security breach that exposed sensitive personal identifiable information affecting approximately 3.3 million individuals. Affected parties are currently being notified by the firm.",
+      "action": "Ensure continuous monitoring for any unauthorized financial transactions or credential stuffing attempts targeting associated accounts, and enforce strict identity verification steps.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-      "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "tldr": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "UK announces ransomware payment ban for public sector orgs",
+      "tldr": "The United Kingdom has officially enacted a ban preventing public sector organizations and critical national infrastructure providers from making ransom payments to cybercriminal groups. This move aims to cut off funding channels for threat actors and bolster organizational resilience.",
+      "action": "Update incident response plans and backup recovery strategies for public sector and CNI entities to ensure continuity without relying on ransom payments.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "tldr": "Professional services giant Accenture has issued a response following claims made by the INC ransomware group regarding alleged data theft. Security teams are monitoring for potential downstream impact or exposure.",
+      "action": "Review third-party risk assessments, audit vendor access privileges, and monitor dark web threat intelligence feeds for leaked corporate assets.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "source": "SecurityWeek"
     }
   ],
   "vulns": [
     {
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "tldr": "A critical vulnerability in vBulletin allows unauthenticated remote code execution with a public exploit now available in the wild. Attackers can leverage this flaw to fully compromise unpatched forum installations.",
+      "action": "Apply official vendor security patches immediately or temporarily take vulnerable vBulletin instances offline if patching is not feasible.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "All unsupported and currently active versions vulnerable to the unauthenticated RCE flaw",
+      "how_to_determine_impact": "Identify all running instances of vBulletin across web server assets and verify version strings against vendor advisory guidelines.",
+      "tanium_query_hint": "Get Installed Applications containing 'vBulletin' or run file integrity monitoring for web root directories.",
+      "rapid7_query_hint": "vulnerability.title ~ 'vBulletin' AND service.port = 80 or service.port = 443",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "tldr": "A critical security flaw in JetBrains TeamCity permits unauthenticated threat actors to hijack build agents and execute arbitrary commands. This represents a severe supply chain risk for development environments.",
+      "action": "Upgrade TeamCity servers immediately to the patched versions provided by JetBrains and audit build agent logs for unauthorized tasks.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "JetBrains TeamCity prior to the latest security patch release",
+      "how_to_determine_impact": "Query software inventory and asset management systems to locate all active TeamCity server and build agent instances.",
+      "tanium_query_hint": "Get Installed Applications with Software Name matches 'TeamCity'",
+      "rapid7_query_hint": "vulnerability.title ~ 'TeamCity'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
       "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Hewlett Packard Enterprise (HPE) released emergency patches for two 10.0-rated critical vulnerabilities that could permit full appliance takeover and unrestricted data access. Immediate remediation is critical for enterprise infrastructure.",
+      "action": "Apply HPE patches immediately to all affected on-premises platforms and restrict management interfaces from public exposure.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "affected_versions": "HPE Central On-Premises Platform and specific appliance firmware versions",
+      "how_to_determine_impact": "Check network inventory for HPE appliance models and verify current firmware/software version strings.",
+      "tanium_query_hint": "Get Computer Details and check hardware manufacturer for 'Hewlett Packard Enterprise'",
+      "rapid7_query_hint": "vulnerability.title ~ 'HPE' AND cvss_score >= 10.0",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "10.0 Critical"
+    },
+    {
+      "title": "Django Patches 'Django4Shell' Flaw Leading to RCE",
+      "tldr": "The Django web framework team has patched a critical vulnerability dubbed 'Django4Shell' which leads to remote code execution. Web applications utilizing vulnerable framework versions are at risk of complete system compromise.",
+      "action": "Update Django to the latest patched releases across all application codebases.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+      "source": "SecurityWeek",
+      "active_exploitation": false,
+      "affected_versions": "Django web framework versions prior to the latest patch release",
+      "how_to_determine_impact": "Scan software bill of materials (SBOM) and dependency files (e.g., requirements.txt) for Django version usage.",
+      "tanium_query_hint": "Get File Details for requirements.txt or search package manager inventories for 'Django'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Django' AND vulnerability.description ~ 'RCE'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
-    },
-    {
-      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
-    },
-    {
-      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
-    },
-    {
-      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "cvss_score": "9.8 Critical"
     }
   ],
-  "insurance": [
-    {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
-      "cve_ids": [],
-      "source_url": "",
-      "source": "System"
-    }
-  ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -33723,6 +33706,108 @@
         "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
         "remediation_priority": "High next patch cycle",
         "cvss_score": "7.8 High",
+        "category": "vulns"
+      }
+    ],
+    "2026-12-03": [
+      {
+        "title": "Port of Rotterdam Authority discloses data breach after cyberattack",
+        "tldr": "Threat actors successfully infiltrated the Port of Rotterdam Authority network and accessed sensitive employee personal information. Investigations are ongoing to determine the full scope of the unauthorized access and data exfiltration.",
+        "action": "Review access logs for anomalous behavior, check for compromised credentials, and notify potentially affected employees in accordance with local data protection regulations.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+        "tldr": "Independent broker-dealer and investment adviser Osaic Wealth experienced a security breach that exposed sensitive personal identifiable information affecting approximately 3.3 million individuals. Affected parties are currently being notified by the firm.",
+        "action": "Ensure continuous monitoring for any unauthorized financial transactions or credential stuffing attempts targeting associated accounts, and enforce strict identity verification steps.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "UK announces ransomware payment ban for public sector orgs",
+        "tldr": "The United Kingdom has officially enacted a ban preventing public sector organizations and critical national infrastructure providers from making ransom payments to cybercriminal groups. This move aims to cut off funding channels for threat actors and bolster organizational resilience.",
+        "action": "Update incident response plans and backup recovery strategies for public sector and CNI entities to ensure continuity without relying on ransom payments.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+        "tldr": "Professional services giant Accenture has issued a response following claims made by the INC ransomware group regarding alleged data theft. Security teams are monitoring for potential downstream impact or exposure.",
+        "action": "Review third-party risk assessments, audit vendor access privileges, and monitor dark web threat intelligence feeds for leaked corporate assets.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+        "source": "SecurityWeek",
+        "category": "ransomware"
+      },
+      {
+        "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+        "tldr": "A critical vulnerability in vBulletin allows unauthenticated remote code execution with a public exploit now available in the wild. Attackers can leverage this flaw to fully compromise unpatched forum installations.",
+        "action": "Apply official vendor security patches immediately or temporarily take vulnerable vBulletin instances offline if patching is not feasible.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "All unsupported and currently active versions vulnerable to the unauthenticated RCE flaw",
+        "how_to_determine_impact": "Identify all running instances of vBulletin across web server assets and verify version strings against vendor advisory guidelines.",
+        "tanium_query_hint": "Get Installed Applications containing 'vBulletin' or run file integrity monitoring for web root directories.",
+        "rapid7_query_hint": "vulnerability.title ~ 'vBulletin' AND service.port = 80 or service.port = 443",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+        "tldr": "A critical security flaw in JetBrains TeamCity permits unauthenticated threat actors to hijack build agents and execute arbitrary commands. This represents a severe supply chain risk for development environments.",
+        "action": "Upgrade TeamCity servers immediately to the patched versions provided by JetBrains and audit build agent logs for unauthorized tasks.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "JetBrains TeamCity prior to the latest security patch release",
+        "how_to_determine_impact": "Query software inventory and asset management systems to locate all active TeamCity server and build agent instances.",
+        "tanium_query_hint": "Get Installed Applications with Software Name matches 'TeamCity'",
+        "rapid7_query_hint": "vulnerability.title ~ 'TeamCity'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+        "tldr": "Hewlett Packard Enterprise (HPE) released emergency patches for two 10.0-rated critical vulnerabilities that could permit full appliance takeover and unrestricted data access. Immediate remediation is critical for enterprise infrastructure.",
+        "action": "Apply HPE patches immediately to all affected on-premises platforms and restrict management interfaces from public exposure.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "HPE Central On-Premises Platform and specific appliance firmware versions",
+        "how_to_determine_impact": "Check network inventory for HPE appliance models and verify current firmware/software version strings.",
+        "tanium_query_hint": "Get Computer Details and check hardware manufacturer for 'Hewlett Packard Enterprise'",
+        "rapid7_query_hint": "vulnerability.title ~ 'HPE' AND cvss_score >= 10.0",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "10.0 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Django Patches 'Django4Shell' Flaw Leading to RCE",
+        "tldr": "The Django web framework team has patched a critical vulnerability dubbed 'Django4Shell' which leads to remote code execution. Web applications utilizing vulnerable framework versions are at risk of complete system compromise.",
+        "action": "Update Django to the latest patched releases across all application codebases.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
+        "source": "SecurityWeek",
+        "active_exploitation": false,
+        "affected_versions": "Django web framework versions prior to the latest patch release",
+        "how_to_determine_impact": "Scan software bill of materials (SBOM) and dependency files (e.g., requirements.txt) for Django version usage.",
+        "tanium_query_hint": "Get File Details for requirements.txt or search package manager inventories for 'Django'",
+        "rapid7_query_hint": "vulnerability.title ~ 'Django' AND vulnerability.description ~ 'RCE'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "9.8 Critical",
         "category": "vulns"
       }
     ]
