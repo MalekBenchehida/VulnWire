@@ -2,24 +2,24 @@
   "breaches": [
     {
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "tldr": "Attackers accessed a customer database containing the personal information of up to 14 million Australians at Woolworths Group, the largest supermarket chain in Australia and New Zealand.",
-      "action": "Notify potentially affected customers, monitor enterprise logs for unusual database queries, and review data access governance controls.",
+      "tldr": "Woolworths Group suffered a major data breach where attackers accessed a customer database exposing personal information belonging to up to 14 million individuals across Australia and New Zealand. The incident highlights ongoing risks within large retail customer databases.",
+      "action": "Notify potentially impacted customers immediately, monitor account activities for suspicious access, and review database access logs and privilege controls.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "source": "BleepingComputer"
     },
     {
-      "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "tldr": "Threat actors utilized automated AI tools to breach DoorDash systems and successfully exfiltrate customer information, compromising user records.",
-      "action": "Audit current AI agent defenses, restrict automated data access endpoints, and enforce stringent authentication protocols for internal systems.",
+      "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "tldr": "DoorDash experienced a compromise affecting user information following an AI-assisted attack vector. Threat actors leveraged modern attack methodologies to bypass standard safeguards.",
+      "action": "Enforce strong authentication mechanisms, monitor database access patterns for anomalous query behaviors, and alert impacted users.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+      "source": "SecurityWeek"
     },
     {
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "tldr": "A security breach at Acquia has exposed customer credentials, putting downstream environments at significant risk of unauthorized access.",
-      "action": "Rotate all API keys and administrative credentials associated with Acquia services immediately.",
+      "tldr": "Acquia disclosed a data breach that places customer credentials at risk of exposure. Attackers may attempt credential stuffing and further downstream access utilizing the leaked sets.",
+      "action": "Force password resets for all accounts associated with Acquia services and audit API tokens or keys for unauthorized usage.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
       "source": "SecurityWeek"
@@ -28,24 +28,24 @@
   "ransomware": [
     {
       "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "tldr": "The United Kingdom is advancing targeted legislation to legally prohibit hospitals, schools, and critical national infrastructure operators from paying ransoms to extortion groups.",
-      "action": "Review institutional incident response plans to ensure resilient offline backups are prioritized over extortion negotiation scenarios.",
+      "tldr": "The United Kingdom is advancing targeted legislation to completely ban hospitals, schools, and other critical infrastructure entities from paying ransoms to cybercriminal extortion groups.",
+      "action": "Review organizational incident response and backup resiliency plans to ensure continuous operation without reliance on extortion payouts.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/uk-advances-targeted-ransomware-payment-ban.html",
       "source": "The Hacker News"
     },
     {
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "tldr": "Foxconn confirmed a server-level security breach involving a $15 million extortion demand from threat actors holding proprietary data.",
-      "action": "Verify segmentation of critical server infrastructure and ensure network monitoring tools cover high-value internal segment gateways.",
+      "tldr": "Foxconn confirmed a server hack accompanied by a $15 million extortion demand from threat actors. The incident underscores targeted corporate extortion vectors.",
+      "action": "Perform robust threat hunting on enterprise servers, verify immutable backup integrity, and secure network perimeter access controls.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
       "source": "SecurityWeek"
     },
     {
       "title": "UK Advances Targeted Ransomware Payment Ban",
-      "tldr": "The UK government is pushing forward with targeted legislative bans prohibiting critical sectors from engaging with or paying ransomware threat actors.",
-      "action": "Align cybersecurity legal compliance guidelines with upcoming regulatory changes regarding extortion payments.",
+      "tldr": "The UK government has taken further legislative steps to advance a targeted ban on ransomware payments for essential and critical entities to reduce the financial incentive for cybercriminal gangs.",
+      "action": "Update organizational risk assessments and align incident response policies with upcoming regulatory frameworks regarding ransomware negotiations.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
       "source": "SecurityWeek"
@@ -54,68 +54,77 @@
   "vulns": [
     {
       "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "tldr": "Threat actors are actively exploiting a critical vulnerability in JetBrains TeamCity On-Premises to hijack build agents and execute malicious commands.",
-      "action": "Apply the official vendor hotfix or patch for TeamCity On-Premises immediately to prevent build agent compromise.",
+      "tldr": "Threat actors are actively targeting JetBrains TeamCity On-Premises environments to exploit a critical flaw tracked as CVE-2026-136858, successfully hijacking build agents to compromise software supply chains.",
+      "action": "Immediately patch JetBrains TeamCity On-Premises instances to the latest secure version and inspect build agent configurations for unauthorized artifacts.",
       "cve_ids": [
         "CVE-2026-136858"
       ],
       "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "JetBrains TeamCity On-Premises versions prior to the patched release",
-      "how_to_determine_impact": "Check software inventory for installed JetBrains TeamCity On-Premises instances and inspect build agent activity logs for unauthorized tasks.",
-      "tanium_query_hint": "Get Installed Applications matching \"TeamCity\" or check file versions of TeamCity binaries",
-      "rapid7_query_hint": "vulnerability.title ~ \"TeamCity\" OR cve = \"CVE-2026-136858\"",
+      "affected_versions": "JetBrains TeamCity On-Premises prior to patched releases",
+      "how_to_determine_impact": "Check TeamCity server version via the web administration interface or query installed software packages for TeamCity server installations.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'TeamCity'",
+      "rapid7_query_hint": "vulnerability.title ~ 'JetBrains TeamCity'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "OpenEMR healthcare software bugs exploited for credential theft",
-      "tldr": "Open-source OpenEMR electronic health records system contains multiple vulnerabilities that are actively exploited by threat actors within 24 hours of disclosure to perform credential theft.",
-      "action": "Upgrade OpenEMR deployments to the latest secure version and invalidate sessions for exposed user accounts.",
+      "tldr": "Multiple vulnerabilities in the open-source OpenEMR electronic health records system are actively being exploited in the wild for credential theft within 24 hours of public disclosure.",
+      "action": "Apply available security patches or configuration hardening guides for OpenEMR instances and review access logs for credential harvesting indicators.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "OpenEMR healthcare software unpatched prior versions",
-      "how_to_determine_impact": "Query software inventory for OpenEMR packages and inspect web server access logs for requests targeting authentication endpoints.",
-      "tanium_query_hint": "Get Installed Applications matching \"OpenEMR\"",
-      "rapid7_query_hint": "vulnerability.title ~ \"OpenEMR\"",
+      "affected_versions": "OpenEMR electronic health records system unpatched versions",
+      "how_to_determine_impact": "Inspect web server directories and package managers for OpenEMR deployments and compare against vendor version baselines.",
+      "tanium_query_hint": "Get File Version['OpenEMR']",
+      "rapid7_query_hint": "vulnerability.title ~ 'OpenEMR'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.8 High"
+      "cvss_score": "8.5 High"
     },
     {
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
-      "tldr": "Two critical-severity vulnerabilities in Veeam software, originally patched in August, are now being actively exploited in the wild.",
-      "action": "Verify that all Veeam backup servers have the August security patches fully applied and verify service integrity.",
+      "tldr": "Two critical-severity vulnerabilities affecting Veeam products, which were initially patched in August, are now seeing active exploitation campaigns in the wild.",
+      "action": "Verify that all Veeam backup servers have received the August security updates and scan for post-exploitation indicators.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Veeam backup products prior to August patch releases",
-      "how_to_determine_impact": "Check Veeam build versions across all backup infrastructure nodes against the vendor security bulletin.",
-      "tanium_query_hint": "Get Installed Applications matching \"Veeam\"",
-      "rapid7_query_hint": "vulnerability.title ~ \"Veeam\"",
+      "affected_versions": "Veeam Backup & Replication versions prior to August patch levels",
+      "how_to_determine_impact": "Audit installed Veeam components via the management console and check product build numbers.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'Veeam'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Veeam'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "tldr": "Acronis has released hotfixes for a zero-day vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extensions that is actively exploited in attacks.",
-      "action": "Apply the latest hotfix for Acronis backup extensions across cPanel, WHM, and Plesk hosting servers.",
+      "title": "Acronis warns of new backup plugin flaw exploited in attacks",
+      "tldr": "Acronis has released hotfixes to address an actively exploited zero-day vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension modules.",
+      "action": "Deploy the hotfixes provided by Acronis for cPanel, WHM, and Plesk backup plugins immediately.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Acronis backup extensions for cPanel, WHM, and Plesk prior to hotfix release",
-      "how_to_determine_impact": "Inspect web hosting servers for installed Acronis backup plugin packages and check version numbers.",
-      "tanium_query_hint": "Get File Version matching \"Acronis Backup Plugin\"",
-      "rapid7_query_hint": "vulnerability.title ~ \"Acronis\"",
+      "affected_versions": "Acronis backup plugin for cPanel, WHM, and Plesk prior to hotfix",
+      "how_to_determine_impact": "Check web hosting control panels for installed Acronis backup extension versions.",
+      "tanium_query_hint": "Get File Details[cPanel/WHM plugin paths] for Acronis",
+      "rapid7_query_hint": "vulnerability.title ~ 'Acronis'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.5 High"
+      "cvss_score": "8.8 High"
     }
   ],
-  "insurance": [],
+  "insurance": [
+    {
+      "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "tldr": "Security and insurance stakeholders are reacting to growing concerns surrounding AI-driven encryption threats and the future implications for risk modeling and cyber coverage.",
+      "action": "Monitor cyber insurance policy wording regarding emerging cryptographic vulnerabilities and AI-enabled attack vectors.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+      "source": "SecurityWeek"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -34056,6 +34065,24 @@
         "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
         "category": "vulns"
+      },
+      {
+        "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+        "tldr": "DoorDash experienced a compromise affecting user information following an AI-assisted attack vector. Threat actors leveraged modern attack methodologies to bypass standard safeguards.",
+        "action": "Enforce strong authentication mechanisms, monitor database access patterns for anomalous query behaviors, and alert impacted users.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+        "tldr": "Security and insurance stakeholders are reacting to growing concerns surrounding AI-driven encryption threats and the future implications for risk modeling and cyber coverage.",
+        "action": "Monitor cyber insurance policy wording regarding emerging cryptographic vulnerabilities and AI-enabled attack vectors.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
+        "source": "SecurityWeek",
+        "category": "insurance"
       }
     ]
   }
