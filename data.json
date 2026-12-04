@@ -2,119 +2,120 @@
   "breaches": [
     {
       "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "tldr": "Woolworths Group reported that attackers accessed a customer database containing the personal information of up to 14 million Australians. The breach exposes sensitive PII requiring immediate notification protocols and customer identity protection measures.",
-      "action": "Review data access logs, notify affected customers per Australian privacy regulations, and audit database access permissions.",
+      "tldr": "Attackers accessed a customer database containing the personal information of up to 14 million Australians at Woolworths Group, the largest supermarket chain in Australia and New Zealand.",
+      "action": "Notify potentially affected customers, monitor enterprise logs for unusual database queries, and review data access governance controls.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
       "source": "BleepingComputer"
     },
     {
       "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-      "tldr": "DoorDash experienced a data breach after threat actors utilized automated AI tools to compromise company systems and exfiltrate customer information. The attack highlights the emerging threat of AI-driven reconnaissance and automated credential harvesting.",
-      "action": "Audit AI tool usage integrations, enforce strict rate limiting on API endpoints, and monitor for unauthorized data exfiltration patterns.",
+      "tldr": "Threat actors utilized automated AI tools to breach DoorDash systems and successfully exfiltrate customer information, compromising user records.",
+      "action": "Audit current AI agent defenses, restrict automated data access endpoints, and enforce stringent authentication protocols for internal systems.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "tldr": "A security breach at Acquia has exposed customer credentials, putting downstream environments at significant risk of unauthorized access.",
+      "action": "Rotate all API keys and administrative credentials associated with Acquia services immediately.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+      "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
       "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "tldr": "The United Kingdom is implementing legislative measures to prohibit hospitals, schools, and other critical infrastructure entities from paying ransoms to cybercriminals. This policy aims to dismantle the financial incentives driving ransomware operations across key sectors.",
-      "action": "Update incident response playbooks to remove ransom payment options and establish direct communication channels with national cyber authorities.",
+      "tldr": "The United Kingdom is advancing targeted legislation to legally prohibit hospitals, schools, and critical national infrastructure operators from paying ransoms to extortion groups.",
+      "action": "Review institutional incident response plans to ensure resilient offline backups are prioritized over extortion negotiation scenarios.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "source_url": "https://thehackernews.com/2026/12/uk-advances-targeted-ransomware-payment-ban.html",
       "source": "The Hacker News"
     },
     {
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "tldr": "Foxconn confirmed a server breach involving a $15 million extortion demand from threat actors claiming data theft. Incident responders are evaluating the extent of operational disruption and unauthorized access.",
-      "action": "Verify server segmentation, review backup integrity, and monitor network perimeters for anomalous lateral movement.",
+      "tldr": "Foxconn confirmed a server-level security breach involving a $15 million extortion demand from threat actors holding proprietary data.",
+      "action": "Verify segmentation of critical server infrastructure and ensure network monitoring tools cover high-value internal segment gateways.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
       "source": "SecurityWeek"
     },
     {
-      "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
-      "tldr": "Accenture initiated an investigation and response following claims by the INC ransomware group regarding alleged data theft. Security teams are auditing systems to verify if internal resources were compromised.",
-      "action": "Cross-reference endpoint telemetry against INC ransomware indicators of compromise and review identity provider logs.",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "tldr": "The UK government is pushing forward with targeted legislative bans prohibiting critical sectors from engaging with or paying ransomware threat actors.",
+      "action": "Align cybersecurity legal compliance guidelines with upcoming regulatory changes regarding extortion payments.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/",
+      "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
       "source": "SecurityWeek"
     }
   ],
   "vulns": [
     {
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "tldr": "Threat actors are actively exploiting a critical vulnerability in JetBrains TeamCity On-Premises to hijack build agents and execute malicious commands.",
+      "action": "Apply the official vendor hotfix or patch for TeamCity On-Premises immediately to prevent build agent compromise.",
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "JetBrains TeamCity On-Premises versions prior to the patched release",
+      "how_to_determine_impact": "Check software inventory for installed JetBrains TeamCity On-Premises instances and inspect build agent activity logs for unauthorized tasks.",
+      "tanium_query_hint": "Get Installed Applications matching \"TeamCity\" or check file versions of TeamCity binaries",
+      "rapid7_query_hint": "vulnerability.title ~ \"TeamCity\" OR cve = \"CVE-2026-136858\"",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "OpenEMR healthcare software bugs exploited for credential theft",
+      "tldr": "Open-source OpenEMR electronic health records system contains multiple vulnerabilities that are actively exploited by threat actors within 24 hours of disclosure to perform credential theft.",
+      "action": "Upgrade OpenEMR deployments to the latest secure version and invalidate sessions for exposed user accounts.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "OpenEMR healthcare software unpatched prior versions",
+      "how_to_determine_impact": "Query software inventory for OpenEMR packages and inspect web server access logs for requests targeting authentication endpoints.",
+      "tanium_query_hint": "Get Installed Applications matching \"OpenEMR\"",
+      "rapid7_query_hint": "vulnerability.title ~ \"OpenEMR\"",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "8.8 High"
+    },
+    {
+      "title": "Hackers now exploiting critical Veeam flaws patched in August",
+      "tldr": "Two critical-severity vulnerabilities in Veeam software, originally patched in August, are now being actively exploited in the wild.",
+      "action": "Verify that all Veeam backup servers have the August security patches fully applied and verify service integrity.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Veeam backup products prior to August patch releases",
+      "how_to_determine_impact": "Check Veeam build versions across all backup infrastructure nodes against the vendor security bulletin.",
+      "tanium_query_hint": "Get Installed Applications matching \"Veeam\"",
+      "rapid7_query_hint": "vulnerability.title ~ \"Veeam\"",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
       "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-      "tldr": "Acronis has released hotfixes addressing an actively exploited vulnerability within its backup extension for cPanel, WebHost Manager (WHM), and Plesk. Unauthenticated attackers are leveraging this flaw in the wild to execute unauthorized commands.",
-      "action": "Apply the latest hotfixes provided by Acronis immediately to all affected cPanel, WHM, and Plesk backup extension deployments.",
+      "tldr": "Acronis has released hotfixes for a zero-day vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extensions that is actively exploited in attacks.",
+      "action": "Apply the latest hotfix for Acronis backup extensions across cPanel, WHM, and Plesk hosting servers.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Acronis backup extension for cPanel, WHM, and Plesk prior to hotfix release",
-      "how_to_determine_impact": "Inspect installed web hosting panel extensions and verify Acronis plugin version strings via cPanel/WHM or Plesk administrative interfaces.",
-      "tanium_query_hint": "Get Installed Applications[contains]Acronis or inspect file paths under cPanel addon directories.",
-      "rapid7_query_hint": "vulnerability.title ~ 'Acronis' AND vulnerability.categories = 'cPanel'",
+      "affected_versions": "Acronis backup extensions for cPanel, WHM, and Plesk prior to hotfix release",
+      "how_to_determine_impact": "Inspect web hosting servers for installed Acronis backup plugin packages and check version numbers.",
+      "tanium_query_hint": "Get File Version matching \"Acronis Backup Plugin\"",
+      "rapid7_query_hint": "vulnerability.title ~ \"Acronis\"",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-      "tldr": "A critical remote code execution vulnerability in vBulletin forum software allows unauthenticated attackers to execute arbitrary PHP functions or OS commands via a single HTTP request. Public exploits are circulating, making patching urgent.",
-      "action": "Apply the official vBulletin patch or temporary firewall rule mitigations to block unauthenticated command execution vectors.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "vBulletin forum software prior to current security patch release",
-      "how_to_determine_impact": "Check web server application inventories for vBulletin installations and verify file versions against vendor advisories.",
-      "tanium_query_hint": "Get File Version[path] matching vBulletin core files or search for running web server processes with vBulletin modules.",
-      "rapid7_query_hint": "vulnerability.title ~ 'vBulletin' AND cvssScore >= 9.0",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-      "tldr": "A critical Linux kernel vulnerability dating back nearly 21 years permits remote attackers to bypass firewall rules utilizing specially crafted IPv6 packets. This longstanding weakness affects numerous network stacks utilizing default configurations.",
-      "action": "Apply Linux kernel security updates across all affected distributions and review IPv6 filtering policies.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-attackers-bypass-firewall-rules/",
-      "source": "BleepingComputer",
-      "active_exploitation": false,
-      "affected_versions": "Linux kernel versions spanning a 21-year period prior to recent security patches",
-      "how_to_determine_impact": "Run kernel version inventory scripts across Linux server fleets to identify vulnerable kernel builds.",
-      "tanium_query_hint": "Get Computer Details[kernel version] or query installed package versions for kernel packages.",
-      "rapid7_query_hint": "vulnerability.title ~ 'Linux Kernel' AND vulnerability.title ~ 'IPv6'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.8 High"
-    },
-    {
-      "title": "Django Patches 'Django4Shell' Flaw Leading to RCE",
-      "tldr": "Django has released security updates to address the 'Django4Shell' vulnerability, which can lead to remote code execution. Developers must update their web frameworks to prevent exploitation of application logic.",
-      "action": "Upgrade Django framework installations to the patched release versions immediately.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
-      "source": "SecurityWeek",
-      "active_exploitation": false,
-      "affected_versions": "Django web framework versions prior to patch release",
-      "how_to_determine_impact": "Scan Python application dependency manifests (requirements.txt, Pipfile, poetry.lock) for vulnerable Django version numbers.",
-      "tanium_query_hint": "Get File Content['requirements.txt'] containing 'Django<'",
-      "rapid7_query_hint": "vulnerability.title ~ 'Django' AND vulnerability.title ~ 'RCE'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.8 Critical"
+      "cvss_score": "8.5 High"
     }
   ],
-  "insurance": [
-    {
-      "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
-      "tldr": "The European Commission warned Meta regarding potential fines up to 6% of its global annual turnover for failing to mitigate scam advertisements on Instagram and Facebook. Regulatory enforcement of platform accountability continues to tighten across digital services.",
-      "action": "Monitor compliance frameworks and evaluate exposure to regulatory penalties concerning ad verification and user protection.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
-      "source": "BleepingComputer"
-    }
-  ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -33987,6 +33988,74 @@
         "source_url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
         "source": "BleepingComputer",
         "category": "insurance"
+      },
+      {
+        "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+        "tldr": "A security breach at Acquia has exposed customer credentials, putting downstream environments at significant risk of unauthorized access.",
+        "action": "Rotate all API keys and administrative credentials associated with Acquia services immediately.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "UK Advances Targeted Ransomware Payment Ban",
+        "tldr": "The UK government is pushing forward with targeted legislative bans prohibiting critical sectors from engaging with or paying ransomware threat actors.",
+        "action": "Align cybersecurity legal compliance guidelines with upcoming regulatory changes regarding extortion payments.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+        "source": "SecurityWeek",
+        "category": "ransomware"
+      },
+      {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "tldr": "Threat actors are actively exploiting a critical vulnerability in JetBrains TeamCity On-Premises to hijack build agents and execute malicious commands.",
+        "action": "Apply the official vendor hotfix or patch for TeamCity On-Premises immediately to prevent build agent compromise.",
+        "cve_ids": [
+          "CVE-2026-136858"
+        ],
+        "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "JetBrains TeamCity On-Premises versions prior to the patched release",
+        "how_to_determine_impact": "Check software inventory for installed JetBrains TeamCity On-Premises instances and inspect build agent activity logs for unauthorized tasks.",
+        "tanium_query_hint": "Get Installed Applications matching \"TeamCity\" or check file versions of TeamCity binaries",
+        "rapid7_query_hint": "vulnerability.title ~ \"TeamCity\" OR cve = \"CVE-2026-136858\"",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "OpenEMR healthcare software bugs exploited for credential theft",
+        "tldr": "Open-source OpenEMR electronic health records system contains multiple vulnerabilities that are actively exploited by threat actors within 24 hours of disclosure to perform credential theft.",
+        "action": "Upgrade OpenEMR deployments to the latest secure version and invalidate sessions for exposed user accounts.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "OpenEMR healthcare software unpatched prior versions",
+        "how_to_determine_impact": "Query software inventory for OpenEMR packages and inspect web server access logs for requests targeting authentication endpoints.",
+        "tanium_query_hint": "Get Installed Applications matching \"OpenEMR\"",
+        "rapid7_query_hint": "vulnerability.title ~ \"OpenEMR\"",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "8.8 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Hackers now exploiting critical Veeam flaws patched in August",
+        "tldr": "Two critical-severity vulnerabilities in Veeam software, originally patched in August, are now being actively exploited in the wild.",
+        "action": "Verify that all Veeam backup servers have the August security patches fully applied and verify service integrity.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Veeam backup products prior to August patch releases",
+        "how_to_determine_impact": "Check Veeam build versions across all backup infrastructure nodes against the vendor security bulletin.",
+        "tanium_query_hint": "Get Installed Applications matching \"Veeam\"",
+        "rapid7_query_hint": "vulnerability.title ~ \"Veeam\"",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
       }
     ]
   }
