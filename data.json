@@ -1,25 +1,33 @@
 {
   "breaches": [
     {
-      "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-      "tldr": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "tldr": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its internal systems and customer data.",
+      "action": "Review Mixpanel integrations, rotate administrative tokens, and monitor associated API logs for anomalous query behavior.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "tldr": "GL.iNet admitted to initiating unauthorized reverse-shell connections to customer routers while handling a November security breach. The connections utilized an IP address previously flagged as suspicious by security researchers.",
+      "action": "Audit networking equipment logs for unexpected outbound connections, review router firmware versions, and restrict remote management access.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "source": "BleepingComputer"
     },
     {
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "DoorDash user information was compromised following an advanced cyberattack that leveraged artificial intelligence tools to target internal support infrastructure and data access vectors.",
+      "action": "Notify impacted users according to regulatory timelines, enforce strict multi-factor authentication, and monitor user accounts for fraudulent activity.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
       "source": "SecurityWeek"
     },
     {
       "title": "Acquia Data Breach Puts Customer Credentials at Risk",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Acquia suffered a data breach that exposed customer credentials and internal data, potentially opening downstream organizations up to targeted credential-stuffing and supply chain attacks.",
+      "action": "Immediately reset passwords and API tokens for all accounts associated with Acquia services across the organization.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
       "source": "SecurityWeek"
@@ -27,25 +35,9 @@
   ],
   "ransomware": [
     {
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "UK Advances Targeted Ransomware Payment Ban",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Foxconn confirmed a server breach linked to an ongoing $15 million extortion attempt. Threat actors compromised corporate network systems to exfiltrate sensitive manufacturing and operational data.",
+      "action": "Ensure offline, immutable backups are up to date and verify network segmentation between manufacturing control systems and enterprise IT networks.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
       "source": "SecurityWeek"
@@ -53,74 +45,76 @@
   ],
   "vulns": [
     {
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "tldr": "Hackers are actively targeting JetBrains TeamCity On-Premises installations using a critical vulnerability to execute arbitrary commands and hijack build agents.",
+      "action": "Apply the latest security patches provided by JetBrains immediately and inspect build agents for unexpected administrative modifications.",
+      "cve_ids": [
+        "CVE-2026-136858"
+      ],
+      "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "JetBrains TeamCity On-Premises versions prior to the latest security patch",
+      "how_to_determine_impact": "Query internal software asset inventories for JetBrains TeamCity instances and check local build agent configurations for unauthorized artifacts.",
+      "tanium_query_hint": "Get Installed Applications from all machines matching TeamCity",
+      "rapid7_query_hint": "vulnerability.title ~ 'JetBrains TeamCity'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "tldr": "Threat actors are actively exploiting multiple vulnerabilities in Veeam backup software and the OpenEMR electronic health records system to steal credentials and gain execution.",
+      "action": "Review CISA advisories, apply vendor patches for Veeam and OpenEMR, and hunt for unauthorized web shells or unusual administrative logins.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "active_exploitation": true,
+      "affected_versions": "Veeam backup products and OpenEMR systems prior to recent security patches",
+      "how_to_determine_impact": "Perform an inventory scan across servers for Veeam and OpenEMR components and verify build versions against vendor advisories.",
+      "tanium_query_hint": "Get File Version['OpenEMR'] or Get File Version['Veeam']",
+      "rapid7_query_hint": "vulnerability.title ~ 'Veeam' OR vulnerability.title ~ 'OpenEMR'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.0 Critical"
     },
     {
-      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "tldr": "CISA added three critical vulnerabilities affecting PingIDM and Azure API Management to its Known Exploited Vulnerabilities catalog after observing active in-the-wild exploitation.",
+      "action": "Review configuration parameters for Azure API Management and PingIDM, apply mitigations or patches recommended by the vendors immediately.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "active_exploitation": true,
+      "affected_versions": "PingIDM and Azure API Management default deployments prior to recent updates",
+      "how_to_determine_impact": "Audit cloud resource configurations and on-premises identity management infrastructure for exposed administrative APIs.",
+      "tanium_query_hint": "Get Running Processes matching 'PingIDM'",
+      "rapid7_query_hint": "vulnerability.title ~ 'PingIDM' OR vulnerability.title ~ 'Azure API'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "tldr": "A zero-day vulnerability in an Acronis backup plugin is actively being exploited by threat actors in targeted campaigns to compromise host systems.",
+      "action": "Disable affected Acronis backup plugins immediately and apply vendor hotfixes as soon as they become available.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "Acronis backup plugins with unpatched component modules",
+      "how_to_determine_impact": "Scan endpoints for installed Acronis plugins and verify version strings against the advisory guidelines.",
+      "tanium_query_hint": "Get Installed Applications matching 'Acronis'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Acronis'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "8.8 High"
     }
   ],
   "insurance": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "UK Advances Targeted Ransomware Payment Ban",
+      "tldr": "The UK government is advancing legislative efforts to implement a targeted ban on ransomware payments, impacting how organizations and cyber insurers handle cyber extortion events.",
+      "action": "Coordinate with legal and risk management teams to review cyber insurance policy wording regarding extortion payments and regulatory compliance requirements.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
+      "source": "SecurityWeek"
     }
   ],
   "history": {
@@ -34200,6 +34194,90 @@
         "rapid7_query_hint": "asset.name CONTAINS ''",
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Mixpanel discloses new security breach impacting customers",
+        "tldr": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its internal systems and customer data.",
+        "action": "Review Mixpanel integrations, rotate administrative tokens, and monitor associated API logs for anomalous query behavior.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "GL.iNet admits using reverse shells on routers during breach response",
+        "tldr": "GL.iNet admitted to initiating unauthorized reverse-shell connections to customer routers while handling a November security breach. The connections utilized an IP address previously flagged as suspicious by security researchers.",
+        "action": "Audit networking equipment logs for unexpected outbound connections, review router firmware versions, and restrict remote management access.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+        "tldr": "Hackers are actively targeting JetBrains TeamCity On-Premises installations using a critical vulnerability to execute arbitrary commands and hijack build agents.",
+        "action": "Apply the latest security patches provided by JetBrains immediately and inspect build agents for unexpected administrative modifications.",
+        "cve_ids": [
+          "CVE-2026-136858"
+        ],
+        "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "JetBrains TeamCity On-Premises versions prior to the latest security patch",
+        "how_to_determine_impact": "Query internal software asset inventories for JetBrains TeamCity instances and check local build agent configurations for unauthorized artifacts.",
+        "tanium_query_hint": "Get Installed Applications from all machines matching TeamCity",
+        "rapid7_query_hint": "vulnerability.title ~ 'JetBrains TeamCity'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+        "tldr": "Threat actors are actively exploiting multiple vulnerabilities in Veeam backup software and the OpenEMR electronic health records system to steal credentials and gain execution.",
+        "action": "Review CISA advisories, apply vendor patches for Veeam and OpenEMR, and hunt for unauthorized web shells or unusual administrative logins.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Veeam backup products and OpenEMR systems prior to recent security patches",
+        "how_to_determine_impact": "Perform an inventory scan across servers for Veeam and OpenEMR components and verify build versions against vendor advisories.",
+        "tanium_query_hint": "Get File Version['OpenEMR'] or Get File Version['Veeam']",
+        "rapid7_query_hint": "vulnerability.title ~ 'Veeam' OR vulnerability.title ~ 'OpenEMR'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.0 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+        "tldr": "CISA added three critical vulnerabilities affecting PingIDM and Azure API Management to its Known Exploited Vulnerabilities catalog after observing active in-the-wild exploitation.",
+        "action": "Review configuration parameters for Azure API Management and PingIDM, apply mitigations or patches recommended by the vendors immediately.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "PingIDM and Azure API Management default deployments prior to recent updates",
+        "how_to_determine_impact": "Audit cloud resource configurations and on-premises identity management infrastructure for exposed administrative APIs.",
+        "tanium_query_hint": "Get Running Processes matching 'PingIDM'",
+        "rapid7_query_hint": "vulnerability.title ~ 'PingIDM' OR vulnerability.title ~ 'Azure API'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+        "tldr": "A zero-day vulnerability in an Acronis backup plugin is actively being exploited by threat actors in targeted campaigns to compromise host systems.",
+        "action": "Disable affected Acronis backup plugins immediately and apply vendor hotfixes as soon as they become available.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "Acronis backup plugins with unpatched component modules",
+        "how_to_determine_impact": "Scan endpoints for installed Acronis plugins and verify version strings against the advisory guidelines.",
+        "tanium_query_hint": "Get Installed Applications matching 'Acronis'",
+        "rapid7_query_hint": "vulnerability.title ~ 'Acronis'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "8.8 High",
         "category": "vulns"
       }
     ]
