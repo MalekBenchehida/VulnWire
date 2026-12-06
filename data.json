@@ -2,32 +2,32 @@
   "breaches": [
     {
       "title": "Liberty Mutual investigates data breach after hackers email customers",
-      "tldr": "Liberty Mutual is investigating a data breach involving a third-party vendor after the Redwire extortion group emailed customers claiming to have stolen personal information.",
-      "action": "Review third-party vendor access permissions, monitor for fraudulent communications involving customer accounts, and notify potentially impacted customers.",
+      "tldr": "Liberty Mutual is investigating a data breach involving a third-party vendor. A data extortion group known as Redwire began emailing customers claiming to have stolen and leaked personal information.",
+      "action": "Review third-party vendor access controls, monitor for customer notification lists, and investigate internal logs for abnormal data exfiltration originating from third-party integrations.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-emailing-customers/",
       "source": "BleepingComputer"
     },
     {
       "title": "Monash IVF data breach exposes fertility, patient data",
-      "tldr": "Australian healthcare provider Monash IVF Group suffered a network breach where threat actors stole sensitive patient health and fertility treatment information.",
-      "action": "Conduct forensic investigation to determine scope of accessed patient data, enforce strict access controls on medical records, and prepare compliance notifications.",
+      "tldr": "Australian healthcare company Monash IVF Group suffered a network breach where threat actors stole sensitive health and fertility treatment records belonging to patients.",
+      "action": "Audit access logs to internal patient databases, review file integrity monitoring solutions, and coordinate with legal and incident response teams for breach disclosure requirements.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "source": "BleepingComputer"
     },
     {
       "title": "Mixpanel discloses new security breach impacting customers",
-      "tldr": "Mixpanel disclosed a security incident after attackers exploited a vulnerability in third-party software to gain unauthorized access to internal analytics systems.",
-      "action": "Audit third-party software integrations, rotate API keys and tokens associated with data analytics pipelines, and review system access logs.",
+      "tldr": "Analytics platform Mixpanel disclosed a security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to internal systems.",
+      "action": "Revoke API keys, force password and token resets for accounts interfacing with external analytics vendors, and review third-party software dependencies.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "source": "BleepingComputer"
     },
     {
       "title": "DoorDash User Information Compromised in AI-Assisted Attack",
-      "tldr": "DoorDash experienced a security compromise affecting user information resulting from an AI-assisted attack vector targeting customer data.",
-      "action": "Inspect API endpoints and user data access logs for anomalous behavior, and implement stricter validation for automated request patterns.",
+      "tldr": "DoorDash experienced a security compromise impacting user information, leveraging advanced AI-assisted methodologies by the threat actors to bypass perimeter defenses.",
+      "action": "Audit authentication logs, check for unauthorized access to consumer profile databases, and enhance behavioral anomaly detection on API endpoints.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/",
       "source": "SecurityWeek"
@@ -36,24 +36,24 @@
   "ransomware": [
     {
       "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-      "tldr": "Principal Financial Group suffered a severe security breach that forced the organization to take all core systems offline, causing operational disruptions.",
-      "action": "Isolate network segments, activate incident response playbooks, and check for signs of ransomware deployment or data encryption.",
+      "tldr": "Principal Financial Group suffered a security breach and ransomware-like extortion event, forcing the company to take systems completely offline and causing prolonged customer service disruptions.",
+      "action": "Isolate critical backup servers, verify immutable backup integrity, and implement emergency network segmentation protocols if indicators of compromise appear.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "source": "BleepingComputer"
     },
     {
       "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-      "tldr": "Foxconn confirmed a server-level breach accompanied by a multi-million-dollar extortion demand targeting proprietary enterprise data.",
-      "action": "Verify offline backups, monitor corporate networks for unauthorized lateral movement, and review perimeter security controls.",
+      "tldr": "Foxconn confirmed a server compromise resulting in a high-demand $15 million extortion threat targeting core manufacturing and administrative infrastructure.",
+      "action": "Verify server segmentation, review credential hygiene for administrator access across manufacturing endpoints, and monitor network traffic for data staging activities.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
       "source": "SecurityWeek"
     },
     {
       "title": "UK Advances Targeted Ransomware Payment Ban",
-      "tldr": "The UK government is advancing regulatory measures toward a targeted ban on ransomware payments to disrupt the extortion business model.",
-      "action": "Review organization cyber insurance policies and incident response procedures regarding ransomware negotiation and payment strategies.",
+      "tldr": "The United Kingdom has advanced new legislative frameworks aimed at restricting and banning targeted ransomware ransom payments to curtail criminal extortion revenue loops.",
+      "action": "Review organizational incident response playbooks regarding cyber insurance coverage parameters and legal requirements surrounding ransom payments in the UK jurisdiction.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
       "source": "SecurityWeek"
@@ -61,76 +61,74 @@
   ],
   "vulns": [
     {
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "tldr": "Hackers are actively targeting JetBrains TeamCity On-Premises installations using a critical vulnerability to hijack build agents and execute malicious commands.",
-      "action": "Apply the latest security patches provided by JetBrains immediately and restrict network access to TeamCity management interfaces.",
-      "cve_ids": [
-        "CVE-2026-136858"
-      ],
-      "source_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "JetBrains TeamCity On-Premises versions prior to the patched release",
-      "how_to_determine_impact": "Query software inventory systems for installed JetBrains TeamCity instances and verify build server version strings.",
-      "tanium_query_hint": "Get Installed Applications with Software Display Name containing 'TeamCity'",
-      "rapid7_query_hint": "vulnerability.title ~ 'TeamCity' AND vulnerability.severity = 'Critical'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
       "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-      "tldr": "Threat actors are actively exploiting a combination of 10 vulnerabilities across Veeam and OpenEMR platforms to compromise target environments.",
-      "action": "Review vendor advisories for Veeam and OpenEMR, apply available patches, and audit perimeter-facing deployments.",
+      "tldr": "Threat actors are actively exploiting a combined set of 10 vulnerabilities affecting Veeam backup solutions and OpenEMR platforms in the wild.",
+      "action": "Apply vendor-supplied patches immediately for all Veeam and OpenEMR deployments and review perimeter accessibility for unauthenticated endpoints.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
       "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "Veeam and OpenEMR various unpatched product versions",
-      "how_to_determine_impact": "Perform asset discovery to locate all deployed instances of Veeam Backup & Replication and OpenEMR servers.",
-      "tanium_query_hint": "Get Installed Applications with Software Display Name matching 'Veeam' or 'OpenEMR'",
+      "affected_versions": "Veeam Backup & Replication and OpenEMR prior to December 2026 security updates",
+      "how_to_determine_impact": "Run software inventory queries to identify running instances of Veeam Backup & Replication and OpenEMR across the network environment.",
+      "tanium_query_hint": "Get Installed Applications from all machines where Name matches 'Veeam' or 'OpenEMR'",
       "rapid7_query_hint": "vulnerability.title ~ 'Veeam' OR vulnerability.title ~ 'OpenEMR'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.0 Critical"
+      "cvss_score": "9.8 Critical"
     },
     {
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "tldr": "CISA has added critical vulnerabilities in PingIDM and Azure API Management to its KEV catalog due to active exploitation in the wild.",
-      "action": "Apply CISA-recommended mitigations and updates for PingIDM and Azure API Management immediately.",
+      "tldr": "CISA added three critical vulnerabilities affecting PingIDM and Azure API Management to its Known Exploited Vulnerabilities catalog due to active exploitation.",
+      "action": "Review CISA KEV updates, apply vendor remediation guidance, and restrict external exposure of affected API management and identity management interfaces.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
       "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "PingIDM and Azure API Management unpatched versions",
-      "how_to_determine_impact": "Check cloud asset management and identity management software inventories for affected Ping and Azure components.",
-      "tanium_query_hint": "Get Process Details where name contains 'Ping' or 'Azure'",
-      "rapid7_query_hint": "vulnerability.categories = 'CISA KEV' AND (vulnerability.title ~ 'PingIDM' OR vulnerability.title ~ 'Azure API')",
+      "affected_versions": "Ping Identity Management (PingIDM) and Azure API Management vulnerable versions prior to latest security baselines",
+      "how_to_determine_impact": "Check cloud asset inventories and internal applications utilizing PingIDM or Azure API Management endpoints.",
+      "tanium_query_hint": "Get File Version[c:\\Program Files\\Ping Identity\\*] or cloud resource inventory sensors",
+      "rapid7_query_hint": "vulnerability.title ~ 'PingIDM' OR vulnerability.title ~ 'Azure API Management'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "tldr": "A critical vulnerability affecting JetBrains TeamCity was actively targeted and exploited by threat actors within 24 hours of public disclosure.",
+      "action": "Update TeamCity servers immediately to the latest patched version and restrict administrative UI access to trusted internal IP ranges via firewall rules.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "JetBrains TeamCity versions prior to latest security patch release",
+      "how_to_determine_impact": "Identify running TeamCity server processes and check version metadata via the administration panel or application binaries.",
+      "tanium_query_hint": "Get Processes containing 'teamcity' or check Installed Applications for 'JetBrains TeamCity'",
+      "rapid7_query_hint": "vulnerability.title ~ 'TeamCity'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "tldr": "A zero-day vulnerability in an Acronis backup plugin is being actively exploited by threat actors in targeted campaigns.",
-      "action": "Disable affected Acronis backup plugins or apply emergency vendor patches as soon as they become available.",
+      "tldr": "An additional zero-day vulnerability in an Acronis backup plugin is being actively exploited in targeted attacks to compromise enterprise infrastructure.",
+      "action": "Disable affected Acronis backup plugins immediately and apply vendor hotfixes or patches as soon as they become available.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
       "source": "SecurityWeek",
       "active_exploitation": true,
-      "affected_versions": "Acronis Backup plugin unpatched builds",
-      "how_to_determine_impact": "Audit installed backup software plugins and extensions across all backup and storage servers.",
-      "tanium_query_hint": "Get File Version['C:\\Program Files\\Acronis\\*']",
+      "affected_versions": "Acronis backup solutions utilizing vulnerable plugins prior to zero-day patch",
+      "how_to_determine_impact": "Query endpoint software inventory for installed Acronis applications and check plugin version components.",
+      "tanium_query_hint": "Get Installed Applications from all machines where Name matches 'Acronis'",
       "rapid7_query_hint": "vulnerability.title ~ 'Acronis'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.8 High"
+      "cvss_score": "9.8 Critical"
     }
   ],
   "insurance": [
     {
-      "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
-      "tldr": "F5 has announced a significant $700 million acquisition of Zenity to expand its capabilities in AI agent security and enterprise risk management.",
-      "action": "Evaluate how new AI security posture management tools can be integrated into existing risk assessment and compliance frameworks.",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "tldr": "Analysis highlighting the paradigm shifts in enterprise risk management, underwriting standards, and cyber insurance requirements given the proliferation of AI-driven attacks.",
+      "action": "Review cyber insurance policy endorsements regarding AI-related operational risks, autonomous threats, and mandatory security controls.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
-      "source": "SecurityWeek"
+      "source_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News"
     }
   ],
   "history": {
@@ -34468,6 +34466,31 @@
         "cve_ids": [],
         "source_url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
         "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+        "tldr": "A critical vulnerability affecting JetBrains TeamCity was actively targeted and exploited by threat actors within 24 hours of public disclosure.",
+        "action": "Update TeamCity servers immediately to the latest patched version and restrict administrative UI access to trusted internal IP ranges via firewall rules.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "JetBrains TeamCity versions prior to latest security patch release",
+        "how_to_determine_impact": "Identify running TeamCity server processes and check version metadata via the administration panel or application binaries.",
+        "tanium_query_hint": "Get Processes containing 'teamcity' or check Installed Applications for 'JetBrains TeamCity'",
+        "rapid7_query_hint": "vulnerability.title ~ 'TeamCity'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "The State of Cybersecurity in the Age of AI",
+        "tldr": "Analysis highlighting the paradigm shifts in enterprise risk management, underwriting standards, and cyber insurance requirements given the proliferation of AI-driven attacks.",
+        "action": "Review cyber insurance policy endorsements regarding AI-related operational risks, autonomous threats, and mandatory security controls.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+        "source": "The Hacker News",
         "category": "insurance"
       }
     ]
