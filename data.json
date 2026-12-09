@@ -2,117 +2,133 @@
   "breaches": [
     {
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "A threat actor utilizing LLM-assisted attack frameworks successfully breached Apereo Central Authentication Service (CAS) servers across multiple organizations, exfiltrating approximately 9,000 MFA secrets and authentication credentials.",
+      "action": "Audit access logs on all Apereo CAS and SSO endpoints for unauthorized access, immediately rotate compromised MFA secrets, and enforce strict session monitoring.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-      "tldr": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "tldr": "Global food and beverage manufacturer Nestlé has launched an internal investigation following claims by two separate threat groups that they successfully breached corporate infrastructure and stole sensitive proprietary data.",
+      "action": "Review perimeter security monitoring for anomalous outbound data transfers, verify credential integrity for corporate accounts, and monitor threat intelligence channels for leaked data dumps.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft",
+      "source": "SecurityWeek"
     },
     {
-      "title": "HashiCorp GitHub breach exposes keys used to publish software",
-      "tldr": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "tldr": "The Texas Workforce Commission kept its unemployment portal offline following a surge of account takeovers where attackers modified victim email addresses, bank account routing details, and multi-factor authentication preferences.",
+      "action": "Advise users to monitor personal and enterprise accounts for unauthorized profile modifications, enforce out-of-band notifications for critical account changes, and audit authentication logs.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "tldr": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
       "source": "BleepingComputer"
     }
   ],
   "ransomware": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "tldr": "AGCO Corporation experienced a significant cybersecurity incident impacting its precision agriculture technology division (PTx), leading to severe operational disruptions across manufacturing facilities and delayed customer order fulfillments.",
+      "action": "Isolate impacted manufacturing execution systems (MES) from the corporate network, review endpoint detection and response (EDR) telemetry for ransomware precursors, and verify immutable offline backups.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delayed-customer-orders/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "tldr": "South Africa's national ports operator suffered a disruptive cyberattack that severely impacted container terminal logistics and operational scheduling, forcing manual failovers while recovery efforts are underway.",
+      "action": "Implement emergency incident response procedures for operational technology (OT) environments, review network segmentation rules separating IT and port management systems, and analyze network traffic for lateral movement.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "tldr": "LG Energy Solution was forced to halt parts of its production line following a targeted cyberattack, eventually resuming operations after deploying emergency containment and remediation workflows.",
+      "action": "Perform rapid forensic analysis on affected industrial control systems, verify the integrity of system firmware and configurations, and validate the effectiveness of network micro-segmentation.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack",
+      "source": "SecurityWeek"
     }
   ],
   "vulns": [
     {
-      "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "tldr": "CISA and security researchers have issued urgent warnings regarding a critical zero-day vulnerability in Microsoft Exchange Server currently being actively exploited in the wild to compromise organizational email accounts.",
+      "action": "Apply emergency patches or implement Microsoft-recommended workarounds immediately to block active exploitation vectors against Exchange servers.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Microsoft Exchange Server 2016 and 2019 supported cumulative updates",
+      "how_to_determine_impact": "Inspect local Exchange server installation inventories using PowerShell or administrative management consoles to confirm software versions and active Outlook Web Access (OWA) endpoints.",
+      "tanium_query_hint": "Get Installed Applications from all machines where Name matches 'Microsoft Exchange Server'",
+      "rapid7_query_hint": "vulnerability.title ~ \"Exchange\" AND vulnerability.severity = \"Critical\"",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "tldr": "The Linux kernel maintainers published over 2,300 CVE notices within a two-week window, notably including a deeply rooted, 9-year-old TCP port hijacking vulnerability impacting network stack implementations.",
+      "action": "Update Linux kernel packages across all production and development environments to the latest stable versions provided by distribution vendors.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "affected_versions": "Linux kernel versions spanning the past 9 years prior to recent distribution patches",
+      "how_to_determine_impact": "Run 'uname -r' on active Linux hosts to check the running kernel version and compare against vendor advisory patch lists.",
+      "tanium_query_hint": "Get OS Details and Kernel Version from all machines where Platform equals 'Linux'",
+      "rapid7_query_hint": "os.family = 'Linux' AND vulnerability.title ~ \"kernel\"",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
+      "cvss_score": "8.1 High"
     },
     {
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "tldr": "Microsoft's December Patch Tuesday addresses a record-breaking 1,541 vulnerabilities across its software ecosystem, which includes two publicly disclosed flaws and two actively exploited zero-day vulnerabilities.",
+      "action": "Deploy the December 2026 cumulative security updates across all enterprise Windows clients and servers immediately.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "source": "The Hacker News",
+      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Windows 10, Windows 11, Windows Server 2016/2019/2022/2025 supported builds",
+      "how_to_determine_impact": "Query Windows endpoints to verify missing update KBs using software inventory or endpoint patch assessment tools.",
+      "tanium_query_hint": "Get Installed Patches from all machines where KB ID matches 'KB5135566' or 'KB5134642'",
+      "rapid7_query_hint": "vulnerability.category = \"Microsoft Patch Tuesday\" AND asset.os.family = \"Windows\"",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.0 Critical"
+    },
+    {
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "tldr": "SAP has released its December 2026 security patches addressing multiple critical vulnerabilities affecting enterprise resource planning systems and platform components.",
+      "action": "Review SAP Security Notes for December 2026 and apply patches to vulnerable NetWeaver and backend enterprise application instances.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
+      "source": "SecurityWeek",
       "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "affected_versions": "SAP NetWeaver and related enterprise application components prior to December 2026 patches",
+      "how_to_determine_impact": "Check installed SAP Support Packages and component versions via transaction code SAINT or system status menus.",
+      "tanium_query_hint": "Get Installed Applications from all machines where Name matches 'SAP'",
+      "rapid7_query_hint": "vulnerability.title ~ \"SAP\" AND vulnerability.severity = \"Critical\"",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
-    },
-    {
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
-    },
-    {
-      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "cvss_score": "8.5 High"
     }
   ],
   "insurance": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "tldr": "Cybersecurity startup Kora Security launched out of stealth mode backed by $20 million in new funding to develop advanced risk mitigation and security compliance platforms for enterprises.",
+      "action": "Monitor emerging security posture platforms for potential integration into corporate risk management and underwriting assessment programs.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+      "tldr": "The cybersecurity sector saw significant merger and acquisition activity with 31 deals announced in November 2026, consolidating insurance technology, risk assessment, and automated remediation vendors.",
+      "action": "Review vendor risk assessments for third-party partners undergoing acquisition to ensure continuity of security controls and policy compliance.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026",
+      "source": "SecurityWeek"
     }
   ],
   "history": {
@@ -34752,6 +34768,144 @@
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
         "category": "vulns"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+        "tldr": "A threat actor utilizing LLM-assisted attack frameworks successfully breached Apereo Central Authentication Service (CAS) servers across multiple organizations, exfiltrating approximately 9,000 MFA secrets and authentication credentials.",
+        "action": "Audit access logs on all Apereo CAS and SSO endpoints for unauthorized access, immediately rotate compromised MFA secrets, and enforce strict session monitoring.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+        "tldr": "Global food and beverage manufacturer Nestlé has launched an internal investigation following claims by two separate threat groups that they successfully breached corporate infrastructure and stole sensitive proprietary data.",
+        "action": "Review perimeter security monitoring for anomalous outbound data transfers, verify credential integrity for corporate accounts, and monitor threat intelligence channels for leaked data dumps.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Texas Workforce Commission down for days amid account hijack reports",
+        "tldr": "The Texas Workforce Commission kept its unemployment portal offline following a surge of account takeovers where attackers modified victim email addresses, bank account routing details, and multi-factor authentication preferences.",
+        "action": "Advise users to monitor personal and enterprise accounts for unauthorized profile modifications, enforce out-of-band notifications for critical account changes, and audit authentication logs.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+        "tldr": "AGCO Corporation experienced a significant cybersecurity incident impacting its precision agriculture technology division (PTx), leading to severe operational disruptions across manufacturing facilities and delayed customer order fulfillments.",
+        "action": "Isolate impacted manufacturing execution systems (MES) from the corporate network, review endpoint detection and response (EDR) telemetry for ransomware precursors, and verify immutable offline backups.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delayed-customer-orders/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+        "tldr": "South Africa's national ports operator suffered a disruptive cyberattack that severely impacted container terminal logistics and operational scheduling, forcing manual failovers while recovery efforts are underway.",
+        "action": "Implement emergency incident response procedures for operational technology (OT) environments, review network segmentation rules separating IT and port management systems, and analyze network traffic for lateral movement.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack",
+        "source": "SecurityWeek",
+        "category": "ransomware"
+      },
+      {
+        "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+        "tldr": "LG Energy Solution was forced to halt parts of its production line following a targeted cyberattack, eventually resuming operations after deploying emergency containment and remediation workflows.",
+        "action": "Perform rapid forensic analysis on affected industrial control systems, verify the integrity of system firmware and configurations, and validate the effectiveness of network micro-segmentation.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack",
+        "source": "SecurityWeek",
+        "category": "ransomware"
+      },
+      {
+        "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+        "tldr": "CISA and security researchers have issued urgent warnings regarding a critical zero-day vulnerability in Microsoft Exchange Server currently being actively exploited in the wild to compromise organizational email accounts.",
+        "action": "Apply emergency patches or implement Microsoft-recommended workarounds immediately to block active exploitation vectors against Exchange servers.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Microsoft Exchange Server 2016 and 2019 supported cumulative updates",
+        "how_to_determine_impact": "Inspect local Exchange server installation inventories using PowerShell or administrative management consoles to confirm software versions and active Outlook Web Access (OWA) endpoints.",
+        "tanium_query_hint": "Get Installed Applications from all machines where Name matches 'Microsoft Exchange Server'",
+        "rapid7_query_hint": "vulnerability.title ~ \"Exchange\" AND vulnerability.severity = \"Critical\"",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+        "tldr": "The Linux kernel maintainers published over 2,300 CVE notices within a two-week window, notably including a deeply rooted, 9-year-old TCP port hijacking vulnerability impacting network stack implementations.",
+        "action": "Update Linux kernel packages across all production and development environments to the latest stable versions provided by distribution vendors.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Linux kernel versions spanning the past 9 years prior to recent distribution patches",
+        "how_to_determine_impact": "Run 'uname -r' on active Linux hosts to check the running kernel version and compare against vendor advisory patch lists.",
+        "tanium_query_hint": "Get OS Details and Kernel Version from all machines where Platform equals 'Linux'",
+        "rapid7_query_hint": "os.family = 'Linux' AND vulnerability.title ~ \"kernel\"",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.1 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+        "tldr": "Microsoft's December Patch Tuesday addresses a record-breaking 1,541 vulnerabilities across its software ecosystem, which includes two publicly disclosed flaws and two actively exploited zero-day vulnerabilities.",
+        "action": "Deploy the December 2026 cumulative security updates across all enterprise Windows clients and servers immediately.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Windows 10, Windows 11, Windows Server 2016/2019/2022/2025 supported builds",
+        "how_to_determine_impact": "Query Windows endpoints to verify missing update KBs using software inventory or endpoint patch assessment tools.",
+        "tanium_query_hint": "Get Installed Patches from all machines where KB ID matches 'KB5135566' or 'KB5134642'",
+        "rapid7_query_hint": "vulnerability.category = \"Microsoft Patch Tuesday\" AND asset.os.family = \"Windows\"",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.0 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+        "tldr": "SAP has released its December 2026 security patches addressing multiple critical vulnerabilities affecting enterprise resource planning systems and platform components.",
+        "action": "Review SAP Security Notes for December 2026 and apply patches to vulnerable NetWeaver and backend enterprise application instances.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
+        "source": "SecurityWeek",
+        "active_exploitation": false,
+        "affected_versions": "SAP NetWeaver and related enterprise application components prior to December 2026 patches",
+        "how_to_determine_impact": "Check installed SAP Support Packages and component versions via transaction code SAINT or system status menus.",
+        "tanium_query_hint": "Get Installed Applications from all machines where Name matches 'SAP'",
+        "rapid7_query_hint": "vulnerability.title ~ \"SAP\" AND vulnerability.severity = \"Critical\"",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.5 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+        "tldr": "Cybersecurity startup Kora Security launched out of stealth mode backed by $20 million in new funding to develop advanced risk mitigation and security compliance platforms for enterprises.",
+        "action": "Monitor emerging security posture platforms for potential integration into corporate risk management and underwriting assessment programs.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding",
+        "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+        "tldr": "The cybersecurity sector saw significant merger and acquisition activity with 31 deals announced in November 2026, consolidating insurance technology, risk assessment, and automated remediation vendors.",
+        "action": "Review vendor risk assessments for third-party partners undergoing acquisition to ensure continuity of security controls and policy compliance.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026",
+        "source": "SecurityWeek",
+        "category": "insurance"
       }
     ]
   }
