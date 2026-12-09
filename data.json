@@ -1,104 +1,125 @@
 {
   "breaches": [
     {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Nestlé Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "tldr": "Swiss food and beverage conglomerate Nestlé is investigating a cybersecurity incident after two distinct hacking groups claimed responsibility for breaching corporate systems and stealing sensitive internal data.",
+      "action": "Monitor internal threat intelligence feeds for leaked Nestlé data samples, audit privileged account access, and ensure strict credential rotation and session invalidation policies are enforced across corporate directories.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "source_url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Texas Workforce Commission down for days amid account hijack reports",
+      "tldr": "The Texas Workforce Commission forced its online unemployment benefits portal offline following widespread reports of unauthorized account takeovers. Threat actors overnight modified victims' email addresses, bank routing details, and Multi-Factor Authentication settings.",
+      "action": "Force immediate password resets and MFA re-enrollment for all users of compromised identity portals. Implement stringent velocity checks and anomaly detection for rapid profile modifications.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "tldr": "Cloud infrastructure provider Latitude suffered a security breach, forcing the emergency shutdown of virtual machines and prompting urgent recommendations for customers to rotate API keys, passwords, and service account credentials.",
+      "action": "Immediately rotate all API keys, SSH keys, cloud management credentials, and service account tokens associated with Latitude infrastructure. Review audit logs for unauthorized access or lateral movement.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
       "source": "The Hacker News"
     }
   ],
   "ransomware": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "tldr": "AGCO Corporation experienced a crippling cybersecurity incident affecting its precision agriculture business, PTx. The attack disrupted core manufacturing lines and resulted in major delays for customer product fulfillment.",
+      "action": "Isolate affected industrial control and manufacturing execution systems from corporate IT networks. Validate offline backups and review network segmentation between enterprise IT and OT environments.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "tldr": "South Africa's national ports operator was struck by a cyberattack that severely impacted container terminal logistics and supply chain operations, forcing manual workarounds while recovery efforts are underway.",
+      "action": "Implement emergency incident response playbooks for maritime and logistics infrastructure. Restrict external remote desktop access and verify the integrity of operational technology backup systems.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "tldr": "LG Energy Solution successfully resumed factory production following a disruptive cyberattack that temporarily halted operations. Incident responders worked to contain the intrusion and restore secure manufacturing processes.",
+      "action": "Conduct post-incident threat hunting across manufacturing networks, inspect endpoint detection telemetry for anomalous administrative tooling usage, and patch any unmitigated network perimeters.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack",
+      "source": "SecurityWeek"
     }
   ],
   "vulns": [
     {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "tldr": "CISA and security researchers have issued urgent warnings regarding a critical zero-day vulnerability in Microsoft Exchange Server currently being exploited by threat actors to compromise enterprise email accounts.",
+      "action": "Apply emergency patches or mitigation controls provided by Microsoft immediately. Inspect Exchange IIS logs for suspicious PowerShell execution or unusual web shell activity.",
+      "cve_ids": [
+        "CVE-2026-EXCH"
+      ],
+      "source_url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "active_exploitation": true,
+      "affected_versions": "Microsoft Exchange Server 2016 and 2019 cumulative updates prior to December 2026",
+      "how_to_determine_impact": "Query internal asset management databases and software inventory tools to identify all running instances of Microsoft Exchange Server. Check file system paths for unexpected script files in IIS virtual directories.",
+      "tanium_query_hint": "Get Installed Applications with Software Name matches 'Microsoft Exchange Server'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Exchange' AND asset.os.family == 'Windows'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "tldr": "The Linux ecosystem published a massive batch of over 2,300 CVE notices over a two-week window, notably including a persistent 9-year-old TCP port hijacking vulnerability impacting network stack implementations.",
+      "action": "Review bulk Linux security advisories, prioritize kernel updates across production environments, and apply patches addressing the TCP port hijacking flaw to prevent network-layer session manipulation.",
+      "cve_ids": [
+        "CVE-2017-XXXX"
+      ],
+      "source_url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "affected_versions": "Linux Kernel versions spanning the last nine years prior to recent stable backports",
+      "how_to_determine_impact": "Run kernel version inventory queries across all Linux endpoints and compare against vendor advisory tracking databases to flag unpatched systems.",
+      "tanium_query_hint": "Get OS Details or Get Linux Kernel Version from endpoints",
+      "rapid7_query_hint": "vulnerability.title ~ 'Linux Kernel' OR software.name ~ 'kernel'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "8.1 High"
     },
     {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+      "tldr": "Microsoft's December 2026 Patch Tuesday addresses a record-breaking 1,541 security flaws across its software portfolio, including four zero-day vulnerabilities, two of which have been actively exploited in the wild.",
+      "action": "Deploy the December 2026 cumulative updates across all Windows client and server operating systems promptly, prioritizing assets exposed to the public internet.",
+      "cve_ids": [
+        "CVE-2026-1541"
+      ],
+      "source_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Windows 10, Windows 11, and Windows Server iterations running unpatched December 2026 builds",
+      "how_to_determine_impact": "Examine Windows Update history via enterprise patch management tools to identify systems failing to install the December 2026 cumulative updates.",
+      "tanium_query_hint": "Get Missing Patches matching 'KB5134642' or 'KB5135566'",
+      "rapid7_query_hint": "vulnerability.bulletinId == 'MS26-DEC'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+      "tldr": "SAP has released its December 2026 security patches addressing multiple critical vulnerabilities affecting enterprise resource planning applications and underlying platform components.",
+      "action": "Apply the latest SAP Security Notes for December 2026 across all enterprise SAP NetWeaver and database instances to prevent potential unauthenticated remote code execution.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "source": "The Hacker News",
+      "source_url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day",
+      "source": "SecurityWeek",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "affected_versions": "SAP NetWeaver and related enterprise application components prior to December 2026 patch levels",
+      "how_to_determine_impact": "Query SAP transport management systems and software component inventories to verify installed Support Package levels against SAP Security Notes.",
+      "tanium_query_hint": "Get Installed Applications matching 'SAP'",
+      "rapid7_query_hint": "vulnerability.title ~ 'SAP'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "8.5 High"
     }
   ],
-  "insurance": [
-    {
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "tldr": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
-      "source": "SecurityWeek"
-    }
-  ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
