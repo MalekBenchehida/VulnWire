@@ -2,42 +2,34 @@
   "breaches": [
     {
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "tldr": "IBM subsidiary HashiCorp suspended its HCP Terraform cloud services after attackers gained unauthorized access to the environment, prompting an ongoing security investigation.",
-      "action": "Review cloud access logs, rotate API tokens and credentials associated with Terraform cloud services, and monitor for unauthorized activity.",
+      "tldr": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
       "source": "BleepingComputer"
     },
     {
       "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "tldr": "Cloud infrastructure provider Latitude.sh experienced a cyberattack that caused severe service disruptions to its management platform and virtual machines, leading to downstream customer server compromises.",
-      "action": "Audit tenant and customer servers hosted on Latitude.sh for unauthorized accounts, unexpected modifications, and foreign access.",
+      "tldr": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/latitudesh-breach-led-to-customer-server-hacks/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
       "source": "BleepingComputer"
     },
     {
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
-      "tldr": "A major data breach affecting Australia Post exposed sensitive personal information impacting over 5.3 million individuals.",
-      "action": "Notify impacted stakeholders, monitor for identity theft and credential stuffing campaigns, and reinforce customer communication channels.",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Cyberattacks Hit Several Munich Re Group Companies",
-      "tldr": "Multiple subsidiaries of the Munich Re Group were impacted by coordinated cyberattacks resulting in corporate data exposure and operational disruptions.",
-      "action": "Isolate affected subsidiaries, review incident response procedures, and scan internal networks for signs of lateral movement.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
       "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "tldr": "The Emperador ransomware group has deployed a custom, Microsoft-signed tool called SystemKiller designed to disable security products from 30 different vendors before initiating file encryption.",
-      "action": "Monitor for unexpected termination of endpoint detection and response (EDR) or antivirus processes, and verify integrity of driver blocklists.",
+      "tldr": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
       "source": "BleepingComputer"
@@ -45,71 +37,76 @@
   ],
   "vulns": [
     {
-      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "tldr": "A critical vulnerability dubbed IIS2Bleed in Microsoft Windows allows unauthenticated remote attackers to read server memory, steal ASP.NET keys, and potentially achieve remote code execution.",
-      "action": "Apply the latest Microsoft security patches immediately and review IIS web server configurations.",
-      "cve_ids": [
-        "CVE-2026-145705"
-      ],
-      "source_url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "Microsoft Windows Server and IIS/ASP.NET configurations vulnerable to memory exposure",
-      "how_to_determine_impact": "Check software inventory for unpatched Windows servers running Internet Information Services (IIS) with ASP.NET enabled.",
-      "tanium_query_hint": "Get Installed Applications from all machines and filter by Microsoft Windows Server operating systems with missing KB updates.",
-      "rapid7_query_hint": "vulnerability.title ~ 'IIS2Bleed' OR cve = 'CVE-2026-145705'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-      "tldr": "A critical zero-click vulnerability dubbed NemesIIS in Microsoft's Internet Information Services (IIS) web server and ASP.NET allows unauthenticated attackers to breach corporate applications using a single HTTP request.",
-      "action": "Apply emergency patches provided by Microsoft and restrict external exposure of IIS endpoints.",
-      "cve_ids": [
-        "CVE-2026-142748"
-      ],
-      "source_url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "Microsoft IIS web server and ASP.NET applications",
-      "how_to_determine_impact": "Identify all servers hosting Microsoft IIS web services, Exchange, RD Web Access, or Citrix portals backed by ASP.NET.",
-      "tanium_query_hint": "Get File Version['C:\\inetpub\\wwwroot\\*'] or query services for W3SVC status.",
-      "rapid7_query_hint": "vulnerability.title ~ 'NemesIIS' OR cve = 'CVE-2026-142748'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "tldr": "Ivanti has issued warnings and patches for a maximum-severity remote code execution vulnerability affecting its IT Service Management (ITSM) platforms.",
-      "action": "Upgrade Ivanti ITSM platforms immediately to the latest patched version and audit web logs for exploitation attempts.",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "Ivanti ITSM platforms prior to latest security update",
-      "how_to_determine_impact": "Query software asset management inventory for Ivanti IT Service Management installations.",
-      "tanium_query_hint": "Get Installed Applications contains 'Ivanti ITSM'",
-      "rapid7_query_hint": "software.name ~ 'Ivanti ITSM'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-      "tldr": "A long-standing legacy flaw in glibc could allow local attackers to execute arbitrary code or escalate privileges on vulnerable Ubuntu and Debian systems.",
-      "action": "Update the GNU C Library (glibc) package using the system package manager.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source_url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Ubuntu and Debian Linux distributions running unpatched glibc packages",
-      "how_to_determine_impact": "Run package manager queries to verify installed glibc library versions.",
-      "tanium_query_hint": "Get Package Details where Name equals 'libc6' or 'glibc'",
-      "rapid7_query_hint": "software.name ~ 'glibc' OR software.name ~ 'libc6'",
+      "affected_versions": "Check vendor advisories for specific version ranges.",
+      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+      "tanium_query_hint": "Get Running Processes matching service name",
+      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor advisories for specific version ranges.",
+      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+      "tanium_query_hint": "Get Running Processes matching service name",
+      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "7.8 High"
+    },
+    {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Check vendor advisories for specific version ranges.",
+      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+      "tanium_query_hint": "Get Running Processes matching service name",
+      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor advisories for specific version ranges.",
+      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+      "tanium_query_hint": "Get Running Processes matching service name",
+      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
       "remediation_priority": "High next patch cycle",
       "cvss_score": "7.8 High"
     }
   ],
-  "insurance": [],
+  "insurance": [
+    {
+      "title": "Awaiting Fresh Intelligence",
+      "tldr": "No automated categorization found for this cycle.",
+      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "cve_ids": [],
+      "source_url": "",
+      "source": "System"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -35104,6 +35101,70 @@
         "how_to_determine_impact": "Run package manager queries to verify installed glibc library versions.",
         "tanium_query_hint": "Get Package Details where Name equals 'libc6' or 'glibc'",
         "rapid7_query_hint": "software.name ~ 'glibc' OR software.name ~ 'libc6'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "7.8 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor advisories for specific version ranges.",
+        "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+        "tanium_query_hint": "Get Running Processes matching service name",
+        "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor advisories for specific version ranges.",
+        "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+        "tanium_query_hint": "Get Running Processes matching service name",
+        "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "7.8 High",
+        "category": "vulns"
+      },
+      {
+        "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Check vendor advisories for specific version ranges.",
+        "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+        "tanium_query_hint": "Get Running Processes matching service name",
+        "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor advisories for specific version ranges.",
+        "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+        "tanium_query_hint": "Get Running Processes matching service name",
+        "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
         "remediation_priority": "High next patch cycle",
         "cvss_score": "7.8 High",
         "category": "vulns"
