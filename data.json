@@ -2,32 +2,32 @@
   "breaches": [
     {
       "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "tldr": "IBM subsidiary HashiCorp suspended its HCP Terraform cloud services after discovering unauthorized access to their environment. The security incident led to service disruptions while ongoing investigations continue.",
-      "action": "Review cloud infrastructure access logs, rotate API keys and tokens associated with Terraform cloud, and monitor for unauthorized configuration changes.",
+      "tldr": "IBM subsidiary HashiCorp suspended its HCP Terraform cloud services after attackers gained unauthorized access to the environment, prompting an ongoing security investigation.",
+      "action": "Review cloud access logs, rotate API tokens and credentials associated with Terraform cloud services, and monitor for unauthorized activity.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
       "source": "BleepingComputer"
     },
     {
       "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "tldr": "Cloud infrastructure provider Latitude.sh experienced a cyberattack that compromised their management platform and virtual machines, directly resulting in server hacks for downstream customers.",
-      "action": "Audit bare metal and virtual machine access logs, enforce strict multi-factor authentication, and verify the integrity of customer environments.",
+      "tldr": "Cloud infrastructure provider Latitude.sh experienced a cyberattack that caused severe service disruptions to its management platform and virtual machines, leading to downstream customer server compromises.",
+      "action": "Audit tenant and customer servers hosted on Latitude.sh for unauthorized accounts, unexpected modifications, and foreign access.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/latitudesh-breach-led-to-customer-server-hacks/",
       "source": "BleepingComputer"
     },
     {
       "title": "Australia Post Data Breach Impacts 5.3 Million People",
-      "tldr": "A major data breach affecting Australia Post exposed personal information belonging to 5.3 million individuals, highlighting third-party or internal identity exposure risks.",
-      "action": "Verify if organizational operations or supply chains were tied to the affected platform, and advise affected employees or customers to monitor for identity theft.",
+      "tldr": "A major data breach affecting Australia Post exposed sensitive personal information impacting over 5.3 million individuals.",
+      "action": "Notify impacted stakeholders, monitor for identity theft and credential stuffing campaigns, and reinforce customer communication channels.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
       "source": "SecurityWeek"
     },
     {
       "title": "Cyberattacks Hit Several Munich Re Group Companies",
-      "tldr": "Munich Re Group announced that multiple subsidiaries were targeted and hit by cyberattacks, resulting in localized disruptions and triggering incident response protocols.",
-      "action": "Review incident response playbooks for corporate subsidiaries, ensure external perimeter boundaries are hardened, and review threat feeds for associated indicators of compromise.",
+      "tldr": "Multiple subsidiaries of the Munich Re Group were impacted by coordinated cyberattacks resulting in corporate data exposure and operational disruptions.",
+      "action": "Isolate affected subsidiaries, review incident response procedures, and scan internal networks for signs of lateral movement.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
       "source": "SecurityWeek"
@@ -36,8 +36,8 @@
   "ransomware": [
     {
       "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "tldr": "The emerging Emperador ransomware group is deploying a custom, Microsoft-signed tool named SystemKiller designed to terminate and disable security products from 30 different vendors prior to file encryption.",
-      "action": "Monitor endpoint detection logs for unexpected termination of security agents, enforce strict signed driver blocklists (WDAC), and isolate suspicious processes.",
+      "tldr": "The Emperador ransomware group has deployed a custom, Microsoft-signed tool called SystemKiller designed to disable security products from 30 different vendors before initiating file encryption.",
+      "action": "Monitor for unexpected termination of endpoint detection and response (EDR) or antivirus processes, and verify integrity of driver blocklists.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
       "source": "BleepingComputer"
@@ -45,68 +45,68 @@
   ],
   "vulns": [
     {
-      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-      "tldr": "A critical vulnerability in Microsoft ASP.NET and IIS allows unauthenticated remote attackers to achieve remote code execution using a single crafted HTTP request.",
-      "action": "Apply the latest Microsoft December security updates immediately to protect all exposed IIS and ASP.NET servers.",
-      "cve_ids": [
-        "CVE-2026-142748"
-      ],
-      "source_url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-      "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "Microsoft Internet Information Services (IIS) and ASP.NET running on supported Windows Server versions",
-      "how_to_determine_impact": "Query server assets running Internet Information Services (IIS) and check ASP.NET runtime versions and patch levels against Microsoft bulletin.",
-      "tanium_query_hint": "Get Installed Applications from all Windows endpoints matching IIS or ASP.NET components, then verify patch KB installation.",
-      "rapid7_query_hint": "vulnerability.title ~ 'ASP.NET' AND vulnerability.severity = 'Critical'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
       "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
-      "tldr": "A severe memory-disclosure vulnerability dubbed IIS2Bleed enables unauthenticated remote attackers to read server memory, steal cryptographic ASP.NET keys, and execute remote code.",
-      "action": "Deploy the latest Microsoft patches addressing the IIS2Bleed vulnerability and rotate all ASP.NET validation and decryption keys.",
+      "tldr": "A critical vulnerability dubbed IIS2Bleed in Microsoft Windows allows unauthenticated remote attackers to read server memory, steal ASP.NET keys, and potentially achieve remote code execution.",
+      "action": "Apply the latest Microsoft security patches immediately and review IIS web server configurations.",
       "cve_ids": [
         "CVE-2026-145705"
       ],
       "source_url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Microsoft Windows Server IIS/ASP.NET environments",
-      "how_to_determine_impact": "Inspect Windows IIS configuration and patch status for the security update addressing CVE-2026-145705.",
-      "tanium_query_hint": "Get File Version['C:\\Windows\\System32\\inetsrv\\w3wp.exe'] or check missing update KBs using Tanium Patch.",
-      "rapid7_query_hint": "vulnerability.cve = 'CVE-2026-145705'",
+      "affected_versions": "Microsoft Windows Server and IIS/ASP.NET configurations vulnerable to memory exposure",
+      "how_to_determine_impact": "Check software inventory for unpatched Windows servers running Internet Information Services (IIS) with ASP.NET enabled.",
+      "tanium_query_hint": "Get Installed Applications from all machines and filter by Microsoft Windows Server operating systems with missing KB updates.",
+      "rapid7_query_hint": "vulnerability.title ~ 'IIS2Bleed' OR cve = 'CVE-2026-145705'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "7.5 High"
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+      "tldr": "A critical zero-click vulnerability dubbed NemesIIS in Microsoft's Internet Information Services (IIS) web server and ASP.NET allows unauthenticated attackers to breach corporate applications using a single HTTP request.",
+      "action": "Apply emergency patches provided by Microsoft and restrict external exposure of IIS endpoints.",
+      "cve_ids": [
+        "CVE-2026-142748"
+      ],
+      "source_url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Microsoft IIS web server and ASP.NET applications",
+      "how_to_determine_impact": "Identify all servers hosting Microsoft IIS web services, Exchange, RD Web Access, or Citrix portals backed by ASP.NET.",
+      "tanium_query_hint": "Get File Version['C:\\inetpub\\wwwroot\\*'] or query services for W3SVC status.",
+      "rapid7_query_hint": "vulnerability.title ~ 'NemesIIS' OR cve = 'CVE-2026-142748'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
       "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
-      "tldr": "Ivanti has issued warnings and patches for a maximum-severity remote code execution vulnerability affecting its IT Service Management (ITSM) platforms, which is already drawing attacker interest.",
-      "action": "Apply the vendor-supplied patch or workaround immediately to all internet-exposed Ivanti ITSM instances.",
+      "tldr": "Ivanti has issued warnings and patches for a maximum-severity remote code execution vulnerability affecting its IT Service Management (ITSM) platforms.",
+      "action": "Upgrade Ivanti ITSM platforms immediately to the latest patched version and audit web logs for exploitation attempts.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Ivanti ITSM software platforms prior to the latest security patch release",
-      "how_to_determine_impact": "Perform network discovery to identify internal and external Ivanti ITSM deployment hosts and verify their software version.",
-      "tanium_query_hint": "Get Installed Applications containing 'Ivanti ITSM' or query asset software inventory.",
-      "rapid7_query_hint": "software.name ~ 'Ivanti' AND software.version < [patched_version]",
+      "affected_versions": "Ivanti ITSM platforms prior to latest security update",
+      "how_to_determine_impact": "Query software asset management inventory for Ivanti IT Service Management installations.",
+      "tanium_query_hint": "Get Installed Applications contains 'Ivanti ITSM'",
+      "rapid7_query_hint": "software.name ~ 'Ivanti ITSM'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "10.0 Critical"
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-      "tldr": "The TURNTAG malware specifically targets internet-exposed Rockwell Programmable Logic Controllers (PLCs), modifying safety configuration settings and operational alarm thresholds.",
-      "action": "Ensure all industrial control systems and Rockwell PLCs are disconnected from the public internet and enforce strict network segmentation.",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "tldr": "A long-standing legacy flaw in glibc could allow local attackers to execute arbitrary code or escalate privileges on vulnerable Ubuntu and Debian systems.",
+      "action": "Update the GNU C Library (glibc) package using the system package manager.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "source_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
       "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "Internet-exposed Rockwell Automation PLCs",
-      "how_to_determine_impact": "Scan industrial networks and perimeter firewalls for exposed management interfaces or IP ports communicating with Rockwell PLCs.",
-      "tanium_query_hint": "Get Network Connections where remote port matches industrial protocol ports (e.g., EtherNet/IP port 44818).",
-      "rapid7_query_hint": "service.port = 44818 AND asset.exposure = 'External'",
+      "active_exploitation": false,
+      "affected_versions": "Ubuntu and Debian Linux distributions running unpatched glibc packages",
+      "how_to_determine_impact": "Run package manager queries to verify installed glibc library versions.",
+      "tanium_query_hint": "Get Package Details where Name equals 'libc6' or 'glibc'",
+      "rapid7_query_hint": "software.name ~ 'glibc' OR software.name ~ 'libc6'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.5 High"
+      "cvss_score": "7.8 High"
     }
   ],
   "insurance": [],
@@ -35072,6 +35072,40 @@
         "rapid7_query_hint": "service.port = 44818 AND asset.exposure = 'External'",
         "remediation_priority": "High next patch cycle",
         "cvss_score": "8.5 High",
+        "category": "vulns"
+      },
+      {
+        "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+        "tldr": "A critical zero-click vulnerability dubbed NemesIIS in Microsoft's Internet Information Services (IIS) web server and ASP.NET allows unauthenticated attackers to breach corporate applications using a single HTTP request.",
+        "action": "Apply emergency patches provided by Microsoft and restrict external exposure of IIS endpoints.",
+        "cve_ids": [
+          "CVE-2026-142748"
+        ],
+        "source_url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Microsoft IIS web server and ASP.NET applications",
+        "how_to_determine_impact": "Identify all servers hosting Microsoft IIS web services, Exchange, RD Web Access, or Citrix portals backed by ASP.NET.",
+        "tanium_query_hint": "Get File Version['C:\\inetpub\\wwwroot\\*'] or query services for W3SVC status.",
+        "rapid7_query_hint": "vulnerability.title ~ 'NemesIIS' OR cve = 'CVE-2026-142748'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+        "tldr": "A long-standing legacy flaw in glibc could allow local attackers to execute arbitrary code or escalate privileges on vulnerable Ubuntu and Debian systems.",
+        "action": "Update the GNU C Library (glibc) package using the system package manager.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Ubuntu and Debian Linux distributions running unpatched glibc packages",
+        "how_to_determine_impact": "Run package manager queries to verify installed glibc library versions.",
+        "tanium_query_hint": "Get Package Details where Name equals 'libc6' or 'glibc'",
+        "rapid7_query_hint": "software.name ~ 'glibc' OR software.name ~ 'libc6'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "7.8 High",
         "category": "vulns"
       }
     ]
