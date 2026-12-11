@@ -1,112 +1,105 @@
 {
   "breaches": [
     {
-      "title": "HashiCorp confirms Terraform cloud breach, suspends services",
-      "tldr": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+      "tldr": "The ShinyHunters extortion group compromised systems belonging to the FBI, exposing personal identifying information of at least 100,000 individuals. Congress was informed that the final impact scope will likely be significantly larger as the investigation continues.",
+      "action": "Review external threat intelligence feeds for indicators related to ShinyHunters and verify that any internal systems interacting with compromised entities have strong monitoring controls in place.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
-      "tldr": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Nestlé confirms cyberattack impacting customer, partner data",
+      "tldr": "Nestlé confirmed a security breach where malicious actors gained unauthorized access to internal systems. The compromised data includes sensitive information belonging to employees, consumers, and business partners.",
+      "action": "Audit third-party vendor connections and employee credential hygiene to prevent lateral movement following similar enterprise intrusions.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Australia Post Data Breach Impacts 5.3 Million People",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+      "tldr": "Threat actors successfully breached Nestlé network boundaries and accessed repositories containing corporate employee files and consumer records. The incident highlights ongoing risks to large enterprise data storage security.",
+      "action": "Ensure strict access control lists (ACLs) and multi-factor authentication are enforced across all customer and employee data storage repositories.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
+      "source_url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
       "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
-      "title": "Emperador ransomware uses new SystemKiller tool to disable security",
-      "tldr": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+      "tldr": "A misconfigured ransomware staging server exposed records of 238 compromised Fortinet FortiGate firewalls across 27 countries. Threat actors utilized these compromised enterprise edge devices to steal credentials and facilitate internal network intrusions.",
+      "action": "Audit all FortiGate firewall administrative interfaces, check for unauthorized configuration changes, and ensure management planes are not exposed directly to the public internet.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
       "source": "BleepingComputer"
     }
   ],
   "vulns": [
     {
-      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+      "tldr": "Microsoft has issued emergency out-of-band updates to address a newly discovered zero-day vulnerability in Internet Information Services (IIS) actively exploited by threat actors in the wild. The flaw permits unauthenticated remote code execution.",
+      "action": "Apply the emergency Microsoft IIS security update immediately to all affected web servers and inspect web access logs for suspicious request patterns.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
-    },
-    {
-      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
       "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "affected_versions": "Microsoft Internet Information Services (IIS) on supported Windows Server editions",
+      "how_to_determine_impact": "Run software inventory checks to identify all Windows Server hosts running the IIS web server role.",
+      "tanium_query_hint": "Get Windows Services from all machines matching text 'W3SVC' or check Installed Applications for IIS features.",
+      "rapid7_query_hint": "search=vulnerability.title ~ 'IIS' and severity = 'Critical'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+      "tldr": "A critical vulnerability affecting Fortinet security products is currently under active exploitation in the wild, allowing malicious actors to achieve unauthenticated remote code execution on target appliances.",
+      "action": "Review Fortinet advisories, disconnect management interfaces from the public internet, and apply hotfixes or patches immediately.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source_url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
-    }
-  ],
-  "insurance": [
+      "active_exploitation": true,
+      "affected_versions": "Fortinet FortiGate and related appliance firmware versions",
+      "how_to_determine_impact": "Inventory network edge appliances and check current running firmware versions against Fortinet advisory matrices.",
+      "tanium_query_hint": "Get Network Devices or run custom Tanium Discover queries to list Fortinet firewall device versions.",
+      "rapid7_query_hint": "search=vulnerability.title ~ 'Fortinet' and exploit.exists = true",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+      "tldr": "Fortinet issued an urgent warning regarding an authentication bypass flaw tracked as CVE-2026-147577 impacting FortiManager and FortiAnalyzer units. Attackers are actively chaining this flaw in real-world targeting campaigns.",
+      "action": "Apply the official patch for CVE-2026-147577 immediately and review FortiManager authentication logs for abnormal access attempts.",
+      "cve_ids": [
+        "CVE-2026-147577"
+      ],
+      "source_url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Fortinet FortiManager and FortiAnalyzer builds prior to patched release versions",
+      "how_to_determine_impact": "Query asset management systems for FortiManager and FortiAnalyzer appliance instances and verify build versions.",
+      "tanium_query_hint": "Get Installed Applications matching 'FortiManager' or parse network inventory data.",
+      "rapid7_query_hint": "search=vulnerability.cve = 'CVE-2026-147577'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "tldr": "Palo Alto Networks disclosed an actively exploited high-severity vulnerability within PAN-OS software impacting SAML authentication implementations. Exploitation can lead to denial-of-service conditions or firewall disruption.",
+      "action": "Implement the recommended workarounds and update PAN-OS firmware to the latest patched versions provided by Palo Alto Networks.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Palo Alto Networks PAN-OS software configurations utilizing SAML authentication",
+      "how_to_determine_impact": "Check firewall configurations for active SAML authentication profiles and review software version strings.",
+      "tanium_query_hint": "Get File Version['/opt/paloalto/version'] or query PAN-OS inventory sensors.",
+      "rapid7_query_hint": "search=vulnerability.title ~ 'PAN-OS' and exploit.exists = true",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "8.6 High"
     }
   ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -35167,6 +35160,110 @@
         "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
         "remediation_priority": "High next patch cycle",
         "cvss_score": "7.8 High",
+        "category": "vulns"
+      }
+    ],
+    "2026-12-11": [
+      {
+        "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
+        "tldr": "The ShinyHunters extortion group compromised systems belonging to the FBI, exposing personal identifying information of at least 100,000 individuals. Congress was informed that the final impact scope will likely be significantly larger as the investigation continues.",
+        "action": "Review external threat intelligence feeds for indicators related to ShinyHunters and verify that any internal systems interacting with compromised entities have strong monitoring controls in place.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Nestlé confirms cyberattack impacting customer, partner data",
+        "tldr": "Nestlé confirmed a security breach where malicious actors gained unauthorized access to internal systems. The compromised data includes sensitive information belonging to employees, consumers, and business partners.",
+        "action": "Audit third-party vendor connections and employee credential hygiene to prevent lateral movement following similar enterprise intrusions.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+        "tldr": "Threat actors successfully breached Nestlé network boundaries and accessed repositories containing corporate employee files and consumer records. The incident highlights ongoing risks to large enterprise data storage security.",
+        "action": "Ensure strict access control lists (ACLs) and multi-factor authentication are enforced across all customer and employee data storage repositories.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
+        "tldr": "A misconfigured ransomware staging server exposed records of 238 compromised Fortinet FortiGate firewalls across 27 countries. Threat actors utilized these compromised enterprise edge devices to steal credentials and facilitate internal network intrusions.",
+        "action": "Audit all FortiGate firewall administrative interfaces, check for unauthorized configuration changes, and ensure management planes are not exposed directly to the public internet.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+        "tldr": "Microsoft has issued emergency out-of-band updates to address a newly discovered zero-day vulnerability in Internet Information Services (IIS) actively exploited by threat actors in the wild. The flaw permits unauthenticated remote code execution.",
+        "action": "Apply the emergency Microsoft IIS security update immediately to all affected web servers and inspect web access logs for suspicious request patterns.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Microsoft Internet Information Services (IIS) on supported Windows Server editions",
+        "how_to_determine_impact": "Run software inventory checks to identify all Windows Server hosts running the IIS web server role.",
+        "tanium_query_hint": "Get Windows Services from all machines matching text 'W3SVC' or check Installed Applications for IIS features.",
+        "rapid7_query_hint": "search=vulnerability.title ~ 'IIS' and severity = 'Critical'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+        "tldr": "A critical vulnerability affecting Fortinet security products is currently under active exploitation in the wild, allowing malicious actors to achieve unauthenticated remote code execution on target appliances.",
+        "action": "Review Fortinet advisories, disconnect management interfaces from the public internet, and apply hotfixes or patches immediately.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Fortinet FortiGate and related appliance firmware versions",
+        "how_to_determine_impact": "Inventory network edge appliances and check current running firmware versions against Fortinet advisory matrices.",
+        "tanium_query_hint": "Get Network Devices or run custom Tanium Discover queries to list Fortinet firewall device versions.",
+        "rapid7_query_hint": "search=vulnerability.title ~ 'Fortinet' and exploit.exists = true",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+        "tldr": "Fortinet issued an urgent warning regarding an authentication bypass flaw tracked as CVE-2026-147577 impacting FortiManager and FortiAnalyzer units. Attackers are actively chaining this flaw in real-world targeting campaigns.",
+        "action": "Apply the official patch for CVE-2026-147577 immediately and review FortiManager authentication logs for abnormal access attempts.",
+        "cve_ids": [
+          "CVE-2026-147577"
+        ],
+        "source_url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Fortinet FortiManager and FortiAnalyzer builds prior to patched release versions",
+        "how_to_determine_impact": "Query asset management systems for FortiManager and FortiAnalyzer appliance instances and verify build versions.",
+        "tanium_query_hint": "Get Installed Applications matching 'FortiManager' or parse network inventory data.",
+        "rapid7_query_hint": "search=vulnerability.cve = 'CVE-2026-147577'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+        "tldr": "Palo Alto Networks disclosed an actively exploited high-severity vulnerability within PAN-OS software impacting SAML authentication implementations. Exploitation can lead to denial-of-service conditions or firewall disruption.",
+        "action": "Implement the recommended workarounds and update PAN-OS firmware to the latest patched versions provided by Palo Alto Networks.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Palo Alto Networks PAN-OS software configurations utilizing SAML authentication",
+        "how_to_determine_impact": "Check firewall configurations for active SAML authentication profiles and review software version strings.",
+        "tanium_query_hint": "Get File Version['/opt/paloalto/version'] or query PAN-OS inventory sensors.",
+        "rapid7_query_hint": "search=vulnerability.title ~ 'PAN-OS' and exploit.exists = true",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "8.6 High",
         "category": "vulns"
       }
     ]
