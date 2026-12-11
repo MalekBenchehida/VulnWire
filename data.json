@@ -1,35 +1,43 @@
 {
   "breaches": [
     {
+      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "tldr": "Unknown threat actors successfully breached the US Cyber Command, which is responsible for coordinating US military cyberspace operations and defending Department of Defense networks.",
+      "action": "Review perimeter defense logs, verify internal segmentation, and audit privileged accounts for unauthorized access.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-      "tldr": "The ShinyHunters extortion gang successfully breached an FBI jobs portal, compromising the personal information of at least 100,000 individuals. Lawmakers warn that the final tally of affected persons is expected to be significantly higher.",
-      "action": "Review threat intelligence feeds for indicators related to ShinyHunters campaigns, monitor identity monitoring services for affected employees, and ensure strict access controls on internal job recruitment portals.",
+      "tldr": "The ShinyHunters extortion gang compromised the FBI jobs portal, exposing personal information of at least 100,000 individuals with expectations that final numbers will be much higher.",
+      "action": "Notify potentially impacted employees or applicants and ensure identity monitoring services are ready for deployment.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Nestlé confirms cyberattack impacting customer, partner data",
-      "tldr": "Global food and beverage giant Nestlé confirmed a cyberattack that compromised data belonging to employees, consumers, and business partners. Threat actors exfiltrated sensitive internal and external records during the incident.",
-      "action": "Notify potentially impacted partners and consumers, audit account access logs for anomalous activity, and enforce mandatory credential resets for administrative and partner-facing systems.",
+      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+      "tldr": "Lawmakers confirmed that a data breach affecting the FBI recruitment portal exposed personal identifiable information belonging to over 100,000 applicants.",
+      "action": "Check credential exposure alerts across internal asset registries and review third-party portal interconnections.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+      "source": "SecurityWeek"
     },
     {
-      "title": "Hackers reportedly breach US Cyber Command, target Pentagon",
-      "tldr": "Unknown threat actors successfully breached the US Cyber Command (USCYBERCOM), directly targeting Department of Defense networks. The intrusion poses significant national security concerns regarding military cyberspace operations.",
-      "action": "Heighten internal monitoring for defense-related supply chain vulnerabilities, review privileged access accounts, and apply defense-in-depth measures across critical infrastructure segments.",
+      "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+      "tldr": "Food giant Nestle confirmed a cybersecurity incident where malicious actors managed to access internal databases containing sensitive employee and consumer information.",
+      "action": "Enforce strict access controls and conduct immediate checks for unauthorized data exfiltration signatures.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/",
+      "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
       "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-      "tldr": "An exposed ransomware staging server revealed that threat actors have successfully compromised 238 Fortinet FortiGate firewalls across 27 countries. The attackers are using these compromised appliances to steal credentials and pivot into corporate networks.",
-      "action": "Immediately audit all FortiGate firewall management interfaces, check for unauthorized administrative accounts or anomalous VPN configurations, and ensure management planes are not exposed to the public internet.",
+      "tldr": "An exposed staging server linked to a ransomware campaign revealed that threat actors have successfully compromised 238 FortiGate firewalls across 27 countries to steal credentials and pivot into corporate networks.",
+      "action": "Audit all FortiGate firewall management interfaces for unexpected administrative users and review network traffic anomalies.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
       "source": "BleepingComputer"
@@ -38,65 +46,65 @@
   "vulns": [
     {
       "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-      "tldr": "Fortinet is urging customers to patch a critical authentication bypass vulnerability actively exploited by threat actors in the wild. The flaw affects FortiManager and FortiAnalyzer appliances, allowing remote attackers to execute arbitrary code or bypass security controls.",
-      "action": "Apply the official security patch immediately and restrict access to FortiManager administrative interfaces to trusted internal management networks only.",
+      "tldr": "Fortinet issued warnings regarding an authentication bypass vulnerability under active exploitation affecting FortiManager and FortiAnalyzer platforms.",
+      "action": "Apply available security patches or configuration workarounds immediately to block authentication bypass attempts.",
       "cve_ids": [
         "CVE-2026-147577"
       ],
       "source_url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Fortinet FortiManager and FortiAnalyzer prior to vendor-released patched versions",
-      "how_to_determine_impact": "Query software inventory for FortiManager and FortiAnalyzer versions and verify management service exposure status using network mapping tools.",
-      "tanium_query_hint": "Get Installed Applications matching 'FortiManager' or query file version on core FortiManager binaries.",
-      "rapid7_query_hint": "vulnerability.title ~ 'FortiManager' AND vulnerability.severity = 'Critical'",
+      "affected_versions": "Fortinet FortiManager and FortiAnalyzer versions prior to official vendor patch release",
+      "how_to_determine_impact": "Query internal asset databases for FortiManager and FortiAnalyzer deployment instances and verify firmware build numbers.",
+      "tanium_query_hint": "Get Installed Applications matching text 'FortiManager' or query running service binaries via Tanium Asset/Discover.",
+      "rapid7_query_hint": "vulnerability.title ~ 'FortiManager' OR asset.os.product ~ 'FortiManager'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-      "tldr": "Microsoft has issued an out-of-band emergency security update to address a critical Internet Information Services (IIS) vulnerability actively exploited as a zero-day in targeted attacks. The flaw allows remote code execution on vulnerable web servers.",
-      "action": "Deploy the emergency KB security update to all affected Windows Server IIS hosts immediately and review IIS access logs for exploitation artifacts.",
+      "tldr": "Microsoft shipped out-of-band security updates to address a critical remote code execution vulnerability in Internet Information Services actively targeted by attackers.",
+      "action": "Deploy emergency out-of-band patches to all affected IIS servers across the enterprise infrastructure.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Microsoft Windows Server versions running Internet Information Services (IIS)",
-      "how_to_determine_impact": "Inspect Windows Server assets running the IIS role and check installed update history against out-of-band bulletins.",
-      "tanium_query_hint": "Get Installed Windows Updates from WMI and check for missing emergency security KB identifiers related to IIS.",
-      "rapid7_query_hint": "vulnerability.title ~ 'IIS' AND vulnerability.exploited = true",
+      "affected_versions": "Microsoft Internet Information Services (IIS) on unsupported or targeted Windows Server editions",
+      "how_to_determine_impact": "Check Windows Server configurations to identify systems running the IIS web server role and verify KB update compliance.",
+      "tanium_query_hint": "Get Windows Services where Service Name contains 'W3SVC' or check missing patches via Comply.",
+      "rapid7_query_hint": "vulnerability.title ~ 'IIS' AND asset.os.family = 'Windows'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-      "tldr": "Palo Alto Networks issued an urgent warning regarding a high-severity vulnerability in PAN-OS software impacting firewall appliances. Threat actors are actively exploiting this vulnerability in the wild to disrupt firewall operations.",
-      "action": "Apply available software patches and mitigations provided by Palo Alto Networks immediately to prevent unauthorized firewall disruption or remote manipulation.",
+      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "tldr": "F5 Networks urged customers to patch critical vulnerabilities impacting BIG-IP APM and specialized AI security tools that are being actively exploited in zero-day attacks.",
+      "action": "Review F5 advisory notes and apply recommended patches or hotfixes immediately to prevent zero-day compromise.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "F5 BIG-IP APM, AI Guardrails, and AI Red Team versions prior to patch",
+      "how_to_determine_impact": "Inventory F5 BIG-IP appliances and inspect software version details through the TMOS CLI interface.",
+      "tanium_query_hint": "Get Network Devices or query asset inventory for device model matching 'BIG-IP'.",
+      "rapid7_query_hint": "vulnerability.title ~ 'BIG-IP' OR vulnerability.title ~ 'F5'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "tldr": "Palo Alto Networks issued warnings regarding a high-severity SAML authentication vulnerability in PAN-OS software being leveraged to disrupt firewalls and target enterprise boundaries.",
+      "action": "Apply PAN-OS software updates and review SAML authentication configuration settings to block exploitation vectors.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Palo Alto Networks PAN-OS software versions prior to vendor fix",
-      "how_to_determine_impact": "Query network asset inventories to locate all deployed Palo Alto firewall appliances and inspect their running PAN-OS firmware versions.",
-      "tanium_query_hint": "Query network device inventory sensors or SNMP properties for vendor 'Palo Alto Networks' and model/firmware strings.",
-      "rapid7_query_hint": "vulnerability.title ~ 'PAN-OS' AND vulnerability.categories = 'firewall'",
+      "affected_versions": "Palo Alto Networks PAN-OS software running vulnerable configurations",
+      "how_to_determine_impact": "Query inventory for Palo Alto firewall models and check running PAN-OS versions via management dashboard.",
+      "tanium_query_hint": "Get Network Devices where Vendor equals 'Palo Alto Networks'.",
+      "rapid7_query_hint": "vulnerability.title ~ 'PAN-OS' OR vulnerability.title ~ 'Palo Alto'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.0 Critical"
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "tldr": "Citrix released security updates to patch six critical vulnerabilities affecting NetScaler ADC and NetScaler Gateway. These flaws can be chained or individually exploited to achieve remote code execution and authentication bypass.",
-      "action": "Upgrade all NetScaler ADC and Gateway instances to the latest patched firmware releases and inspect authentication logs for suspicious access attempts.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Citrix NetScaler ADC and NetScaler Gateway vulnerable builds prior to December patch advisory",
-      "how_to_determine_impact": "Check NetScaler system version information via the CLI command 'show version' or administrative web GUI dashboard.",
-      "tanium_query_hint": "Query NetScaler application inventory paths and firmware versions via asset discovery sensors.",
-      "rapid7_query_hint": "vulnerability.title ~ 'Citrix NetScaler' AND vulnerability.severity = 'Critical'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.8 Critical"
+      "cvss_score": "8.5 High"
     }
   ],
   "insurance": [],
@@ -35320,6 +35328,31 @@
         "tanium_query_hint": "Query NetScaler application inventory paths and firmware versions via asset discovery sensors.",
         "rapid7_query_hint": "vulnerability.title ~ 'Citrix NetScaler' AND vulnerability.severity = 'Critical'",
         "remediation_priority": "High next patch cycle",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+        "tldr": "Lawmakers confirmed that a data breach affecting the FBI recruitment portal exposed personal identifiable information belonging to over 100,000 applicants.",
+        "action": "Check credential exposure alerts across internal asset registries and review third-party portal interconnections.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+        "tldr": "F5 Networks urged customers to patch critical vulnerabilities impacting BIG-IP APM and specialized AI security tools that are being actively exploited in zero-day attacks.",
+        "action": "Review F5 advisory notes and apply recommended patches or hotfixes immediately to prevent zero-day compromise.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "F5 BIG-IP APM, AI Guardrails, and AI Red Team versions prior to patch",
+        "how_to_determine_impact": "Inventory F5 BIG-IP appliances and inspect software version details through the TMOS CLI interface.",
+        "tanium_query_hint": "Get Network Devices or query asset inventory for device model matching 'BIG-IP'.",
+        "rapid7_query_hint": "vulnerability.title ~ 'BIG-IP' OR vulnerability.title ~ 'F5'",
+        "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
         "category": "vulns"
       }
