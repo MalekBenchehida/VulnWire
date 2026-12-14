@@ -2,32 +2,32 @@
   "breaches": [
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "HashiCorp confirmed a security breach affecting its HCP Terraform service, exposing customer data and prompting an offline status for service stabilization and investigation.",
+      "action": "Review API tokens, service accounts, and infrastructure secrets connected to HCP Terraform. Rotate credentials and audit activity logs for unauthorized access.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
       "source": "The Hacker News"
     },
     {
       "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "GitHub experienced a security incident resulting in the exposure of enterprise customer data via unauthorized access to approximately 4,300 internal repositories.",
+      "action": "Audit internal access permissions, personal access tokens (PATs), and SSH keys associated with GitHub Enterprise integrations. Check repository logs for anomalies.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
       "source": "The Hacker News"
     },
     {
       "title": "EVE Online data breach exposes players' real-world identities",
-      "tldr": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Icelandic game developer Fenris Creations confirmed a data breach impacting EVE Online, leaking player account data that links in-game avatars to real-world identities.",
+      "action": "Notify affected users, enforce multi-factor authentication across identity management systems, and monitor for credential stuffing attacks leveraging leaked info.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer"
     },
     {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "tldr": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "A third-party payment processing vendor, APEXX, suffered a data breach that leaked personal information belonging to approximately 500,000 Ryanair passengers.",
+      "action": "Alert impacted customers to monitor financial statements and credit cards for fraudulent activities. Review vendor risk management and data-sharing agreements.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "source": "BleepingComputer"
@@ -36,16 +36,16 @@
   "ransomware": [
     {
       "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "tldr": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "German law enforcement (LKA and Public Prosecutor's Office) seized infrastructure belonging to the Chaos ransomware gang and confirmed operational links to the BlackSuit syndicate.",
+      "action": "Block IOCs associated with Chaos and BlackSuit infrastructures at perimeter firewalls and email gateways. Review backup integrity and offline storage procedures.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
       "source": "BleepingComputer"
     },
     {
       "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "International law enforcement successfully dismantled command-and-control servers and onion sites linked to the Chaos ransomware operation.",
+      "action": "Ensure threat intelligence feeds are updated with the latest indicators of compromise related to the BlackSuit/Chaos ecosystem.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
       "source": "SecurityWeek"
@@ -53,76 +53,67 @@
   ],
   "vulns": [
     {
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "tldr": "Microsoft SharePoint suffered a zero-day vulnerability actively exploited in the wild for two months prior to an official patch release, alongside related enterprise perimeter compromises.",
+      "action": "Apply the latest out-of-band security updates for SharePoint immediately. Hunt for indicators of webshell deployment or abnormal IIS worker process activity.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "active_exploitation": true,
+      "affected_versions": "Microsoft SharePoint Server all supported versions prior to out-of-band patch",
+      "how_to_determine_impact": "Check software inventory for Microsoft SharePoint Server deployments and review patch management system status to verify KB installation.",
+      "tanium_query_hint": "Get Installed Applications matching 'Microsoft SharePoint' and check file version of w3wp.exe or core SharePoint DLLs.",
+      "rapid7_query_hint": "vulnerable.software LIKE 'SharePoint' AND patch.installed = false",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "tldr": "Multiple unpatched critical vulnerabilities in the popular orjson Python library enable remote attackers to achieve arbitrary code execution and privilege escalation.",
+      "action": "Identify applications using orjson, review dependency trees via Software Bill of Materials (SBOM), and consider restricting untrusted inputs or swapping out the library until patches drop.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-      "source": "The Hacker News",
+      "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
-    },
-    {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "affected_versions": "orjson Python library all versions up to current",
+      "how_to_determine_impact": "Scan Python project environments, requirements.txt, poetry.lock, and site-packages directories for the presence of the orjson package.",
+      "tanium_query_hint": "Get File Details where File Name equals 'orjson' or check pip package lists across endpoints.",
+      "rapid7_query_hint": "vulnerable.software LIKE 'orjson'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
+      "cvss_score": "8.8 High"
     },
     {
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "FL Studio users urged to update to fix code execution flaw",
+      "tldr": "Image-Line issued an urgent security warning regarding a remote code execution vulnerability in FL Studio across multiple versions, triggered by opening malicious project files.",
+      "action": "Update FL Studio installations across all user endpoints immediately. Advise users not to open untrusted .flp project files from unknown sources.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
-    }
-  ],
-  "insurance": [
+      "source_url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "FL Studio from FruityLoops 2.7 through version 2026.1",
+      "how_to_determine_impact": "Run software inventory checks across user endpoints to find executable installations of Image-Line FL Studio.",
+      "tanium_query_hint": "Get Installed Applications matching 'FL Studio'",
+      "rapid7_query_hint": "vulnerable.software LIKE 'FL Studio'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "8.4 High"
+    },
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "tldr": "Threat actors are actively targeting Palo Alto Networks firewalls leveraging a newly patched SAML authentication vulnerability.",
+      "action": "Apply vendor-supplied patches for the SAML vulnerability on Palo Alto firewalls immediately and verify authentication configurations.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "Palo Alto Networks PAN-OS versions with vulnerable SAML implementations",
+      "how_to_determine_impact": "Check firewall device management inventory and review PAN-OS firmware versions against the vendor advisory list.",
+      "tanium_query_hint": "Query network device inventory for Palo Alto PAN-OS versions matching the vulnerable advisory range.",
+      "rapid7_query_hint": "vulnerable.software LIKE 'PAN-OS' AND patch.installed = false",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.1 Critical"
     }
   ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -35816,6 +35807,126 @@
         "rapid7_query_hint": "asset.name CONTAINS ''",
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
+        "category": "vulns"
+      }
+    ],
+    "2026-12-14": [
+      {
+        "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+        "tldr": "HashiCorp confirmed a security breach affecting its HCP Terraform service, exposing customer data and prompting an offline status for service stabilization and investigation.",
+        "action": "Review API tokens, service accounts, and infrastructure secrets connected to HCP Terraform. Rotate credentials and audit activity logs for unauthorized access.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+        "tldr": "GitHub experienced a security incident resulting in the exposure of enterprise customer data via unauthorized access to approximately 4,300 internal repositories.",
+        "action": "Audit internal access permissions, personal access tokens (PATs), and SSH keys associated with GitHub Enterprise integrations. Check repository logs for anomalies.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "EVE Online data breach exposes players' real-world identities",
+        "tldr": "Icelandic game developer Fenris Creations confirmed a data breach impacting EVE Online, leaking player account data that links in-game avatars to real-world identities.",
+        "action": "Notify affected users, enforce multi-factor authentication across identity management systems, and monitor for credential stuffing attacks leveraging leaked info.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+        "tldr": "A third-party payment processing vendor, APEXX, suffered a data breach that leaked personal information belonging to approximately 500,000 Ryanair passengers.",
+        "action": "Alert impacted customers to monitor financial statements and credit cards for fraudulent activities. Review vendor risk management and data-sharing agreements.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+        "tldr": "German law enforcement (LKA and Public Prosecutor's Office) seized infrastructure belonging to the Chaos ransomware gang and confirmed operational links to the BlackSuit syndicate.",
+        "action": "Block IOCs associated with Chaos and BlackSuit infrastructures at perimeter firewalls and email gateways. Review backup integrity and offline storage procedures.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+        "tldr": "International law enforcement successfully dismantled command-and-control servers and onion sites linked to the Chaos ransomware operation.",
+        "action": "Ensure threat intelligence feeds are updated with the latest indicators of compromise related to the BlackSuit/Chaos ecosystem.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
+        "source": "SecurityWeek",
+        "category": "ransomware"
+      },
+      {
+        "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+        "tldr": "Microsoft SharePoint suffered a zero-day vulnerability actively exploited in the wild for two months prior to an official patch release, alongside related enterprise perimeter compromises.",
+        "action": "Apply the latest out-of-band security updates for SharePoint immediately. Hunt for indicators of webshell deployment or abnormal IIS worker process activity.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Microsoft SharePoint Server all supported versions prior to out-of-band patch",
+        "how_to_determine_impact": "Check software inventory for Microsoft SharePoint Server deployments and review patch management system status to verify KB installation.",
+        "tanium_query_hint": "Get Installed Applications matching 'Microsoft SharePoint' and check file version of w3wp.exe or core SharePoint DLLs.",
+        "rapid7_query_hint": "vulnerable.software LIKE 'SharePoint' AND patch.installed = false",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Unpatched critical orjson Python library flaws allow code execution",
+        "tldr": "Multiple unpatched critical vulnerabilities in the popular orjson Python library enable remote attackers to achieve arbitrary code execution and privilege escalation.",
+        "action": "Identify applications using orjson, review dependency trees via Software Bill of Materials (SBOM), and consider restricting untrusted inputs or swapping out the library until patches drop.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+        "source": "BleepingComputer",
+        "active_exploitation": false,
+        "affected_versions": "orjson Python library all versions up to current",
+        "how_to_determine_impact": "Scan Python project environments, requirements.txt, poetry.lock, and site-packages directories for the presence of the orjson package.",
+        "tanium_query_hint": "Get File Details where File Name equals 'orjson' or check pip package lists across endpoints.",
+        "rapid7_query_hint": "vulnerable.software LIKE 'orjson'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.8 High",
+        "category": "vulns"
+      },
+      {
+        "title": "FL Studio users urged to update to fix code execution flaw",
+        "tldr": "Image-Line issued an urgent security warning regarding a remote code execution vulnerability in FL Studio across multiple versions, triggered by opening malicious project files.",
+        "action": "Update FL Studio installations across all user endpoints immediately. Advise users not to open untrusted .flp project files from unknown sources.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "FL Studio from FruityLoops 2.7 through version 2026.1",
+        "how_to_determine_impact": "Run software inventory checks across user endpoints to find executable installations of Image-Line FL Studio.",
+        "tanium_query_hint": "Get Installed Applications matching 'FL Studio'",
+        "rapid7_query_hint": "vulnerable.software LIKE 'FL Studio'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.4 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+        "tldr": "Threat actors are actively targeting Palo Alto Networks firewalls leveraging a newly patched SAML authentication vulnerability.",
+        "action": "Apply vendor-supplied patches for the SAML vulnerability on Palo Alto firewalls immediately and verify authentication configurations.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "Palo Alto Networks PAN-OS versions with vulnerable SAML implementations",
+        "how_to_determine_impact": "Check firewall device management inventory and review PAN-OS firmware versions against the vendor advisory list.",
+        "tanium_query_hint": "Query network device inventory for Palo Alto PAN-OS versions matching the vulnerable advisory range.",
+        "rapid7_query_hint": "vulnerable.software LIKE 'PAN-OS' AND patch.installed = false",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.1 Critical",
         "category": "vulns"
       }
     ]
