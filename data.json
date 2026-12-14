@@ -2,50 +2,42 @@
   "breaches": [
     {
       "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-      "tldr": "HashiCorp has confirmed that an unauthorized party accessed its HCP Terraform environment, leading to customer data exposure and prolonged service disruption while investigations continue.",
-      "action": "Review API tokens, rotate secrets managed via Terraform, and monitor organizational audit logs for unauthorized access or configuration changes.",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
       "source": "The Hacker News"
     },
     {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "tldr": "GitHub experienced a security incident resulting in unauthorized access to approximately 4,300 internal repositories, exposing sensitive customer data and operational configurations.",
-      "action": "Audit personal access tokens (PATs), SSH keys, and OAuth integrations linked to GitHub enterprise accounts. Rotate critical credentials immediately.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News"
-    },
-    {
       "title": "EVE Online data breach exposes players' real-world identities",
-      "tldr": "Fenris Creations disclosed a security incident impacting EVE Online that links players' in-game character profiles directly to their private, real-world identities.",
-      "action": "Notify affected users, enforce multi-factor authentication across all related accounts, and monitor for identity theft or targeted social engineering attempts.",
+      "tldr": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
       "source": "BleepingComputer"
     },
     {
       "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-      "tldr": "A security breach at third-party payment provider APEXX compromised the sensitive personal and financial information of roughly 500,000 Ryanair passengers.",
-      "action": "Alert impacted customers to monitor bank and credit card statements for fraudulent activity, and review third-party vendor access controls.",
+      "tldr": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Five European Airlines Disclose Customer Data Breaches",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+      "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "tldr": "Law enforcement agencies from Germany successfully dismantled infrastructure linked to the Chaos ransomware operation, confirming operational connections to the BlackSuit syndicate.",
-      "action": "Block indicators of compromise (IoCs) associated with Chaos and BlackSuit at the network perimeter and endpoint detection layers.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-      "tldr": "Law enforcement cooperation has led to the seizure and dismantling of primary command-and-control and leak sites utilized by the Chaos ransomware group.",
-      "action": "Ensure enterprise backup isolation strategies are tested and offline copies are secure against extortion threats.",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
       "source": "SecurityWeek"
@@ -53,67 +45,76 @@
   ],
   "vulns": [
     {
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-      "tldr": "A critical signing flaw across eight cryptocurrency applications puts private keys at risk of compromise, prompting urgent calls for users to secure funds.",
-      "action": "Update all affected wallet applications immediately and follow vendor instructions to move assets if private key exposure cannot be ruled out.",
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Eight specified crypto applications interfacing with Ledger hardware wallets",
-      "how_to_determine_impact": "Inspect installed wallet application versions against vendor advisory thresholds.",
-      "tanium_query_hint": "Get Installed Applications matching regex '(CryptoApp1|CryptoApp2)'",
-      "rapid7_query_hint": "vulnerability.title ~ 'Ledger' OR software.name ~ 'Crypto'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.5 High"
-    },
-    {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "tldr": "Threat actors are actively exploiting a critical vulnerability in Vite to execute malicious shellcode disguised as benign telemetry data, deploying the Havoc framework.",
-      "action": "Apply the latest security patches for Vite and inspect applications handling telemetry inputs for hidden payloads.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "Vite prior to latest security updates",
-      "how_to_determine_impact": "Scan node modules and package.json inventories to locate deployed instances of vulnerable Vite versions.",
-      "tanium_query_hint": "Get File Details['package.json'] with contents matching 'vite'",
-      "rapid7_query_hint": "vulnerability.title ~ 'Vite'",
+      "affected_versions": "Check vendor advisories for specific version ranges.",
+      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+      "tanium_query_hint": "Get Running Processes matching service name",
+      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Unpatched critical orjson Python library flaws allow code execution",
-      "tldr": "Multiple critical unpatched vulnerabilities in the popular orjson Python library permit remote attackers to execute arbitrary code and escalate privileges.",
-      "action": "Audit software inventories for python-orjson utilization and apply temporary workarounds or restrict parsing untrusted inputs until a patch is released.",
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "source": "BleepingComputer",
-      "active_exploitation": false,
-      "affected_versions": "orjson library all versions prior to fix release",
-      "how_to_determine_impact": "Search software dependency trees (requirements.txt, Pipfile, poetry.lock) for references to 'orjson'.",
-      "tanium_query_hint": "Get File Details['requirements.txt'] with contents matching 'orjson'",
-      "rapid7_query_hint": "software.name ~ 'orjson'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.1 Critical"
+      "source_url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Check vendor advisories for specific version ranges.",
+      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+      "tanium_query_hint": "Get Running Processes matching service name",
+      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "FL Studio tells users 'please update' to fix code execution flaw",
-      "tldr": "Image-Line issued an urgent update to resolve a remote code execution vulnerability present across multiple historical versions of FL Studio when opening crafted project files.",
-      "action": "Update all instances of FL Studio from FruityLoops 2.7 through 2026.1 to the patched version.",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "FL Studio / FruityLoops versions 2.7 through 2026.1",
-      "how_to_determine_impact": "Query endpoint software inventory for executable paths containing 'FL Studio' or 'FruityLoops'.",
-      "tanium_query_hint": "Get Installed Applications matching 'FL Studio'",
-      "rapid7_query_hint": "software.name ~ 'FL Studio'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.8 High"
+      "source_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
+    },
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Check vendor documentation.",
+      "how_to_determine_impact": "Analyze configurations and dependency logs.",
+      "tanium_query_hint": "Get Installed Applications",
+      "rapid7_query_hint": "asset.name CONTAINS ''",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.0 High"
     }
   ],
-  "insurance": [],
+  "insurance": [
+    {
+      "title": "Awaiting Fresh Intelligence",
+      "tldr": "No automated categorization found for this cycle.",
+      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "cve_ids": [],
+      "source_url": "",
+      "source": "System"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -35959,6 +35960,63 @@
         "rapid7_query_hint": "vulnerability.title ~ 'Vite'",
         "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Five European Airlines Disclose Customer Data Breaches",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor advisories for specific version ranges.",
+        "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+        "tanium_query_hint": "Get Running Processes matching service name",
+        "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Check vendor advisories for specific version ranges.",
+        "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
+        "tanium_query_hint": "Get Running Processes matching service name",
+        "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+        "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
+        "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Check vendor documentation.",
+        "how_to_determine_impact": "Analyze configurations and dependency logs.",
+        "tanium_query_hint": "Get Installed Applications",
+        "rapid7_query_hint": "asset.name CONTAINS ''",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.0 High",
         "category": "vulns"
       }
     ]
