@@ -1,102 +1,166 @@
 {
   "breaches": [
     {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "tldr": "Luxury Swiss watchmaker OMEGA disclosed a data breach after hackers exploited a vulnerability in a third-party component. Unauthorized parties gained access to customer personal data, prompting notification procedures.",
+      "action": "Review third-party vendor access and assess exposure of customer records linked to external integrations.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hostelworld data breach exposes guest bookings, contact details",
+      "tldr": "Online booking platform Hostelworld suffered a security breach impacting guest bookings and contact information. Attackers leveraged an IT systems vulnerability to extract sensitive customer data.",
+      "action": "Audit access logs on reservation management platforms and notify affected guests according to regulatory guidelines.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Threat actors compromised the continuous integration infrastructure of the Julia programming language. Sensitive credentials including AWS keys and PyPI tokens were stolen during the breach.",
+      "action": "Revoke compromised AWS keys and PyPI tokens immediately and review CI/CD pipeline access controls.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "tldr": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Resy dining reservation service taken offline after security incident",
+      "tldr": "Resy experienced suspicious activity on its network infrastructure leading to a prolonged platform outage. Investigation is underway to determine if unauthorized data access occurred.",
+      "action": "Monitor internal authentication channels and review incident response logs for anomalous restaurant booking requests.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
       "source": "BleepingComputer"
     }
   ],
   "ransomware": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "tldr": "A Rust-based UEFI wiper named RandReaper was deployed against a defense-linked firm to destroy fixed and removable drives. The malware masquerades as a legitimate Windows CHKDSK operation to mask its destructive payload.",
+      "action": "Inspect UEFI firmware integrity and implement strict controls over firmware update mechanisms across enterprise endpoints.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "tldr": "A novel Rust-based backdoor dubbed Pendlock utilizes strict environmental checks to ensure execution occurs solely on validated target machines. This limits sandbox analysis and analyst visibility.",
+      "action": "Deploy advanced EDR rules detecting suspicious binary executions compiling or running from non-standard directories with strict system fingerprinting checks.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+      "tldr": "The RandReaper UEFI wiper disguises its drive-wiping operations as Windows CHKDSK disk checks. It effectively destroys operating system data at the firmware level.",
+      "action": "Verify secure boot configurations and monitor for unauthorized changes to bootloaders and master boot records.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "tldr": "German authorities utilized an active Android backdoor variant known as Keenadu to push direct security warnings to infected mobile devices. The campaign targets compromised smartphones across regional carriers.",
+      "action": "Scan Android device fleets for Keenadu indicators of compromise and immediately wipe or remediate infected handsets.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "source": "The Hacker News"
     }
   ],
   "vulns": [
     {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
-    },
-    {
       "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Cisco revealed a maximum-severity remote code execution vulnerability in Secure Firewall ASA and FTD software. Attackers are actively exploiting the flaw to achieve complete system takeover.",
+      "action": "Apply emergency patches provided by Cisco immediately and disable vulnerable remote access VPN entry points if patches cannot be deployed.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
       "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "affected_versions": "Cisco ASA Software and FTD Software prior to official vendor patch releases",
+      "how_to_determine_impact": "Check firmware and software versions running on Cisco ASA and Firepower Threat Defense (FTD) appliance management consoles.",
+      "tanium_query_hint": "Get Installed Applications from endpoints or query network device inventory configurations matching Cisco ASA/FTD models.",
+      "rapid7_query_hint": "vulnerability.title ~ 'Cisco ASA' OR vulnerability.title ~ 'FTD'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "10.0 Critical"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "tldr": "Threat actors are actively exploiting a maximum-severity vulnerability in SAP NetWeaver. The flaw allows attackers to compromise privileged enterprise accounts and gain full system access.",
+      "action": "Apply the latest SAP security notes and review access controls for NetWeaver administrative interfaces.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "SAP NetWeaver versions prior to current security patch releases",
+      "how_to_determine_impact": "Inspect SAP NetWeaver component versions via the SAP Basis support package manager (SPAM).",
+      "tanium_query_hint": "Get File Version['SAP NetWeaver'] or query installed software inventory for SAP components.",
+      "rapid7_query_hint": "vulnerability.title ~ 'SAP NetWeaver'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "10.0 Critical"
+    },
+    {
+      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "tldr": "Attackers are actively exploiting an authentication bypass vulnerability in Fortinet FortiWeb. The flaw enables threat actors to create unauthorized administrator accounts and steal device configurations.",
+      "action": "Review FortiWeb admin user accounts for unauthorized additions and apply vendor security patches immediately.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Fortinet FortiWeb versions vulnerable to authentication bypass",
+      "how_to_determine_impact": "Check FortiWeb system version and inspect local administrator accounts for unknown users.",
+      "tanium_query_hint": "Get Installed Applications matching FortiWeb or query network inventory data.",
+      "rapid7_query_hint": "vulnerability.title ~ 'FortiWeb'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+      "tldr": "CISA issued warnings regarding critical vulnerabilities in VMware vCenter Server being exploited in the wild. Attackers leverage the flaws to achieve unauthenticated remote command execution.",
+      "action": "Apply VMware patches immediately and restrict network access to vCenter management interfaces.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
-    },
-    {
-      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "VMware vCenter Server versions prior to vendor patch advisories",
+      "how_to_determine_impact": "Query vCenter Server build numbers via vSphere Client dashboard or command line utility.",
+      "tanium_query_hint": "Get File Version['vpxd.exe'] or check software inventory for VMware vCenter components.",
+      "rapid7_query_hint": "vulnerability.title ~ 'VMware vCenter'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     }
   ],
   "insurance": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "tldr": "A coordinated wave of cyber incidents impacted major US insurance providers including MetLife, Athene, and Allstate. Companies are assessing the downstream exposure and reporting operational impact.",
+      "action": "Review third-party risk management policies and verify incident notification procedures with cyber insurance carriers.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "tldr": "Data security posture management firm Cyera secured a massive $1 billion funding round, driving its valuation to $20 billion amid surging demand for risk quantification and data visibility tools.",
+      "action": "Evaluate enterprise data security posture management capabilities to align with cyber insurance underwriting prerequisites.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "tldr": "State governors in Missouri and Virginia initiated formal inquiries and response actions following cyberattacks targeting state unemployment insurance and benefit systems.",
+      "action": "Audit public-facing state benefit portals and reinforce identity verification frameworks to prevent fraud.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "tldr": "Brand protection and threat intelligence startup Doppel raised $150 million in a Series D funding round, achieving unicorn status as organizations ramp up investments in external attack surface monitoring.",
+      "action": "Assess external threat monitoring solutions to satisfy growing cyber insurance due diligence requirements.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
+      "source": "SecurityWeek"
     }
   ],
   "history": {
@@ -36559,6 +36623,108 @@
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
         "category": "vulns"
+      },
+      {
+        "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+        "tldr": "Luxury Swiss watchmaker OMEGA disclosed a data breach after hackers exploited a vulnerability in a third-party component. Unauthorized parties gained access to customer personal data, prompting notification procedures.",
+        "action": "Review third-party vendor access and assess exposure of customer records linked to external integrations.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Resy dining reservation service taken offline after security incident",
+        "tldr": "Resy experienced suspicious activity on its network infrastructure leading to a prolonged platform outage. Investigation is underway to determine if unauthorized data access occurred.",
+        "action": "Monitor internal authentication channels and review incident response logs for anomalous restaurant booking requests.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+        "tldr": "The RandReaper UEFI wiper disguises its drive-wiping operations as Windows CHKDSK disk checks. It effectively destroys operating system data at the firmware level.",
+        "action": "Verify secure boot configurations and monitor for unauthorized changes to bootloaders and master boot records.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+        "tldr": "Threat actors are actively exploiting a maximum-severity vulnerability in SAP NetWeaver. The flaw allows attackers to compromise privileged enterprise accounts and gain full system access.",
+        "action": "Apply the latest SAP security notes and review access controls for NetWeaver administrative interfaces.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "SAP NetWeaver versions prior to current security patch releases",
+        "how_to_determine_impact": "Inspect SAP NetWeaver component versions via the SAP Basis support package manager (SPAM).",
+        "tanium_query_hint": "Get File Version['SAP NetWeaver'] or query installed software inventory for SAP components.",
+        "rapid7_query_hint": "vulnerability.title ~ 'SAP NetWeaver'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "10.0 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+        "tldr": "Attackers are actively exploiting an authentication bypass vulnerability in Fortinet FortiWeb. The flaw enables threat actors to create unauthorized administrator accounts and steal device configurations.",
+        "action": "Review FortiWeb admin user accounts for unauthorized additions and apply vendor security patches immediately.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Fortinet FortiWeb versions vulnerable to authentication bypass",
+        "how_to_determine_impact": "Check FortiWeb system version and inspect local administrator accounts for unknown users.",
+        "tanium_query_hint": "Get Installed Applications matching FortiWeb or query network inventory data.",
+        "rapid7_query_hint": "vulnerability.title ~ 'FortiWeb'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+        "tldr": "CISA issued warnings regarding critical vulnerabilities in VMware vCenter Server being exploited in the wild. Attackers leverage the flaws to achieve unauthenticated remote command execution.",
+        "action": "Apply VMware patches immediately and restrict network access to vCenter management interfaces.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "VMware vCenter Server versions prior to vendor patch advisories",
+        "how_to_determine_impact": "Query vCenter Server build numbers via vSphere Client dashboard or command line utility.",
+        "tanium_query_hint": "Get File Version['vpxd.exe'] or check software inventory for VMware vCenter components.",
+        "rapid7_query_hint": "vulnerability.title ~ 'VMware vCenter'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+        "tldr": "A coordinated wave of cyber incidents impacted major US insurance providers including MetLife, Athene, and Allstate. Companies are assessing the downstream exposure and reporting operational impact.",
+        "action": "Review third-party risk management policies and verify incident notification procedures with cyber insurance carriers.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+        "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+        "tldr": "Data security posture management firm Cyera secured a massive $1 billion funding round, driving its valuation to $20 billion amid surging demand for risk quantification and data visibility tools.",
+        "action": "Evaluate enterprise data security posture management capabilities to align with cyber insurance underwriting prerequisites.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
+        "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+        "tldr": "State governors in Missouri and Virginia initiated formal inquiries and response actions following cyberattacks targeting state unemployment insurance and benefit systems.",
+        "action": "Audit public-facing state benefit portals and reinforce identity verification frameworks to prevent fraud.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
+        "source": "SecurityWeek",
+        "category": "insurance"
       }
     ]
   }
