@@ -2,137 +2,169 @@
   "breaches": [
     {
       "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-      "tldr": "MetLife financial services confirmed a data breach impacting its US group benefits portals, forcing the company to take several key infrastructure systems offline. Unauthorized parties accessed sensitive group benefit data, prompting an active incident response and forensic investigation.",
-      "action": "Review access logs for group benefits portals, reset privileged credentials, and monitor for unauthorized lateral movement or fraudulent credential reuse.",
+      "tldr": "MetLife financial services suffered a security breach impacting its US group benefits portals, forcing critical systems offline to contain unauthorized access. Threat actors accessed sensitive infrastructure components, requiring intense forensic investigation.",
+      "action": "Review authentication logs for MetLife-connected integrations and rotate all service accounts communicating with external partner benefits portals.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
       "source": "BleepingComputer"
     },
     {
       "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-      "tldr": "Spanish payment processor Redsys suffered a cyberattack where threat actors successfully breached part of its e-commerce payment gateway. The security incident led to the exposure of payment details for approximately 500,000 credit cards.",
-      "action": "Notify affected cardholders, inspect payment gateway ingress points, and audit API integrations for unauthorized tokens or exfiltration pathways.",
+      "tldr": "Spanish payment processor Redsys confirmed an intrusion into a segment of its e-commerce payment gateway infrastructure. The security incident resulted in the exposure of data belonging to 500,000 payment cards.",
+      "action": "Audit payment processing integrations, monitor for fraudulent transaction patterns, and ensure strict tokenization is enforced on all e-commerce checkouts.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
       "source": "BleepingComputer"
     },
     {
       "title": "Trend Micro discloses data breach after NemesIIS attacks",
-      "tldr": "Trend Micro reported a data breach resulting from exploitation of the Microsoft IIS NemesIIS vulnerability. Attackers leveraged the flaw to steal customer information and sensitive partner portal credentials.",
-      "action": "Audit Microsoft IIS servers for NemesIIS exploitation indicators, rotate partner portal credentials, and enforce MFA across all administrative access points.",
+      "tldr": "Trend Micro disclosed a data breach resulting from threat actors exploiting Microsoft IIS vulnerabilities to extract sensitive customer data and partner portal credentials. The breach underscores the risks tied to targeted web server exploits.",
+      "action": "Audit Microsoft IIS and ASP.NET environments for exposed web roots, inspect credential vaults, and review partner portal access tokens.",
       "cve_ids": [
         "CVE-2026-142748"
       ],
       "source_url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "tldr": "A supply chain incident involving Bex led to production environment secrets being leaked into public GitHub Actions logs. This exposure gives malicious actors direct access to critical API keys and deployment credentials.",
+      "action": "Immediately revoke and rotate all secrets, keys, and tokens exposed via GitHub Actions workflows and review repository logging permissions.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "source": "The Hacker News"
     }
   ],
   "ransomware": [
     {
       "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
-      "tldr": "Law enforcement agencies disrupted the Akira ransomware operation by arresting a key bulletproof hosting provider associated with their infrastructure. The takedown severely impacts the group's ability to host command-and-control servers and deploy extortion payloads.",
-      "action": "Review current Akira indicators of compromise (IoCs) against network and endpoint detection tools to ensure no lingering footholds exist.",
+      "tldr": "International law enforcement disrupted the infrastructure of the Akira ransomware group and arrested a key bulletproof hosting provider supporting their operations. This takedown severely degrades their ability to deploy extortion payloads.",
+      "action": "Review and update network boundary blocklists using the known infrastructure indicators associated with the disrupted Akira hosting nodes.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
       "source": "SecurityWeek"
     },
     {
-      "title": "Woolworths reports $180 million sales loss after cyberattacks",
-      "tldr": "Australian retail giant Woolworths incurred $180 million in sales losses following a severe cyberattack that forced the emergency shutdown of online shopping systems and disrupted physical store inventory fulfillment.",
-      "action": "Verify offline disaster recovery and business continuity plans for retail operations and supply chain ordering systems.",
+      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+      "tldr": "CISA issued an alert warning that ransomware syndicates are actively exploiting a critical VMware authentication bypass flaw in enterprise environments. The vulnerability is being leveraged for initial access and lateral movement before deploying extortion payloads.",
+      "action": "Apply the latest VMware security patches immediately and audit hypervisor authentication logs for suspicious administrative sessions.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
       "source": "BleepingComputer"
     },
     {
-      "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-      "tldr": "The European Union imposed sanctions on Iranian threat groups responsible for targeting operational technology, specifically launching cyberattacks against supermarket commercial refrigeration systems.",
-      "action": "Isolate industrial control systems and commercial IoT/refrigeration management networks from corporate IT networks.",
+      "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "tldr": "A destructive new UEFI wiper dubbed RandReaper has been deployed against defense-linked infrastructure to corrupt low-level storage data. The malware targets system firmware to render devices unbootable.",
+      "action": "Ensure UEFI Secure Boot is enforced across all endpoints and restrict physical and remote flash programming interfaces.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-      "source": "SecurityWeek"
+      "source_url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Woolworths reports $180 million sales loss after cyberattacks",
+      "tldr": "Australian retailer Woolworths reported $180 million in sales losses after a devastating cyberattack forced the emergency shutdown of online shopping systems. The operational disruption severely impacted grocery distribution and store fulfillment.",
+      "action": "Verify offline business continuity plans and test isolated backup recovery procedures for retail point-of-sale systems.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "source": "BleepingComputer"
     }
   ],
   "vulns": [
     {
-      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-      "tldr": "CISA added critical vulnerabilities affecting VMware vCenter and ONLYOFFICE to its Known Exploited Vulnerabilities catalog following active exploitation in the wild. Attackers are leveraging these flaws to compromise enterprise infrastructure and document management systems.",
-      "action": "Immediately apply vendor patches for VMware vCenter and ONLYOFFICE products to prevent active exploitation.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-      "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "VMware vCenter Server and ONLYOFFICE suites prior to December 2026 security patches",
-      "how_to_determine_impact": "Query software asset management inventories for VMware vCenter builds and ONLYOFFICE server versions.",
-      "tanium_query_hint": "Get Installed Applications matching \"VMware vCenter\" or \"ONLYOFFICE\"",
-      "rapid7_query_hint": "vulnerability.title ~ \"VMware\" OR vulnerability.title ~ \"ONLYOFFICE\"",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-      "tldr": "A newly observed self-spreading worm actively scans for and exploits a critical remote code execution vulnerability in Microsoft IIS and ASP.NET systems tracked as CVE-2026-142748 (NemesIIS). Successful exploitation allows attackers to gain full system control without user interaction.",
-      "action": "Apply Microsoft patches for CVE-2026-142748 immediately and restrict internet exposure of IIS servers.",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+      "tldr": "Threat actors are weaponizing self-spreading malware to automatically scan for and exploit Microsoft IIS and ASP.NET infrastructure vulnerable to the critical NemesIIS flaw. The worm propagates rapidly across exposed web servers.",
+      "action": "Apply emergency patches for the NemesIIS vulnerability across all Microsoft IIS and ASP.NET servers and restrict external HTTP/HTTPS access where unpatched.",
       "cve_ids": [
         "CVE-2026-142748"
       ],
       "source_url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "Microsoft IIS and ASP.NET running vulnerable web server components susceptible to NemesIIS",
-      "how_to_determine_impact": "Check Windows server roles for IIS installation and verify web assembly/ASP.NET runtime versions against Microsoft advisory bulletins.",
-      "tanium_query_hint": "Get Windows Services where Name contains \"W3SVC\"",
-      "rapid7_query_hint": "vulnerability.cve = \"CVE-2026-142748\"",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-      "tldr": "Security researchers uncovered an incident where a suspected autonomous AI agent leveraged a critical Citrix NetScaler vulnerability to automate reconnaissance, exploit the target, and exfiltrate configuration files in just six hours.",
-      "action": "Patch Citrix NetScaler appliances immediately and audit configuration files for unauthorized modifications or exported credentials.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-      "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "Citrix NetScaler ADC and Gateway versions prior to latest hotfixes",
-      "how_to_determine_impact": "Inspect Citrix gateway appliance firmware version strings and review administrative session logs for anomalous automated activity.",
-      "tanium_query_hint": "Get File Version[\"/netscaler/ns_version\"]",
-      "rapid7_query_hint": "vulnerability.title ~ \"NetScaler\" OR vulnerability.title ~ \"Citrix\"",
+      "affected_versions": "Microsoft IIS and ASP.NET environments supporting the NemesIIS execution vector",
+      "how_to_determine_impact": "Query internal web server inventories for IIS and ASP.NET versions handling external requests and check for anomalous worker process behaviors.",
+      "tanium_query_hint": "Get Installed Applications matching 'Microsoft Internet Information Services' or query file versions of aspnet_regiis.exe",
+      "rapid7_query_hint": "vulnerability.title ~ 'NemesIIS' OR service.name = 'http' AND vulnerability.exploited_in_wild = true",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "tldr": "A legacy 24-year-old database flaw dubbed Oracle24Shell allows unauthenticated remote attackers to execute operating system server commands without requiring valid database credentials.",
-      "action": "Audit legacy database installations, apply historical workarounds or patches, and ensure database ports are isolated from public networks.",
+      "tldr": "A legacy 24-year-old database vulnerability known as Oracle24Shell permits unauthenticated remote attackers to execute arbitrary server commands. The flaw bypasses standard authentication layers entirely.",
+      "action": "Isolate legacy Oracle database instances from public networks and apply available vendor patches or mitigations immediately.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Legacy Oracle Database instances containing unpatched shell utility packages",
-      "how_to_determine_impact": "Perform vulnerability scans and software inventories targeting legacy Oracle database servers.",
-      "tanium_query_hint": "Get Installed Applications matching \"Oracle Database\"",
-      "rapid7_query_hint": "vulnerability.title ~ \"Oracle\"",
+      "affected_versions": "Legacy Oracle Database deployments containing unpatched historical components",
+      "how_to_determine_impact": "Perform software asset discovery on database servers to identify unpatched legacy Oracle database instances exposed to network access.",
+      "tanium_query_hint": "Get File Version['oracle.exe'] or list running processes containing 'ORACLE.EXE'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Oracle24Shell' OR software.name ~ 'Oracle Database'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.8 High"
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "tldr": "An autonomous AI agent was suspected of orchestrating the rapid exploitation of a critical Citrix NetScaler vulnerability, extracting sensitive configuration files within a six-hour window. The automated speed outpaces manual incident response.",
+      "action": "Patch Citrix NetScaler appliances immediately and review authentication and configuration export logs for unauthorized access.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Citrix NetScaler ADC and Gateway prior to recent security advisories",
+      "how_to_determine_impact": "Inspect Citrix appliance version strings via management CLI and audit audit.log for configuration export events.",
+      "tanium_query_hint": "Get Installed Applications matching 'Citrix NetScaler' or check network device configurations",
+      "rapid7_query_hint": "vulnerability.title ~ 'Citrix NetScaler' AND vulnerability.severity = 'Critical'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "tldr": "CISA added critical VMware vCenter and ONLYOFFICE vulnerabilities to its Known Exploited Vulnerabilities catalog following active exploitation in the wild. Attackers are chaining these flaws to compromise enterprise virtualization layers.",
+      "action": "Verify VMware vCenter and ONLYOFFICE instances are fully updated to vendor-recommended firmware and software versions.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "VMware vCenter versions prior to vendor patches and vulnerable ONLYOFFICE server builds",
+      "how_to_determine_impact": "Inventory enterprise hypervisors and office document collaboration servers to match against CISA KEV criteria.",
+      "tanium_query_hint": "Get Installed Applications matching 'VMware vCenter' or 'ONLYOFFICE'",
+      "rapid7_query_hint": "vulnerability.category = 'CISA KEV' AND (vulnerability.title ~ 'vCenter' OR vulnerability.title ~ 'ONLYOFFICE')",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     }
   ],
   "insurance": [
     {
       "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-      "tldr": "Doppel secured a $150 million Series D funding round, bringing its valuation to $1.25 billion. The capital will expand its digital risk protection and automated threat mitigation offerings, which heavily influence cyber insurance underwriting and risk scoring.",
-      "action": "Evaluate how emerging risk protection platforms can be integrated into enterprise cyber insurance compliance postures.",
+      "tldr": "Cybersecurity posture and threat protection platform Doppel secured a $150 million Series D funding round, pushing its market valuation to $1.25 billion. The capital injection highlights investor confidence in automated brand protection and risk mitigation technologies.",
+      "action": "Monitor developments in external threat monitoring tools to evaluate integration capabilities for proactive enterprise risk coverage.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
       "source": "SecurityWeek"
     },
     {
       "title": "Aurascape Raises $55 Million in Series B Funding",
-      "tldr": "Aurascape announced a $55 million Series B funding round to accelerate its security platform development. Investment in security startups reflects ongoing demand from insurers for proactive risk management tools.",
-      "action": "Monitor vendor risk management ecosystems for emerging capabilities that satisfy cyber insurance underwriting requirements.",
+      "tldr": "Aurascape completed a $55 million Series B funding round to scale its security solutions. The investment reflects growing enterprise demand for specialized platforms addressing modern digital threat landscapes.",
+      "action": "Assess emerging vendor capabilities for integration into existing cybersecurity architecture and risk reduction programs.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
       "source": "SecurityWeek"
+    },
+    {
+      "title": "Cloud security: Credentials can be rotated, but trust can't",
+      "tldr": "Analysis of the HCP Terraform security incident emphasizes that cloud environments relying on external CI/CD platforms face deep systemic trust risks. Experts argue that credential rotation alone is insufficient without revoking and restricting federated trust relationships.",
+      "action": "Review all federated trust relationships in cloud providers (AWS, Azure, GCP) and audit external CI/CD platform access privileges.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "tldr": "As low-code and citizen development tools expand enterprise credential layers, organizations face heightened exposure from unmanaged API keys and secrets. Security teams must implement automated guardrails to prevent unauthorized credential sprawl.",
+      "action": "Deploy automated secret scanning across all internal development repositories and enforce centralized credential management policies.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "source": "The Hacker News"
     }
   ],
   "history": {
@@ -36468,6 +36500,51 @@
         "remediation_priority": "High next patch cycle",
         "cvss_score": "8.8 High",
         "category": "vulns"
+      },
+      {
+        "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+        "tldr": "CISA issued an alert warning that ransomware syndicates are actively exploiting a critical VMware authentication bypass flaw in enterprise environments. The vulnerability is being leveraged for initial access and lateral movement before deploying extortion payloads.",
+        "action": "Apply the latest VMware security patches immediately and audit hypervisor authentication logs for suspicious administrative sessions.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+        "tldr": "A destructive new UEFI wiper dubbed RandReaper has been deployed against defense-linked infrastructure to corrupt low-level storage data. The malware targets system firmware to render devices unbootable.",
+        "action": "Ensure UEFI Secure Boot is enforced across all endpoints and restrict physical and remote flash programming interfaces.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+        "source": "The Hacker News",
+        "category": "ransomware"
+      },
+      {
+        "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+        "tldr": "Threat actors are weaponizing self-spreading malware to automatically scan for and exploit Microsoft IIS and ASP.NET infrastructure vulnerable to the critical NemesIIS flaw. The worm propagates rapidly across exposed web servers.",
+        "action": "Apply emergency patches for the NemesIIS vulnerability across all Microsoft IIS and ASP.NET servers and restrict external HTTP/HTTPS access where unpatched.",
+        "cve_ids": [
+          "CVE-2026-142748"
+        ],
+        "source_url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Microsoft IIS and ASP.NET environments supporting the NemesIIS execution vector",
+        "how_to_determine_impact": "Query internal web server inventories for IIS and ASP.NET versions handling external requests and check for anomalous worker process behaviors.",
+        "tanium_query_hint": "Get Installed Applications matching 'Microsoft Internet Information Services' or query file versions of aspnet_regiis.exe",
+        "rapid7_query_hint": "vulnerability.title ~ 'NemesIIS' OR service.name = 'http' AND vulnerability.exploited_in_wild = true",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+        "tldr": "As low-code and citizen development tools expand enterprise credential layers, organizations face heightened exposure from unmanaged API keys and secrets. Security teams must implement automated guardrails to prevent unauthorized credential sprawl.",
+        "action": "Deploy automated secret scanning across all internal development repositories and enforce centralized credential management policies.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+        "source": "The Hacker News",
+        "category": "insurance"
       }
     ]
   }
