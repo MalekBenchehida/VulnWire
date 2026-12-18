@@ -1,120 +1,111 @@
 {
   "breaches": [
     {
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "tldr": "Attackers compromised a developer's personal machine using a fraudulent job interview scenario, ultimately leading to unauthorized access and customer account data theft.",
+      "action": "Review developer onboarding processes, enforce rigorous identity verification for candidates, and audit developer endpoint security posture.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-      "tldr": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Deloitte suffered a security breach in September where attackers stole payroll data affecting nearly 390,000 employees.",
+      "action": "Notify affected personnel, monitor for identity theft, and review internal access controls surrounding sensitive HR and payroll repositories.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
       "source": "BleepingComputer"
     },
     {
-      "title": "1Password links November security breach to fake job interview",
-      "tldr": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Booking.com warns of third-party breach exposing ID verification data",
-      "tldr": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "A third-party identity verification service provider suffered a data breach, resulting in the exposure of sensitive personal information including identification documents.",
+      "action": "Audit third-party vendor access rights, verify supplier security compliance frameworks, and alert customers whose verification data may have been exposed.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Redis suffers security breach exposing customer database backups",
-      "tldr": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Redis Development Systems Hacked, Customer Data Exposed",
+      "tldr": "Redis suffered a security incident where unauthorized actors gained access to its development and software release infrastructure, exposing customer database backups.",
+      "action": "Rotate all infrastructure and API credentials associated with development environments, and inspect release artifacts for unauthorized modifications.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-      "source": "BleepingComputer"
+      "source_url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+      "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "tldr": "Major Polish energy firms Orlen and Tauron were struck by cyberattacks that caused disruptions to local gas station sales and operations.",
+      "action": "Verify offline disaster recovery procedures for industrial control systems and implement network segmentation to isolate point-of-sale systems from corporate networks.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "source": "BleepingComputer"
     }
   ],
   "vulns": [
     {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
-    },
-    {
       "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Threat actors are actively exploiting eight vulnerabilities across Mitel MiCollab and MiVoice products, including critical remote code execution vectors.",
+      "action": "Apply vendor-supplied security patches immediately and restrict external network access to management interfaces.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "active_exploitation": true,
+      "affected_versions": "Mitel MiCollab and MiVoice various versions prior to recent December patches",
+      "how_to_determine_impact": "Run asset inventory scans for Mitel MiCollab and MiVoice software versions across enterprise communication servers.",
+      "tanium_query_hint": "Get Installed Applications from all machines containing 'Mitel MiCollab' or 'MiVoice'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Mitel'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Critical vulnerabilities in the LiteLLM Proxy allow unauthorized actors to achieve administrative takeover and steal underlying AI provider API keys.",
+      "action": "Upgrade LiteLLM Proxy instances to the latest secure version and audit all stored AI provider API keys for unauthorized usage.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "affected_versions": "LiteLLM Proxy versions prior to the latest security release",
+      "how_to_determine_impact": "Check running container images and application inventory for LiteLLM proxy deployments.",
+      "tanium_query_hint": "Get File Version['litellm'] or search running Docker containers for image name containing 'litellm'",
+      "rapid7_query_hint": "vulnerability.title ~ 'LiteLLM'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "9.0 Critical"
     },
     {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "tldr": "Apache Traffic Server has released patches for 39 vulnerabilities, including two critical maximum-severity CVSS 10.0 flaws.",
+      "action": "Update Apache Traffic Server instances immediately to the latest patched version and review server access logs for anomalous requests.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "source_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
-    }
-  ],
-  "insurance": [
+      "affected_versions": "Apache Traffic Server versions prior to patched releases",
+      "how_to_determine_impact": "Inspect server packages using package manager inventories or asset discovery tools for Apache Traffic Server components.",
+      "tanium_query_hint": "Get Installed Applications where Name contains 'Apache Traffic Server'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Apache Traffic Server'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "10.0 Critical"
+    },
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+      "tldr": "Barracuda Networks patched a new Email Security Gateway (ESG) command injection vulnerability that has been actively exploited in the wild as a zero-day.",
+      "action": "Apply Barracuda security updates immediately and inspect ESG appliance logs for unauthorized command execution indicators.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "Barracuda Email Security Gateway (ESG) prior to latest firmware patch",
+      "how_to_determine_impact": "Verify hardware/virtual appliance firmware versions via the Barracuda ESG administrative web interface.",
+      "tanium_query_hint": "Get File Version or network device inventory matching Barracuda ESG",
+      "rapid7_query_hint": "vulnerability.title ~ 'Barracuda ESG'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     }
   ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -37172,6 +37163,65 @@
         "rapid7_query_hint": "asset.name CONTAINS ''",
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+        "tldr": "Attackers compromised a developer's personal machine using a fraudulent job interview scenario, ultimately leading to unauthorized access and customer account data theft.",
+        "action": "Review developer onboarding processes, enforce rigorous identity verification for candidates, and audit developer endpoint security posture.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Redis Development Systems Hacked, Customer Data Exposed",
+        "tldr": "Redis suffered a security incident where unauthorized actors gained access to its development and software release infrastructure, exposing customer database backups.",
+        "action": "Rotate all infrastructure and API credentials associated with development environments, and inspect release artifacts for unauthorized modifications.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+        "tldr": "Major Polish energy firms Orlen and Tauron were struck by cyberattacks that caused disruptions to local gas station sales and operations.",
+        "action": "Verify offline disaster recovery procedures for industrial control systems and implement network segmentation to isolate point-of-sale systems from corporate networks.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+        "tldr": "Apache Traffic Server has released patches for 39 vulnerabilities, including two critical maximum-severity CVSS 10.0 flaws.",
+        "action": "Update Apache Traffic Server instances immediately to the latest patched version and review server access logs for anomalous requests.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Apache Traffic Server versions prior to patched releases",
+        "how_to_determine_impact": "Inspect server packages using package manager inventories or asset discovery tools for Apache Traffic Server components.",
+        "tanium_query_hint": "Get Installed Applications where Name contains 'Apache Traffic Server'",
+        "rapid7_query_hint": "vulnerability.title ~ 'Apache Traffic Server'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "10.0 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+        "tldr": "Barracuda Networks patched a new Email Security Gateway (ESG) command injection vulnerability that has been actively exploited in the wild as a zero-day.",
+        "action": "Apply Barracuda security updates immediately and inspect ESG appliance logs for unauthorized command execution indicators.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "Barracuda Email Security Gateway (ESG) prior to latest firmware patch",
+        "how_to_determine_impact": "Verify hardware/virtual appliance firmware versions via the Barracuda ESG administrative web interface.",
+        "tanium_query_hint": "Get File Version or network device inventory matching Barracuda ESG",
+        "rapid7_query_hint": "vulnerability.title ~ 'Barracuda ESG'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
         "category": "vulns"
       }
     ]
