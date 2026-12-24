@@ -1,120 +1,102 @@
 {
   "breaches": [
     {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "tldr": "Singapore's NHG Health suffered a major data breach impacting approximately 1.1 million individuals. Initial reports suggest threat actors may have leveraged AI tooling to automate aspects of the data extraction.",
+      "action": "Review threat intelligence feeds for indicators of compromise related to NHG Health, ensure robust access logging across health record databases, and verify authentication requirements for third-party integrations.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer"
+    },
+    {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "tldr": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "A third-party cloud-based data analytics service used by KFC Japan was breached, exposing personal information belonging to millions of KFC mobile application users.",
+      "action": "Audit third-party vendor access rights, verify data-sharing agreements, and notify affected customers to monitor for credential stuffing and phishing attacks.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "source": "BleepingComputer"
     },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "tldr": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Casio confirmed that a security breach at its third-party service provider Yotpo exposed customer records and personal information.",
+      "action": "Coordinate with third-party service providers to confirm containment, review data loss prevention controls, and assess downstream exposures.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "source": "BleepingComputer"
     },
     {
       "title": "W3C resets all account passwords after hackers breach its systems",
-      "tldr": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "The World Wide Web Consortium disclosed a security breach that compromised internal databases, emails, confidential documents, source code repositories, and account credentials.",
+      "action": "Force a global password reset for all internal personnel using W3C systems, audit repository access logs, and inspect API tokens for unauthorized creation.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "tldr": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "source": "BleepingComputer"
     }
   ],
-  "ransomware": [
-    {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
-      "cve_ids": [],
-      "source_url": "",
-      "source": "System"
-    }
-  ],
+  "ransomware": [],
   "vulns": [
     {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "tldr": "Threat actors are utilizing AI-assisted tooling to exploit complex chains of vulnerabilities in internet-facing PaperCut NG and MF printing management servers.",
+      "action": "Isolate internet-facing PaperCut servers immediately, restrict access to trusted management subnets, and apply emergency vendor patches or workarounds.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "active_exploitation": true,
+      "affected_versions": "PaperCut NG and MF servers (All unpatched internet-facing versions)",
+      "how_to_determine_impact": "Run asset inventory checks across all network segments to identify running instances of PaperCut NG and MF server applications, specifically checking for public-facing interfaces.",
+      "tanium_query_hint": "Get Installed Applications from all machines containing 'PaperCut NG' or 'PaperCut MF'",
+      "rapid7_query_hint": "software.name ILIKE '%PaperCut%'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "tldr": "Attackers are actively exploiting three critical vulnerabilities in Trellix HX agents and servers, notably featuring a remote command execution flaw rated 10.0 CVSS.",
+      "action": "Apply the latest hotfixes and patches provided by Trellix for the HX endpoint security platform immediately, and review administrative logs for unauthorized command execution.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
       "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "active_exploitation": true,
+      "affected_versions": "Trellix HX server and agent versions prior to the latest vendor advisory release",
+      "how_to_determine_impact": "Query endpoint management and software inventory tools to identify systems running Trellix HX server or client software components.",
+      "tanium_query_hint": "Get Installed Applications where Application Name contains 'Trellix HX'",
+      "rapid7_query_hint": "vuln.title ILIKE '%Trellix HX%'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "10.0 Critical"
     },
     {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "tldr": "An unpatched vulnerability in the Server Message Block (SMB) network file-sharing protocol allows attackers to bypass SMB signing checks and read, modify, or delete shared files.",
+      "action": "Implement Microsoft-recommended mitigations and network segmentation controls to block unauthenticated access to SMB shares until an official patch is released.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source_url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "affected_versions": "Windows 11 and Windows Server current builds",
+      "how_to_determine_impact": "Check OS versions across all Windows endpoints and servers, and verify whether SMB signing is explicitly enforced via Group Policy.",
+      "tanium_query_hint": "Get OS Details and Registry values under HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+      "rapid7_query_hint": "os.name ILIKE '%Windows%' AND vuln.title ILIKE '%SMB%'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "8.8 High"
     },
     {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "tldr": "A critical vulnerability in MongoDB Ops Manager allows unauthenticated threat actors to execute admin password resets and acquire full global administrative privileges.",
+      "action": "Apply the official patch from MongoDB immediately, review user account creation logs, and ensure Ops Manager instances are not directly exposed to the public internet.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source_url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "affected_versions": "MongoDB Ops Manager prior to patched releases",
+      "how_to_determine_impact": "Perform network and application scans to discover running MongoDB Ops Manager instances and check application version banners.",
+      "tanium_query_hint": "Get Process Details where Process Name contains 'mongodb-mms'",
+      "rapid7_query_hint": "software.name ILIKE '%MongoDB Ops Manager%'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     }
   ],
-  "insurance": [
-    {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
-      "cve_ids": [],
-      "source_url": "",
-      "source": "System"
-    }
-  ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -38713,6 +38695,47 @@
         "rapid7_query_hint": "asset.name CONTAINS ''",
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "tldr": "Singapore's NHG Health suffered a major data breach impacting approximately 1.1 million individuals. Initial reports suggest threat actors may have leveraged AI tooling to automate aspects of the data extraction.",
+        "action": "Review threat intelligence feeds for indicators of compromise related to NHG Health, ensure robust access logging across health record databases, and verify authentication requirements for third-party integrations.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "tldr": "Attackers are actively exploiting three critical vulnerabilities in Trellix HX agents and servers, notably featuring a remote command execution flaw rated 10.0 CVSS.",
+        "action": "Apply the latest hotfixes and patches provided by Trellix for the HX endpoint security platform immediately, and review administrative logs for unauthorized command execution.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Trellix HX server and agent versions prior to the latest vendor advisory release",
+        "how_to_determine_impact": "Query endpoint management and software inventory tools to identify systems running Trellix HX server or client software components.",
+        "tanium_query_hint": "Get Installed Applications where Application Name contains 'Trellix HX'",
+        "rapid7_query_hint": "vuln.title ILIKE '%Trellix HX%'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "10.0 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+        "tldr": "An unpatched vulnerability in the Server Message Block (SMB) network file-sharing protocol allows attackers to bypass SMB signing checks and read, modify, or delete shared files.",
+        "action": "Implement Microsoft-recommended mitigations and network segmentation controls to block unauthenticated access to SMB shares until an official patch is released.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Windows 11 and Windows Server current builds",
+        "how_to_determine_impact": "Check OS versions across all Windows endpoints and servers, and verify whether SMB signing is explicitly enforced via Group Policy.",
+        "tanium_query_hint": "Get OS Details and Registry values under HKLM\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters",
+        "rapid7_query_hint": "os.name ILIKE '%Windows%' AND vuln.title ILIKE '%SMB%'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.8 High",
         "category": "vulns"
       }
     ]
