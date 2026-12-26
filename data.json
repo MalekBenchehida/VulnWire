@@ -2,167 +2,101 @@
   "breaches": [
     {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "tldr": "Singapore's NHG Health disclosed a major data breach impacting approximately 1.1 million individuals, with indications that threat actors utilized advanced AI tools during the assault.",
-      "action": "Review access logs for healthcare data portals, enforce stringent multi-factor authentication, and monitor for unauthorized exfiltration patterns.",
+      "tldr": "Singapore's NHG Health disclosed a data breach affecting 1.1 million individuals, with indications that threat actors may have leveraged AI tools during the attack. The breach compromises sensitive healthcare records.",
+      "action": "Notify affected users, review access logs for compromised systems, and audit third-party data analytics pipelines.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "source": "BleepingComputer"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "tldr": "A third-party cloud-based data analytics service used by KFC Japan was breached, exposing personal information belonging to millions of app users.",
-      "action": "Audit third-party vendor access permissions, review data-sharing agreements with analytics providers, and notify affected customers if applicable.",
+      "tldr": "Hackers breached a third-party cloud-based data analytics service used by KFC Japan, exposing personal information belonging to up to 17.45 million KFC app users.",
+      "action": "Invalidate affected app tokens, inform impacted customers to watch for phishing, and review third-party vendor security posture.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "source": "BleepingComputer"
     },
     {
       "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "tldr": "Casio confirmed that a security incident at third-party service provider Yotpo resulted in the exposure of 1.35 million customer records.",
-      "action": "Verify third-party integrations and API keys tied to external marketing and analytics services, revoking stale or over-privileged tokens.",
+      "tldr": "Casio confirmed that a security breach at its third-party service provider Yotpo exposed personal record data belonging to 1.35 million of its customers.",
+      "action": "Discontinue use of compromised third-party endpoints if unverified, audit vendor integrations, and notify impacted customer bases.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "tldr": "A supply chain vendor breach compromised up to 27.57 million records associated with Sompo, exposing sensitive enterprise data.",
-      "action": "Conduct immediate vendor risk assessments and check for secondary exposure across shared supply chain endpoints.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "source": "SecurityWeek"
-    }
-  ],
-  "ransomware": [
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "tldr": "The Lazarus group has updated its BLINDINGCAN malware framework with custom capabilities designed to extract and decrypt browser credentials from Google Chrome and Microsoft Edge.",
-      "action": "Hunt for indicators of compromise related to BLINDINGCAN execution, monitor for unauthorized credential database access, and enforce enterprise password managers.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "tldr": "Threat actors successfully exploited a deposit processing vulnerability within Coinbase infrastructure to compromise and siphon corporate funds.",
-      "action": "Examine cryptocurrency transaction logs, review exchange API and webhook integrations, and verify balance reconciliation controls.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "source": "The Hacker News"
-    },
-    {
       "title": "W3C resets all account passwords after hackers breach its systems",
-      "tldr": "The World Wide Web Consortium suffered a security intrusion that compromised internal databases, emails, source code repositories, and user account credentials.",
-      "action": "Force a global password reset for all administrative and user accounts, review identity provider audit logs, and revoke active sessions.",
+      "tldr": "The World Wide Web Consortium (W3C) suffered a significant breach that exposed internal databases, account credentials, emails, confidential documents, and source code repositories.",
+      "action": "Enforce a global password reset, revoke active session tokens, and audit internal repository access logs for unauthorized code modifications.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "tldr": "ScyllaDB Cloud experienced a security breach resulting in the exposure of internal source code repositories and sensitive customer data.",
-      "action": "Rotate all cloud database access secrets, review API access logs for abnormal queries, and inspect IAM role policies.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "SecurityWeek"
     }
   ],
+  "ransomware": [],
   "vulns": [
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "tldr": "Adminer released patches for a critical pre-authentication remote code execution vulnerability, though official Docker container images continue to distribute the vulnerable code base.",
-      "action": "Update Adminer container images immediately and avoid deploying official pre-built Docker containers until upstream packaging is corrected.",
+      "tldr": "Adminer fixed a critical pre-authentication remote code execution vulnerability, but the official Docker image continues to distribute the unpatched version, putting container environments at risk.",
+      "action": "Upgrade Adminer instances immediately and manually rebuild or patch Docker images to exclude the vulnerable release.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Adminer versions prior to the latest patch; official Adminer Docker images",
-      "how_to_determine_impact": "Inspect running container images and web server software inventory for Adminer instances.",
-      "tanium_query_hint": "Get Installed Applications containing 'Adminer' or query file paths for adminer*.php",
-      "rapid7_query_hint": "vulnerability.title ~ 'Adminer' OR software.name ~ 'Adminer'",
-      "remediation_priority": "Emergency out-of-band",
+      "affected_versions": "Adminer versions prior to the latest patch, including official Docker images shipping the unpatched build",
+      "how_to_determine_impact": "Inspect running containers and web applications to verify the installed Adminer version using file inspection or version query endpoints.",
+      "tanium_query_hint": "Get Installed Applications matches 'Adminer' or Get File Version['/var/www/html/adminer.php']",
+      "rapid7_query_hint": "vulnerability.title ~ 'Adminer' OR software.name = 'Adminer'",
+      "remediation_priority": "High next patch cycle",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "tldr": "A backdoor was uncovered within Linux Anacron packages shipped across major distributions like Ubuntu and Debian, allowing local attackers to escalate privileges to root.",
-      "action": "Update package management repositories and patch affected Anacron packages immediately across all Debian and Ubuntu systems.",
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "tldr": "PaperCut warned that hackers are actively utilizing AI-driven tools to exploit complex chains of unpatched vulnerabilities in internet-facing NG and MF servers.",
+      "action": "Restrict external access to PaperCut servers immediately, apply vendor-supplied patches, and review perimeter firewall configurations.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "source": "The Hacker News",
-      "active_exploitation": true,
-      "affected_versions": "Debian, Ubuntu, and Kali Linux packages containing the compromised Anacron utility",
-      "how_to_determine_impact": "Run package manager queries to check installed versions of the anacron package against vendor security advisories.",
-      "tanium_query_hint": "Get Package Details matching 'anacron'",
-      "rapid7_query_hint": "vulnerability.title ~ 'Anacron' OR package.name = 'anacron'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.8 High"
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "tldr": "PaperCut issued warnings regarding active AI-assisted zero-day attacks targeting a chain of vulnerabilities in internet-facing NG and MF printing servers.",
-      "action": "Isolate internet-facing PaperCut servers immediately, apply vendor-provided mitigations, and restrict administrative access to trusted internal networks.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "source": "The Hacker News",
+      "source_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "source": "BleepingComputer",
       "active_exploitation": true,
       "affected_versions": "PaperCut NG and MF internet-facing servers",
-      "how_to_determine_impact": "Audit network perimeters for exposed PaperCut application ports and review application version strings.",
-      "tanium_query_hint": "Get Installed Applications containing 'PaperCut'",
-      "rapid7_query_hint": "vulnerability.title ~ 'PaperCut' OR service.name ~ 'PaperCut'",
+      "how_to_determine_impact": "Check network perimeter for exposed PaperCut management ports and audit application server access logs for anomalous automated payloads.",
+      "tanium_query_hint": "Get Installed Applications matches 'PaperCut' or Get Running Processes containing 'papercut'",
+      "rapid7_query_hint": "vulnerability.title ~ 'PaperCut' AND asset.ip_exposure = 'public'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "tldr": "Microsoft warned customers of an unpatched vulnerability in the Server Message Block (SMB) network file-sharing protocol allowing attackers to read, modify, or delete files without valid credentials.",
+      "action": "Implement Microsoft-provided registry and firewall mitigations, such as blocking TCP port 445 at the network perimeter.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "active_exploitation": false,
+      "affected_versions": "Windows operating systems supporting SMB network file-sharing protocols",
+      "how_to_determine_impact": "Review Windows host configurations to check if SMBv1/v2/v3 services are exposed or lack strict network segmentation controls.",
+      "tanium_query_hint": "Get Registry Key Value['HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters']",
+      "rapid7_query_hint": "vulnerability.title ~ 'SMB' AND os.family = 'Windows'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "8.5 High"
     },
     {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "tldr": "MongoDB disclosed a critical vulnerability in Ops Manager that permits unauthorized attackers to reset the Global Owner account password and attain complete administrative control.",
-      "action": "Upgrade MongoDB Ops Manager to the patched version and review administrative role-assignment logs for anomalous modifications.",
+      "tldr": "MongoDB issued a warning regarding a critical Ops Manager vulnerability that allows threat actors to reset the Global Owner account password and achieve full administrative control.",
+      "action": "Apply the latest MongoDB Ops Manager security patches and review user permission and password reset audit trails.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "source": "BleepingComputer",
       "active_exploitation": false,
-      "affected_versions": "MongoDB Ops Manager vulnerable versions prior to security patch releases",
-      "how_to_determine_impact": "Check software inventory and version details for all deployed MongoDB Ops Manager instances.",
-      "tanium_query_hint": "Get Installed Applications containing 'MongoDB Ops Manager'",
+      "affected_versions": "MongoDB Ops Manager vulnerable versions prior to security update patches",
+      "how_to_determine_impact": "Query software inventory systems for MongoDB Ops Manager installations and verify patch levels against vendor advisories.",
+      "tanium_query_hint": "Get Installed Applications matches 'MongoDB Ops Manager'",
       "rapid7_query_hint": "vulnerability.title ~ 'MongoDB Ops Manager'",
-      "remediation_priority": "Emergency out-of-band",
+      "remediation_priority": "High next patch cycle",
       "cvss_score": "9.1 Critical"
     }
   ],
-  "insurance": [
-    {
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "tldr": "Several Australian federal agencies have proactively taken online services offline over the holiday period as an exceptional risk-mitigation precaution against sophisticated cyber threats.",
-      "action": "Review business continuity and holiday incident response staffing plans to ensure adequate monitoring coverage during high-risk windows.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "source": "BleepingComputer"
-    },
-    {
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "tldr": "Palo Alto Networks announced a major acquisition agreement for Terra Security valued at approximately $500 million to expand its enterprise security portfolio.",
-      "action": "Evaluate future integration roadmaps for potential consolidation of security tools and insurance compliance posture adjustments.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "tldr": "Open source maintainers resolved over 21,000 vulnerabilities identified by Anthropic's automated AI scanning tools, highlighting shifts in developer risk management practices.",
-      "action": "Incorporate AI-driven code scanning assistants into internal secure software development lifecycles to meet evolving cyber insurance underwriting baselines.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "tldr": "Threat actors are leveraging artificial intelligence tools to orchestrate sophisticated reconnaissance and targeting campaigns against defense and aerospace contractors across the US and Europe.",
-      "action": "Brief executive leadership and defense sector supply-chain partners on heightened AI-driven phishing and espionage operations.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "source": "SecurityWeek"
-    }
-  ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -39073,6 +39007,108 @@
         "source_url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
         "source": "SecurityWeek",
         "category": "insurance"
+      }
+    ],
+    "2026-12-26": [
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "tldr": "Singapore's NHG Health disclosed a data breach affecting 1.1 million individuals, with indications that threat actors may have leveraged AI tools during the attack. The breach compromises sensitive healthcare records.",
+        "action": "Notify affected users, review access logs for compromised systems, and audit third-party data analytics pipelines.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "tldr": "Hackers breached a third-party cloud-based data analytics service used by KFC Japan, exposing personal information belonging to up to 17.45 million KFC app users.",
+        "action": "Invalidate affected app tokens, inform impacted customers to watch for phishing, and review third-party vendor security posture.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+        "tldr": "Casio confirmed that a security breach at its third-party service provider Yotpo exposed personal record data belonging to 1.35 million of its customers.",
+        "action": "Discontinue use of compromised third-party endpoints if unverified, audit vendor integrations, and notify impacted customer bases.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "W3C resets all account passwords after hackers breach its systems",
+        "tldr": "The World Wide Web Consortium (W3C) suffered a significant breach that exposed internal databases, account credentials, emails, confidential documents, and source code repositories.",
+        "action": "Enforce a global password reset, revoke active session tokens, and audit internal repository access logs for unauthorized code modifications.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+        "tldr": "Adminer fixed a critical pre-authentication remote code execution vulnerability, but the official Docker image continues to distribute the unpatched version, putting container environments at risk.",
+        "action": "Upgrade Adminer instances immediately and manually rebuild or patch Docker images to exclude the vulnerable release.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "Adminer versions prior to the latest patch, including official Docker images shipping the unpatched build",
+        "how_to_determine_impact": "Inspect running containers and web applications to verify the installed Adminer version using file inspection or version query endpoints.",
+        "tanium_query_hint": "Get Installed Applications matches 'Adminer' or Get File Version['/var/www/html/adminer.php']",
+        "rapid7_query_hint": "vulnerability.title ~ 'Adminer' OR software.name = 'Adminer'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "tldr": "PaperCut warned that hackers are actively utilizing AI-driven tools to exploit complex chains of unpatched vulnerabilities in internet-facing NG and MF servers.",
+        "action": "Restrict external access to PaperCut servers immediately, apply vendor-supplied patches, and review perimeter firewall configurations.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "PaperCut NG and MF internet-facing servers",
+        "how_to_determine_impact": "Check network perimeter for exposed PaperCut management ports and audit application server access logs for anomalous automated payloads.",
+        "tanium_query_hint": "Get Installed Applications matches 'PaperCut' or Get Running Processes containing 'papercut'",
+        "rapid7_query_hint": "vulnerability.title ~ 'PaperCut' AND asset.ip_exposure = 'public'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "tldr": "Microsoft warned customers of an unpatched vulnerability in the Server Message Block (SMB) network file-sharing protocol allowing attackers to read, modify, or delete files without valid credentials.",
+        "action": "Implement Microsoft-provided registry and firewall mitigations, such as blocking TCP port 445 at the network perimeter.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+        "source": "BleepingComputer",
+        "active_exploitation": false,
+        "affected_versions": "Windows operating systems supporting SMB network file-sharing protocols",
+        "how_to_determine_impact": "Review Windows host configurations to check if SMBv1/v2/v3 services are exposed or lack strict network segmentation controls.",
+        "tanium_query_hint": "Get Registry Key Value['HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters']",
+        "rapid7_query_hint": "vulnerability.title ~ 'SMB' AND os.family = 'Windows'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "8.5 High",
+        "category": "vulns"
+      },
+      {
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "tldr": "MongoDB issued a warning regarding a critical Ops Manager vulnerability that allows threat actors to reset the Global Owner account password and achieve full administrative control.",
+        "action": "Apply the latest MongoDB Ops Manager security patches and review user permission and password reset audit trails.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+        "source": "BleepingComputer",
+        "active_exploitation": false,
+        "affected_versions": "MongoDB Ops Manager vulnerable versions prior to security update patches",
+        "how_to_determine_impact": "Query software inventory systems for MongoDB Ops Manager installations and verify patch levels against vendor advisories.",
+        "tanium_query_hint": "Get Installed Applications matches 'MongoDB Ops Manager'",
+        "rapid7_query_hint": "vulnerability.title ~ 'MongoDB Ops Manager'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "9.1 Critical",
+        "category": "vulns"
       }
     ]
   }
