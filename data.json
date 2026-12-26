@@ -2,105 +2,129 @@
   "breaches": [
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-      "tldr": "A data breach at Nexi exposed card data from approximately 42,000 transactions, including sensitive cardholder details and CVVs. This incident poses an immediate financial and fraud risk to affected cardholders.",
-      "action": "Monitor affected payment gateways, alert customers of potential fraud, and verify transaction monitoring controls for anomalies.",
+      "tldr": "A data breach at European paytech company Nexi exposed payment card data from approximately 42,000 transactions, including sensitive card verification values (CVVs). This leak poses severe risks of fraudulent card-not-present transactions for affected customers.",
+      "action": "Monitor affected merchant channels for unauthorized transactions, rotate internal API tokens associated with the affected payment systems, and notify cardholders to watch for fraudulent activity.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "source": "The Hacker News"
     },
     {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "tldr": "Australian fashion retailer Supré suffered a security breach involving a WebRTC-based digital skimmer that potentially intercepted credit card and personal data from over 32,000 customers during checkout.",
+      "action": "Audit checkout pages for unauthorized third-party scripts or abnormal data exfiltration via WebRTC channels, and advise customers who recently shopped on the site to monitor their financial statements.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "tldr": "Singapore's NHG Health suffered a massive data breach impacting approximately 1.1 million individuals. Reports indicate that threat actors leveraged AI tools to orchestrate and optimize the attack.",
-      "action": "Review access controls on healthcare databases, enforce strict zero-trust principles, and notify affected patients.",
+      "tldr": "Singapore's NHG Health disclosed a massive data breach affecting approximately 1.1 million individuals. Initial investigations indicate threat actors leveraged AI-powered tools to execute the compromise against healthcare infrastructure.",
+      "action": "Review access logs for healthcare databases, enforce strict multi-factor authentication for administrative accounts, and ensure incident response playbooks for AI-driven threats are updated.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "source": "BleepingComputer"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "tldr": "KFC Japan disclosed a significant breach affecting up to 17.45 million customers after hackers compromised a third-party cloud-based data analytics service used by the enterprise.",
-      "action": "Audit third-party cloud integrations, restrict data sharing with external analytics providers, and monitor for credential stuffing.",
+      "tldr": "KFC Japan experienced a major security incident after hackers breached a third-party cloud-based data analytics service used by the enterprise. The incident exposed personal information belonging to up to 17.45 million app users.",
+      "action": "Perform a comprehensive security audit of all third-party vendors and cloud analytics providers interacting with customer data platforms, and restrict external API access.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-impacts-up-to-1745-million-customers/",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "tldr": "ScyllaDB experienced a cloud infrastructure breach that resulted in the unauthorized exposure of both customer data and proprietary source code.",
-      "action": "Revoke exposed API tokens, rotate database credentials, and audit cloud storage permissions and access logs.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "tldr": "Orlando Health confirmed that operational disruptions were caused by an 'ARTEX' AI-powered cyberattack, forcing the healthcare provider to take critical IT systems offline.",
-      "action": "Isolate impacted clinical networks, verify integrity of offline backups, and monitor endpoint telemetry for unauthorized lateral movement.",
+      "tldr": "Florida-based healthcare provider Orlando Health suffered significant operational disruptions due to an AI-powered cyberattack orchestrated by the ARTEX group, forcing critical IT systems offline to contain the threat.",
+      "action": "Isolate compromised segments immediately, review segmentation boundaries between corporate IT and clinical networks, and monitor for indicators of compromise associated with ARTEX operations.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack/",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "tldr": "Cryptocurrency exchange Coinbase confirmed that threat actors successfully exploited a platform vulnerability on Christmas Day, resulting in over $80 million in unauthorized corporate fund withdrawals.",
+      "action": "Review deposit processing workflows and smart contract logic, revoke unauthorized API sessions, and ensure continuous monitoring of high-value transfer thresholds.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "tldr": "The Lazarus Group threat actor has deployed a heavily rewritten version of the BLINDINGCAN remote access Trojan. The updated malware incorporates advanced utility tools designed to extract and decrypt stored browser credentials from Google Chrome and Microsoft Edge.",
+      "action": "Deploy endpoint protection rules to detect known BLINDINGCAN indicators, restrict local credential dumping capabilities, and enforce enterprise password managers over browser-saved credentials.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "tldr": "Threat actors are leveraging AI-assisted workflows to execute targeted espionage and extortion campaigns against aerospace and defense organizations across the United States and Europe.",
+      "action": "Harden defenses against automated spear-phishing, enforce strict privilege access management, and conduct threat-hunting sweeps across contractor and defense supply-chain endpoints.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+      "source": "SecurityWeek"
     }
   ],
   "vulns": [
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "tldr": "Adminer patched a critical pre-authentication Remote Code Execution vulnerability, but the official Docker container images are still shipping with the unpatched version.",
-      "action": "Avoid using the default official Docker image until updated, or manually rebuild the container image using the latest secure source files.",
+      "tldr": "Adminer released a patch for a critical pre-authentication Remote Code Execution vulnerability, but discovered that the official Docker image continues to distribute the unpatched software version.",
+      "action": "Update Adminer instances immediately and check Docker container registries to ensure containers are not running vulnerable builds.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Adminer versions prior to the latest patch; official Docker image builds containing vulnerable Adminer releases",
-      "how_to_determine_impact": "Inspect running Docker containers and web server assets to check if Adminer is deployed and verify the internal version string.",
-      "tanium_query_hint": "Get Installed Applications with Software Name contains 'Adminer' or run a file search for adminer*.php across web directories.",
-      "rapid7_query_hint": "vulnerability.title ~ 'Adminer' OR software.name ~ 'Adminer'",
+      "affected_versions": "Adminer versions prior to the latest patch; official Docker images released prior to fix",
+      "how_to_determine_impact": "Inspect running Docker containers and web server software inventory to check if Adminer is deployed and verify its exact version string.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'Adminer' or inspect container image tags via container inventory sensors.",
+      "rapid7_query_hint": "vulnerability.title ~ 'Adminer' OR software ~ 'Adminer'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "tldr": "CISA has issued an emergency directive ordering organizations to urgently apply patches for two critical zero-day vulnerabilities affecting Quantum CatDV systems that are actively exploited in the wild.",
+      "action": "Apply vendor-supplied patches or disconnect internet-facing Quantum CatDV servers immediately until remediation steps are completed.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "Quantum CatDV versions susceptible to the reported zero-day vulnerabilities",
+      "how_to_determine_impact": "Scan network perimeters for exposed Quantum CatDV instances and verify asset management logs for software version details.",
+      "tanium_query_hint": "Get File Version[CatDV] or Get Installed Applications containing 'CatDV'",
+      "rapid7_query_hint": "vulnerability.title ~ 'CatDV'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "tldr": "Microsoft issued security guidance and mitigation steps for an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that allows attackers to manipulate shared files without credentials.",
-      "action": "Apply Microsoft-recommended temporary mitigations and firewall rules to block external or untrusted access to SMB ports.",
+      "tldr": "Microsoft issued security guidance and mitigation steps for an unpatched vulnerability in the Server Message Block (SMB) protocol that enables unauthenticated remote attackers to read, modify, or delete shared files.",
+      "action": "Implement the registry and firewall mitigations recommended by Microsoft immediately to block potential exploitation vectors until an official patch is released.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "Microsoft Windows operating systems supporting SMB protocol",
-      "how_to_determine_impact": "Check Windows host configurations to see if SMBv1 or vulnerable SMB configurations are enabled and exposed to network boundaries.",
-      "tanium_query_hint": "Get OS Name and Service Pack and run a registry check for SMB service configurations.",
-      "rapid7_query_hint": "vulnerability.title ~ 'SMB' AND severity = 'Critical'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.8 High"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "tldr": "MongoDB warned administrators of a critical vulnerability within Ops Manager that allows malicious actors to reset the Global Owner account password and achieve full administrative control.",
-      "action": "Immediately update MongoDB Ops Manager to the latest patched version and review account access logs for unauthorized password changes.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
       "active_exploitation": false,
-      "affected_versions": "MongoDB Ops Manager vulnerable versions prior to vendor security advisory fixes",
-      "how_to_determine_impact": "Query software inventory systems for MongoDB Ops Manager installations and verify version numbers against the vendor advisory.",
-      "tanium_query_hint": "Get Installed Applications with Software Name contains 'MongoDB Ops Manager'",
-      "rapid7_query_hint": "software.name ~ 'MongoDB Ops Manager'",
+      "affected_versions": "Microsoft Windows operating systems supporting SMB protocol versions affected by the advisory",
+      "how_to_determine_impact": "Audit Windows Server configurations for exposed SMB shares and review firewall rules restricting port 445 access.",
+      "tanium_query_hint": "Get OS Version and check Windows Server roles via Tanium Discover or Asset sensors.",
+      "rapid7_query_hint": "os.name ~ 'Windows' AND vulnerability.title ~ 'SMB'",
       "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.1 Critical"
+      "cvss_score": "8.5 High"
     },
     {
       "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "tldr": "CISA issued an emergency directive urging organizations to patch a ServiceNow vulnerability that has been actively exploited in the wild as a zero-day.",
-      "action": "Apply vendor patches immediately and review ServiceNow instance logs for signs of suspicious access or unauthorized configuration changes.",
+      "tldr": "CISA added a critical ServiceNow vulnerability to its Known Exploited Vulnerabilities catalog after confirming it is actively targeted in the wild as a zero-day attack.",
+      "action": "Review ServiceNow instances for exposure and apply the required security updates supplied by ServiceNow immediately.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day",
       "source": "SecurityWeek",
       "active_exploitation": true,
-      "affected_versions": "ServiceNow versions prior to the emergency security patch",
-      "how_to_determine_impact": "Check ServiceNow asset management inventories and verify platform release levels against CISA KEV or vendor advisories.",
-      "tanium_query_hint": "Get Installed Applications with Software Name contains 'ServiceNow' or check cloud service version parameters.",
-      "rapid7_query_hint": "vulnerability.title ~ 'ServiceNow' OR exploit.in_kev = true",
+      "affected_versions": "ServiceNow product versions prior to the emergency security patch release",
+      "how_to_determine_impact": "Check ServiceNow asset management inventories and administrative web portals to determine deployed instance versions.",
+      "tanium_query_hint": "Get Web Server Applications or query software inventory for 'ServiceNow'.",
+      "rapid7_query_hint": "vulnerability.title ~ 'ServiceNow'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     }
@@ -108,11 +132,35 @@
   "insurance": [
     {
       "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "tldr": "Palo Alto Networks announced plans to acquire Terra Security in a reported $500 million transaction, highlighting ongoing industry consolidation and valuation trends in enterprise security.",
-      "action": "Evaluate how this acquisition may impact your organization's existing security toolset roadmap and vendor integrations.",
+      "tldr": "Palo Alto Networks announced a definitive agreement to acquire Terra Security in a deal valued at approximately $500 million, a move expected to reshape vendor landscapes for cyber risk management and automated defense.",
+      "action": "Review enterprise security tooling roadmaps to assess integration capabilities with upcoming Palo Alto and Terra Security combined offerings.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
       "source": "SecurityWeek"
+    },
+    {
+      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "tldr": "A major third-party vendor security breach has placed up to 27.57 million records associated with Japanese insurance giant Sompo at risk, highlighting continuous downstream cyber risks in insurance ecosystems.",
+      "action": "Audit third-party risk management frameworks and evaluate supply chain data-sharing practices to mitigate third-party exposure risks.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "tldr": "Open source maintainers have resolved over 21,000 security issues flagged by Anthropic's automated AI scanner, demonstrating significant shifts in software development risk management and compliance verification.",
+      "action": "Incorporate AI-driven code scanning tools into internal software development pipelines to preemptively identify and remediate open-source supply chain flaws.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "tldr": "An international INTERPOL-coordinated law enforcement operation targeting global cyber fraud successfully seized $142 million in illicit funds and identified 5,760 criminal suspects across multiple jurisdictions.",
+      "action": "Coordinate with corporate legal and fraud departments to review transaction monitoring policies and ensure alignment with global law enforcement intelligence sharing.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News"
     }
   ],
   "history": {
@@ -39178,6 +39226,85 @@
         "cve_ids": [],
         "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
         "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+        "tldr": "Australian fashion retailer Supré suffered a security breach involving a WebRTC-based digital skimmer that potentially intercepted credit card and personal data from over 32,000 customers during checkout.",
+        "action": "Audit checkout pages for unauthorized third-party scripts or abnormal data exfiltration via WebRTC channels, and advise customers who recently shopped on the site to monitor their financial statements.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "tldr": "Cryptocurrency exchange Coinbase confirmed that threat actors successfully exploited a platform vulnerability on Christmas Day, resulting in over $80 million in unauthorized corporate fund withdrawals.",
+        "action": "Review deposit processing workflows and smart contract logic, revoke unauthorized API sessions, and ensure continuous monitoring of high-value transfer thresholds.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "tldr": "The Lazarus Group threat actor has deployed a heavily rewritten version of the BLINDINGCAN remote access Trojan. The updated malware incorporates advanced utility tools designed to extract and decrypt stored browser credentials from Google Chrome and Microsoft Edge.",
+        "action": "Deploy endpoint protection rules to detect known BLINDINGCAN indicators, restrict local credential dumping capabilities, and enforce enterprise password managers over browser-saved credentials.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+        "source": "The Hacker News",
+        "category": "ransomware"
+      },
+      {
+        "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+        "tldr": "Threat actors are leveraging AI-assisted workflows to execute targeted espionage and extortion campaigns against aerospace and defense organizations across the United States and Europe.",
+        "action": "Harden defenses against automated spear-phishing, enforce strict privilege access management, and conduct threat-hunting sweeps across contractor and defense supply-chain endpoints.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+        "source": "SecurityWeek",
+        "category": "ransomware"
+      },
+      {
+        "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+        "tldr": "CISA has issued an emergency directive ordering organizations to urgently apply patches for two critical zero-day vulnerabilities affecting Quantum CatDV systems that are actively exploited in the wild.",
+        "action": "Apply vendor-supplied patches or disconnect internet-facing Quantum CatDV servers immediately until remediation steps are completed.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "Quantum CatDV versions susceptible to the reported zero-day vulnerabilities",
+        "how_to_determine_impact": "Scan network perimeters for exposed Quantum CatDV instances and verify asset management logs for software version details.",
+        "tanium_query_hint": "Get File Version[CatDV] or Get Installed Applications containing 'CatDV'",
+        "rapid7_query_hint": "vulnerability.title ~ 'CatDV'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+        "tldr": "A major third-party vendor security breach has placed up to 27.57 million records associated with Japanese insurance giant Sompo at risk, highlighting continuous downstream cyber risks in insurance ecosystems.",
+        "action": "Audit third-party risk management frameworks and evaluate supply chain data-sharing practices to mitigate third-party exposure risks.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+        "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+        "tldr": "Open source maintainers have resolved over 21,000 security issues flagged by Anthropic's automated AI scanner, demonstrating significant shifts in software development risk management and compliance verification.",
+        "action": "Incorporate AI-driven code scanning tools into internal software development pipelines to preemptively identify and remediate open-source supply chain flaws.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+        "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+        "tldr": "An international INTERPOL-coordinated law enforcement operation targeting global cyber fraud successfully seized $142 million in illicit funds and identified 5,760 criminal suspects across multiple jurisdictions.",
+        "action": "Coordinate with corporate legal and fraud departments to review transaction monitoring policies and ensure alignment with global law enforcement intelligence sharing.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+        "source": "The Hacker News",
         "category": "insurance"
       }
     ]
