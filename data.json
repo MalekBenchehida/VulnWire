@@ -1,102 +1,120 @@
 {
   "breaches": [
     {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "tldr": "A data breach at Nexi exposed card data from approximately 42,000 transactions, including sensitive cardholder details and CVVs. This incident poses an immediate financial and fraud risk to affected cardholders.",
+      "action": "Monitor affected payment gateways, alert customers of potential fraud, and verify transaction monitoring controls for anomalies.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "tldr": "Singapore's NHG Health disclosed a data breach affecting 1.1 million individuals, with indications that threat actors may have leveraged AI tools during the attack. The breach compromises sensitive healthcare records.",
-      "action": "Notify affected users, review access logs for compromised systems, and audit third-party data analytics pipelines.",
+      "tldr": "Singapore's NHG Health suffered a massive data breach impacting approximately 1.1 million individuals. Reports indicate that threat actors leveraged AI tools to orchestrate and optimize the attack.",
+      "action": "Review access controls on healthcare databases, enforce strict zero-trust principles, and notify affected patients.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "source": "BleepingComputer"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "tldr": "Hackers breached a third-party cloud-based data analytics service used by KFC Japan, exposing personal information belonging to up to 17.45 million KFC app users.",
-      "action": "Invalidate affected app tokens, inform impacted customers to watch for phishing, and review third-party vendor security posture.",
+      "tldr": "KFC Japan disclosed a significant breach affecting up to 17.45 million customers after hackers compromised a third-party cloud-based data analytics service used by the enterprise.",
+      "action": "Audit third-party cloud integrations, restrict data sharing with external analytics providers, and monitor for credential stuffing.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "tldr": "Casio confirmed that a security breach at its third-party service provider Yotpo exposed personal record data belonging to 1.35 million of its customers.",
-      "action": "Discontinue use of compromised third-party endpoints if unverified, audit vendor integrations, and notify impacted customer bases.",
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "tldr": "ScyllaDB experienced a cloud infrastructure breach that resulted in the unauthorized exposure of both customer data and proprietary source code.",
+      "action": "Revoke exposed API tokens, rotate database credentials, and audit cloud storage permissions and access logs.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "source": "BleepingComputer"
-    },
+      "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "source": "SecurityWeek"
+    }
+  ],
+  "ransomware": [
     {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "tldr": "The World Wide Web Consortium (W3C) suffered a significant breach that exposed internal databases, account credentials, emails, confidential documents, and source code repositories.",
-      "action": "Enforce a global password reset, revoke active session tokens, and audit internal repository access logs for unauthorized code modifications.",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "tldr": "Orlando Health confirmed that operational disruptions were caused by an 'ARTEX' AI-powered cyberattack, forcing the healthcare provider to take critical IT systems offline.",
+      "action": "Isolate impacted clinical networks, verify integrity of offline backups, and monitor endpoint telemetry for unauthorized lateral movement.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "source": "BleepingComputer"
     }
   ],
-  "ransomware": [],
   "vulns": [
     {
       "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "tldr": "Adminer fixed a critical pre-authentication remote code execution vulnerability, but the official Docker image continues to distribute the unpatched version, putting container environments at risk.",
-      "action": "Upgrade Adminer instances immediately and manually rebuild or patch Docker images to exclude the vulnerable release.",
+      "tldr": "Adminer patched a critical pre-authentication Remote Code Execution vulnerability, but the official Docker container images are still shipping with the unpatched version.",
+      "action": "Avoid using the default official Docker image until updated, or manually rebuild the container image using the latest secure source files.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Adminer versions prior to the latest patch, including official Docker images shipping the unpatched build",
-      "how_to_determine_impact": "Inspect running containers and web applications to verify the installed Adminer version using file inspection or version query endpoints.",
-      "tanium_query_hint": "Get Installed Applications matches 'Adminer' or Get File Version['/var/www/html/adminer.php']",
-      "rapid7_query_hint": "vulnerability.title ~ 'Adminer' OR software.name = 'Adminer'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.8 Critical"
-    },
-    {
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "tldr": "PaperCut warned that hackers are actively utilizing AI-driven tools to exploit complex chains of unpatched vulnerabilities in internet-facing NG and MF servers.",
-      "action": "Restrict external access to PaperCut servers immediately, apply vendor-supplied patches, and review perimeter firewall configurations.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "PaperCut NG and MF internet-facing servers",
-      "how_to_determine_impact": "Check network perimeter for exposed PaperCut management ports and audit application server access logs for anomalous automated payloads.",
-      "tanium_query_hint": "Get Installed Applications matches 'PaperCut' or Get Running Processes containing 'papercut'",
-      "rapid7_query_hint": "vulnerability.title ~ 'PaperCut' AND asset.ip_exposure = 'public'",
+      "affected_versions": "Adminer versions prior to the latest patch; official Docker image builds containing vulnerable Adminer releases",
+      "how_to_determine_impact": "Inspect running Docker containers and web server assets to check if Adminer is deployed and verify the internal version string.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'Adminer' or run a file search for adminer*.php across web directories.",
+      "rapid7_query_hint": "vulnerability.title ~ 'Adminer' OR software.name ~ 'Adminer'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "tldr": "Microsoft warned customers of an unpatched vulnerability in the Server Message Block (SMB) network file-sharing protocol allowing attackers to read, modify, or delete files without valid credentials.",
-      "action": "Implement Microsoft-provided registry and firewall mitigations, such as blocking TCP port 445 at the network perimeter.",
+      "tldr": "Microsoft issued security guidance and mitigation steps for an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that allows attackers to manipulate shared files without credentials.",
+      "action": "Apply Microsoft-recommended temporary mitigations and firewall rules to block external or untrusted access to SMB ports.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "source": "BleepingComputer",
-      "active_exploitation": false,
-      "affected_versions": "Windows operating systems supporting SMB network file-sharing protocols",
-      "how_to_determine_impact": "Review Windows host configurations to check if SMBv1/v2/v3 services are exposed or lack strict network segmentation controls.",
-      "tanium_query_hint": "Get Registry Key Value['HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\LanmanServer\\Parameters']",
-      "rapid7_query_hint": "vulnerability.title ~ 'SMB' AND os.family = 'Windows'",
+      "active_exploitation": true,
+      "affected_versions": "Microsoft Windows operating systems supporting SMB protocol",
+      "how_to_determine_impact": "Check Windows host configurations to see if SMBv1 or vulnerable SMB configurations are enabled and exposed to network boundaries.",
+      "tanium_query_hint": "Get OS Name and Service Pack and run a registry check for SMB service configurations.",
+      "rapid7_query_hint": "vulnerability.title ~ 'SMB' AND severity = 'Critical'",
       "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "8.5 High"
+      "cvss_score": "8.8 High"
     },
     {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "tldr": "MongoDB issued a warning regarding a critical Ops Manager vulnerability that allows threat actors to reset the Global Owner account password and achieve full administrative control.",
-      "action": "Apply the latest MongoDB Ops Manager security patches and review user permission and password reset audit trails.",
+      "tldr": "MongoDB warned administrators of a critical vulnerability within Ops Manager that allows malicious actors to reset the Global Owner account password and achieve full administrative control.",
+      "action": "Immediately update MongoDB Ops Manager to the latest patched version and review account access logs for unauthorized password changes.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "source": "BleepingComputer",
       "active_exploitation": false,
-      "affected_versions": "MongoDB Ops Manager vulnerable versions prior to security update patches",
-      "how_to_determine_impact": "Query software inventory systems for MongoDB Ops Manager installations and verify patch levels against vendor advisories.",
-      "tanium_query_hint": "Get Installed Applications matches 'MongoDB Ops Manager'",
-      "rapid7_query_hint": "vulnerability.title ~ 'MongoDB Ops Manager'",
+      "affected_versions": "MongoDB Ops Manager vulnerable versions prior to vendor security advisory fixes",
+      "how_to_determine_impact": "Query software inventory systems for MongoDB Ops Manager installations and verify version numbers against the vendor advisory.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'MongoDB Ops Manager'",
+      "rapid7_query_hint": "software.name ~ 'MongoDB Ops Manager'",
       "remediation_priority": "High next patch cycle",
       "cvss_score": "9.1 Critical"
+    },
+    {
+      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "tldr": "CISA issued an emergency directive urging organizations to patch a ServiceNow vulnerability that has been actively exploited in the wild as a zero-day.",
+      "action": "Apply vendor patches immediately and review ServiceNow instance logs for signs of suspicious access or unauthorized configuration changes.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "ServiceNow versions prior to the emergency security patch",
+      "how_to_determine_impact": "Check ServiceNow asset management inventories and verify platform release levels against CISA KEV or vendor advisories.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'ServiceNow' or check cloud service version parameters.",
+      "rapid7_query_hint": "vulnerability.title ~ 'ServiceNow' OR exploit.in_kev = true",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     }
   ],
-  "insurance": [],
+  "insurance": [
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "tldr": "Palo Alto Networks announced plans to acquire Terra Security in a reported $500 million transaction, highlighting ongoing industry consolidation and valuation trends in enterprise security.",
+      "action": "Evaluate how this acquisition may impact your organization's existing security toolset roadmap and vendor integrations.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+      "source": "SecurityWeek"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -39109,6 +39127,58 @@
         "remediation_priority": "High next patch cycle",
         "cvss_score": "9.1 Critical",
         "category": "vulns"
+      },
+      {
+        "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+        "tldr": "A data breach at Nexi exposed card data from approximately 42,000 transactions, including sensitive cardholder details and CVVs. This incident poses an immediate financial and fraud risk to affected cardholders.",
+        "action": "Monitor affected payment gateways, alert customers of potential fraud, and verify transaction monitoring controls for anomalies.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+        "tldr": "ScyllaDB experienced a cloud infrastructure breach that resulted in the unauthorized exposure of both customer data and proprietary source code.",
+        "action": "Revoke exposed API tokens, rotate database credentials, and audit cloud storage permissions and access logs.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "tldr": "Orlando Health confirmed that operational disruptions were caused by an 'ARTEX' AI-powered cyberattack, forcing the healthcare provider to take critical IT systems offline.",
+        "action": "Isolate impacted clinical networks, verify integrity of offline backups, and monitor endpoint telemetry for unauthorized lateral movement.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+        "tldr": "CISA issued an emergency directive urging organizations to patch a ServiceNow vulnerability that has been actively exploited in the wild as a zero-day.",
+        "action": "Apply vendor patches immediately and review ServiceNow instance logs for signs of suspicious access or unauthorized configuration changes.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "ServiceNow versions prior to the emergency security patch",
+        "how_to_determine_impact": "Check ServiceNow asset management inventories and verify platform release levels against CISA KEV or vendor advisories.",
+        "tanium_query_hint": "Get Installed Applications with Software Name contains 'ServiceNow' or check cloud service version parameters.",
+        "rapid7_query_hint": "vulnerability.title ~ 'ServiceNow' OR exploit.in_kev = true",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+        "tldr": "Palo Alto Networks announced plans to acquire Terra Security in a reported $500 million transaction, highlighting ongoing industry consolidation and valuation trends in enterprise security.",
+        "action": "Evaluate how this acquisition may impact your organization's existing security toolset roadmap and vendor integrations.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+        "source": "SecurityWeek",
+        "category": "insurance"
       }
     ]
   }
