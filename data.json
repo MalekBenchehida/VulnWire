@@ -2,131 +2,98 @@
   "breaches": [
     {
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "tldr": "Threat actors successfully breached a Google cloud testing environment during the Christmas holiday and exfiltrated code from two of its Gemini artificial intelligence models, including Gemini 4.",
-      "action": "Review cloud access logs, enforce strict multi-factor authentication across all engineering environments, and monitor for unauthorized data egress.",
+      "tldr": "Threat actors successfully breached a Google cloud testing environment during the Christmas holiday and exfiltrated proprietary source code related to two of its Gemini artificial intelligence models.",
+      "action": "Review cloud access logs and internal perimeter controls surrounding AI development testing environments for anomalous access.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys",
-      "tldr": "A security breach at Lantern VPN exposed critical Android and Linux signing keys, which could allow attackers to sign malicious application packages.",
-      "action": "Revoke compromised cryptographic keys immediately, rotate internal credentials, and audit client-side update pipelines.",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "tldr": "Lantern VPN suffered a security breach that exposed critical Android and Linux code signing keys. Direct APK downloads from their platform continue to use the compromised signing certificates, creating supply-chain risks.",
+      "action": "Avoid downloading direct APK files from unverified mirrors until signing keys are fully revoked and rotated, and audit internal mobile application build pipelines.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Red Hat Takes Ansible Galaxy Offline Following Security Breach",
-      "tldr": "Red Hat has taken its Ansible Galaxy community platform offline following an external security breach reported by security researchers over the weekend.",
-      "action": "Temporarily suspend automated role downloads from Ansible Galaxy and review internal playbooks for unauthorized code modifications.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Citrix Discloses Breach, Urges Customers to Rotate Credentials",
-      "tldr": "Attackers breached the Citrix Endpoint Management cloud service on Christmas Eve, stealing sensitive data including customer credentials and API keys.",
-      "action": "Immediately rotate all API keys, access tokens, and administrative credentials associated with Citrix cloud deployments.",
+      "tldr": "Attackers breached Citrix's Endpoint Management cloud service on Christmas Eve, stealing sensitive data including customer API keys, access tokens, and administrative credentials.",
+      "action": "Immediately rotate all API keys, access tokens, and credentials associated with Citrix Endpoint Management cloud services.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
       "source": "BleepingComputer"
-    }
-  ],
-  "ransomware": [
+    },
     {
-      "title": "Wyoming Declares State of Emergency After Flood of Cyberattacks",
-      "tldr": "The State of Wyoming declared a state of emergency following a series of disruptive cyberattacks impacting critical government IT systems.",
-      "action": "Activate incident response plans, isolate potentially compromised municipal or state network segments, and verify backup integrity.",
+      "title": "Japan Suspends Some Online Services After My Number Portal Breach",
+      "tldr": "Japan's Digital Agency experienced unauthorized access to government application systems, potentially exposing the personal data of approximately 300,000 citizens.",
+      "action": "Monitor affected Japanese government integration endpoints and ensure dependent citizen identity management portals apply strict access controls.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "tldr": "Phoenix Contact, a major industrial automation and electrical connection technology company, suffered a cyberattack impacting its network operations.",
-      "action": "Isolate industrial control systems from corporate networks if interconnected, monitor network telemetry for abnormal lateral movement, and review incident response playbooks.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "tldr": "Vodafone reported that a part of its digital business infrastructure was targeted and compromised in a cyberattack.",
-      "action": "Check external-facing enterprise endpoints, inspect active sessions for unauthorized access, and ensure network segmentation is strictly enforced.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "tldr": "Mistral AI suffered a security breach affecting users of its Vibe service, potentially exposing account information or application interactions.",
-      "action": "Reset user passwords for affected accounts, invalidate active sessions, and review audit logs for unauthorized API calls.",
-      "cve_ids": [],
-      "source_url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "source": "SecurityWeek"
     }
   ],
+  "ransomware": [],
   "vulns": [
     {
-      "title": "Hackers Exploit Critical RCE Flaw in ByteDance AI Agent",
-      "tldr": "A critical remote code execution vulnerability in ByteDance's UI-TARS open-source AI agent project is being actively exploited in the wild without authentication.",
-      "action": "Apply available patches immediately or isolate vulnerable instances from the public internet.",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "tldr": "A critical RCE vulnerability in ByteDance's UI-TARS open-source AI agent project is actively exploited in the wild to execute unauthenticated system commands. The vulnerability remains unpatched across multiple upstream npm packages.",
+      "action": "Identify applications utilizing vulnerable ByteDance UI-TARS npm packages, isolate affected environments, and implement strict network boundaries.",
       "cve_ids": [
         "CVE-2026-81735"
       ],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "ByteDance UI-TARS open-source AI agent project and associated unpatched npm packages",
-      "how_to_determine_impact": "Inspect software inventory for UI-TARS deployments and check npm dependency trees for unpatched vulnerable packages.",
-      "tanium_query_hint": "Get Installed Applications with Software Name containing 'UI-TARS' or search File Details for vulnerable npm package identifiers.",
-      "rapid7_query_hint": "vulnerability.title ~ 'ByteDance' OR vulnerability.cve = 'CVE-2026-81735'",
+      "affected_versions": "ByteDance UI-TARS project and dependent npm packages prior to security patches",
+      "how_to_determine_impact": "Scan software bill of materials (SBOM) and package.json files for references to vulnerable UI-TARS npm dependencies.",
+      "tanium_query_hint": "Get Installed Applications from all endpoints where package name contains 'ui-tars'",
+      "rapid7_query_hint": "vulnerability.title ~ 'UI-TARS' OR software.name ~ 'ui-tars'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "10.0 Critical"
     },
     {
       "title": "PaperCut Patches Seven Flaws Exploited in Zero-Day Attacks",
-      "tldr": "PaperCut released emergency security patches for its NG and MF print management software to fix seven vulnerabilities, several of which are actively exploited as zero-days against internet-facing servers.",
-      "action": "Apply emergency patches to all PaperCut NG and MF installations or restrict access to trusted internal management networks.",
+      "tldr": "PaperCut released emergency security updates addressing seven distinct vulnerabilities in NG and MF print management software, several of which are actively exploited as zero-days against internet-exposed instances.",
+      "action": "Apply emergency patches immediately to all internet-exposed PaperCut NG and MF print management servers.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "PaperCut NG and MF print management software prior to the latest emergency security updates",
-      "how_to_determine_impact": "Query server assets for installed PaperCut applications and verify build versions against vendor advisories.",
-      "tanium_query_hint": "Get Installed Applications from endpoints where Software Name matches 'PaperCut'",
-      "rapid7_query_hint": "vulnerability.title ~ 'PaperCut' AND asset.os.family = 'Windows'",
+      "affected_versions": "PaperCut NG and MF print management software versions prior to emergency patch releases",
+      "how_to_determine_impact": "Check application version strings via the PaperCut administration console or query local application directories.",
+      "tanium_query_hint": "Get File Version[\"C:\\Program Files\\PaperCut\\server\\lib\\papercut-server.jar\"]",
+      "rapid7_query_hint": "vulnerability.title ~ 'PaperCut' AND exploit.exists = true",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "tldr": "A critical vulnerability in Laravel Livewire allows unauthenticated remote attackers to execute arbitrary PHP code on vulnerable web applications.",
-      "action": "Update Laravel Livewire to the latest patched version immediately.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Laravel Livewire versions prior to security patch release",
-      "how_to_determine_impact": "Examine composer.json and composer.lock files across all internal PHP applications for vulnerable livewire package versions.",
-      "tanium_query_hint": "Get File Details['composer.lock'] and search content for 'livewire'",
-      "rapid7_query_hint": "vulnerability.title ~ 'Laravel Livewire'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "9.8 Critical"
-    },
-    {
       "title": "CISA Confirms SonicWall Auth Bypass Now Exploited in Attacks",
-      "tldr": "CISA confirmed that an authentication bypass flaw affecting SonicWall products is actively exploited in the wild, prompting federal directive orders.",
-      "action": "Apply the vendor-provided patch or mitigation steps immediately to prevent unauthorized access.",
+      "tldr": "CISA confirmed active exploitation of a recently patched SonicWall authentication bypass vulnerability, ordering federal agencies to secure systems immediately.",
+      "action": "Ensure all SonicWall appliances are updated to the latest vendor-recommended firmware versions.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
       "source": "BleepingComputer",
       "active_exploitation": true,
-      "affected_versions": "SonicWall devices with unpatched firmware versions vulnerable to authentication bypass",
-      "how_to_determine_impact": "Check network inventory for SonicWall firewall models and verify current firmware versions against the CISA KEV or vendor advisory.",
-      "tanium_query_hint": "Get Network Devices or query asset inventory for device vendor 'SonicWall'",
-      "rapid7_query_hint": "vulnerability.title ~ 'SonicWall' AND vulnerability.in-kev = true",
+      "affected_versions": "SonicWall firewall firmware versions affected by the authentication bypass vulnerability",
+      "how_to_determine_impact": "Review network device management inventory and inspect firmware version strings via SonicOS management console.",
+      "tanium_query_hint": "Get Network Devices from assets where device_vendor = 'SonicWall'",
+      "rapid7_query_hint": "vulnerability.title ~ 'SonicWall' AND vulnerability.exploit_muni = 'active'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "tldr": "Threat actors are actively exploiting a zero-day vulnerability dubbed 'Halo2Shell' against unpatched self-hosted HaloPSA servers to gain unauthorized system access.",
+      "action": "Apply out-of-band patches provided by HaloPSA immediately and restrict external access to self-hosted management instances.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-sre-exploiting.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Self-hosted HaloPSA servers prior to the Halo2Shell security patch",
+      "how_to_determine_impact": "Audit asset inventories for self-hosted HaloPSA installations and check internal web application manifests for exact version details.",
+      "tanium_query_hint": "Get Installed Applications from all endpoints where application_name contains 'HaloPSA'",
+      "rapid7_query_hint": "vulnerability.title ~ 'HaloPSA' OR service.name ~ 'HaloPSA'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     }
@@ -40072,6 +40039,110 @@
         "tanium_query_hint": "Get File Details['composer.lock'] and search content for 'livewire'",
         "rapid7_query_hint": "vulnerability.title ~ 'Laravel Livewire'",
         "remediation_priority": "High next patch cycle",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      }
+    ],
+    "2026-12-30": [
+      {
+        "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+        "tldr": "Threat actors successfully breached a Google cloud testing environment during the Christmas holiday and exfiltrated proprietary source code related to two of its Gemini artificial intelligence models.",
+        "action": "Review cloud access logs and internal perimeter controls surrounding AI development testing environments for anomalous access.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+        "tldr": "Lantern VPN suffered a security breach that exposed critical Android and Linux code signing keys. Direct APK downloads from their platform continue to use the compromised signing certificates, creating supply-chain risks.",
+        "action": "Avoid downloading direct APK files from unverified mirrors until signing keys are fully revoked and rotated, and audit internal mobile application build pipelines.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Citrix Discloses Breach, Urges Customers to Rotate Credentials",
+        "tldr": "Attackers breached Citrix's Endpoint Management cloud service on Christmas Eve, stealing sensitive data including customer API keys, access tokens, and administrative credentials.",
+        "action": "Immediately rotate all API keys, access tokens, and credentials associated with Citrix Endpoint Management cloud services.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Japan Suspends Some Online Services After My Number Portal Breach",
+        "tldr": "Japan's Digital Agency experienced unauthorized access to government application systems, potentially exposing the personal data of approximately 300,000 citizens.",
+        "action": "Monitor affected Japanese government integration endpoints and ensure dependent citizen identity management portals apply strict access controls.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+        "tldr": "A critical RCE vulnerability in ByteDance's UI-TARS open-source AI agent project is actively exploited in the wild to execute unauthenticated system commands. The vulnerability remains unpatched across multiple upstream npm packages.",
+        "action": "Identify applications utilizing vulnerable ByteDance UI-TARS npm packages, isolate affected environments, and implement strict network boundaries.",
+        "cve_ids": [
+          "CVE-2026-81735"
+        ],
+        "source_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "ByteDance UI-TARS project and dependent npm packages prior to security patches",
+        "how_to_determine_impact": "Scan software bill of materials (SBOM) and package.json files for references to vulnerable UI-TARS npm dependencies.",
+        "tanium_query_hint": "Get Installed Applications from all endpoints where package name contains 'ui-tars'",
+        "rapid7_query_hint": "vulnerability.title ~ 'UI-TARS' OR software.name ~ 'ui-tars'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "10.0 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "PaperCut Patches Seven Flaws Exploited in Zero-Day Attacks",
+        "tldr": "PaperCut released emergency security updates addressing seven distinct vulnerabilities in NG and MF print management software, several of which are actively exploited as zero-days against internet-exposed instances.",
+        "action": "Apply emergency patches immediately to all internet-exposed PaperCut NG and MF print management servers.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "PaperCut NG and MF print management software versions prior to emergency patch releases",
+        "how_to_determine_impact": "Check application version strings via the PaperCut administration console or query local application directories.",
+        "tanium_query_hint": "Get File Version[\"C:\\Program Files\\PaperCut\\server\\lib\\papercut-server.jar\"]",
+        "rapid7_query_hint": "vulnerability.title ~ 'PaperCut' AND exploit.exists = true",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "CISA Confirms SonicWall Auth Bypass Now Exploited in Attacks",
+        "tldr": "CISA confirmed active exploitation of a recently patched SonicWall authentication bypass vulnerability, ordering federal agencies to secure systems immediately.",
+        "action": "Ensure all SonicWall appliances are updated to the latest vendor-recommended firmware versions.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "SonicWall firewall firmware versions affected by the authentication bypass vulnerability",
+        "how_to_determine_impact": "Review network device management inventory and inspect firmware version strings via SonicOS management console.",
+        "tanium_query_hint": "Get Network Devices from assets where device_vendor = 'SonicWall'",
+        "rapid7_query_hint": "vulnerability.title ~ 'SonicWall' AND vulnerability.exploit_muni = 'active'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+        "tldr": "Threat actors are actively exploiting a zero-day vulnerability dubbed 'Halo2Shell' against unpatched self-hosted HaloPSA servers to gain unauthorized system access.",
+        "action": "Apply out-of-band patches provided by HaloPSA immediately and restrict external access to self-hosted management instances.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/halo-confirms-hackers-sre-exploiting.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Self-hosted HaloPSA servers prior to the Halo2Shell security patch",
+        "how_to_determine_impact": "Audit asset inventories for self-hosted HaloPSA installations and check internal web application manifests for exact version details.",
+        "tanium_query_hint": "Get Installed Applications from all endpoints where application_name contains 'HaloPSA'",
+        "rapid7_query_hint": "vulnerability.title ~ 'HaloPSA' OR service.name ~ 'HaloPSA'",
+        "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
         "category": "vulns"
       }
