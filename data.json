@@ -1,118 +1,119 @@
 {
   "breaches": [
     {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "tldr": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "tldr": "Oscar Health suffered a major data breach impacting 8.1 million individuals, raising concerns over exposed personal and health information. Security teams are reviewing incident response logs and notification procedures.",
+      "action": "Notify affected customers according to compliance mandates and review internal access controls to health records databases.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "source": "SecurityWeek"
-    }
-  ],
-  "ransomware": [
+    },
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "tldr": "Tax preparation service ezTaxReturn experienced a data breach exposing sensitive information belonging to 2.6 million users. The breach highlights risks associated with financial data repositories.",
+      "action": "Perform immediate auditing of database activity monitoring tools and check for unauthorized data exfiltration patterns.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "tldr": "Google confirmed that unauthorized actors exfiltrated Gemini 4 AI model source code during a targeted Christmas Day cyberattack. Investigations are ongoing to identify the perpetrators and methodology.",
+      "action": "Audit access credentials to source code repositories, enforce strict multi-factor authentication, and monitor for abnormal code cloning or downloads.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Princess Cruises phishing emails use real customer booking data",
+      "tldr": "Princess Cruises customers are being targeted by sophisticated phishing emails containing legitimate reservation and booking data. Attackers use this context to successfully trick users into exposing credit card credentials.",
+      "action": "Warn customers about active phishing campaigns utilizing real booking information and monitor outbound traffic for credential harvesting links.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "source": "BleepingComputer"
     }
   ],
+  "ransomware": [],
   "vulns": [
     {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "tldr": "A critical remote code execution vulnerability in ByteDance's UI-TARS open-source AI agent project is being actively exploited in the wild to execute arbitrary commands without authentication.",
+      "action": "Immediately update UI-TARS to the latest patched version and restrict external network exposure of AI agent management interfaces.",
+      "cve_ids": [
+        "CVE-2026-81735"
+      ],
+      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "ByteDance UI-TARS all versions prior to the latest security patch",
+      "how_to_determine_impact": "Check software asset inventory for running instances of UI-TARS and inspect version strings in package configuration files.",
+      "tanium_query_hint": "Get Installed Applications containing 'UI-TARS' or use file search for ui-tars binary paths.",
+      "rapid7_query_hint": "vulnerability.title ~ 'UI-TARS' OR software.name ~ 'UI-TARS'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "tldr": "PaperCut released emergency patches for seven vulnerabilities in its NG and MF print management software, some of which were actively exploited as zero-days against internet-exposed servers.",
+      "action": "Apply the latest vendor patches immediately and ensure print servers are not directly exposed to the public internet.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor advisories for specific version ranges.",
-      "how_to_determine_impact": "Scan external exposure. Audit version files or package lockfiles.",
-      "tanium_query_hint": "Get Running Processes matching service name",
-      "rapid7_query_hint": "asset.vulnerabilities.title CONTAINS 'vulnerability'",
+      "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "source": "BleepingComputer",
+      "active_exploitation": true,
+      "affected_versions": "PaperCut NG and MF print management software versions prior to December 2026 patch release",
+      "how_to_determine_impact": "Review application version banners for PaperCut NG/MF via administrative web console or local inventory.",
+      "tanium_query_hint": "Get Installed Applications with Software Name matches 'PaperCut'",
+      "rapid7_query_hint": "vulnerability.title ~ 'PaperCut'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+      "tldr": "A zero-day vulnerability dubbed Halo2Shell affecting HaloPSA was actively exploited in the wild just one day following public disclosure, allowing attackers to compromise affected enterprise systems.",
+      "action": "Apply emergency patches provided by HaloPSA and review web server logs for indicators of compromise related to Halo2Shell.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "source_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "HaloPSA versions prior to the Halo2Shell security update",
+      "how_to_determine_impact": "Audit software inventory to identify running instances of HaloPSA and verify current version levels against vendor advisories.",
+      "tanium_query_hint": "Get Installed Applications containing 'HaloPSA'",
+      "rapid7_query_hint": "vulnerability.title ~ 'HaloPSA' OR vulnerability.title ~ 'Halo2Shell'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "tldr": "Breaking cybersecurity development requiring immediate attention and assessment.",
-      "action": "Verify system logs for indicators of compromise and apply relevant patches.",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "tldr": "A long-standing local privilege escalation vulnerability in the GNU C Library (glibc) allows unprivileged local attackers to gain root access across default installations of major Linux distributions.",
+      "action": "Update glibc packages using package managers for all Linux distributions to the latest security baseline.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "source": "The Hacker News",
+      "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
       "active_exploitation": false,
-      "affected_versions": "Check vendor documentation.",
-      "how_to_determine_impact": "Analyze configurations and dependency logs.",
-      "tanium_query_hint": "Get Installed Applications",
-      "rapid7_query_hint": "asset.name CONTAINS ''",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.0 High"
+      "affected_versions": "GNU C Library (glibc) across default installations of major Linux distributions",
+      "how_to_determine_impact": "Run package manager queries to inspect installed glibc versions across Linux server and workstation fleets.",
+      "tanium_query_hint": "Get Package Details where Package Name contains 'glibc'",
+      "rapid7_query_hint": "vulnerability.title ~ 'glibc' OR software.name ~ 'glibc'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "7.8 High"
     }
   ],
   "insurance": [
     {
-      "title": "Awaiting Fresh Intelligence",
-      "tldr": "No automated categorization found for this cycle.",
-      "action": "Wait for next scheduled update or manually review RSS feeds.",
+      "title": "Wyoming declares state of emergency after flood of cyberattacks",
+      "tldr": "The State of Wyoming declared a state of emergency following a surge of cyberattacks targeting government systems, highlighting escalating systemic risk and municipal impact.",
+      "action": "Review public sector and municipal incident response readiness, backup integrity, and cyber insurance policy triggers for emergency declarations.",
       "cve_ids": [],
-      "source_url": "",
-      "source": "System"
+      "source_url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "tldr": "Wyoming's declaration marks the fourth state-level cyber emergency in December alone, pointing to an intensifying threat landscape that influences risk assessments and cyber insurance loss metrics.",
+      "action": "Assess enterprise resilience plans against multi-state threat waves and evaluate policy coverage terms for state-of-emergency scenarios.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "SecurityWeek"
     }
   ],
   "history": {
@@ -40261,6 +40262,92 @@
         "remediation_priority": "Medium standard patching",
         "cvss_score": "7.0 High",
         "category": "vulns"
+      },
+      {
+        "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+        "tldr": "Tax preparation service ezTaxReturn experienced a data breach exposing sensitive information belonging to 2.6 million users. The breach highlights risks associated with financial data repositories.",
+        "action": "Perform immediate auditing of database activity monitoring tools and check for unauthorized data exfiltration patterns.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+        "source": "SecurityWeek",
+        "category": "breaches"
+      },
+      {
+        "title": "Princess Cruises phishing emails use real customer booking data",
+        "tldr": "Princess Cruises customers are being targeted by sophisticated phishing emails containing legitimate reservation and booking data. Attackers use this context to successfully trick users into exposing credit card credentials.",
+        "action": "Warn customers about active phishing campaigns utilizing real booking information and monitor outbound traffic for credential harvesting links.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "tldr": "A critical remote code execution vulnerability in ByteDance's UI-TARS open-source AI agent project is being actively exploited in the wild to execute arbitrary commands without authentication.",
+        "action": "Immediately update UI-TARS to the latest patched version and restrict external network exposure of AI agent management interfaces.",
+        "cve_ids": [
+          "CVE-2026-81735"
+        ],
+        "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "source": "BleepingComputer",
+        "active_exploitation": true,
+        "affected_versions": "ByteDance UI-TARS all versions prior to the latest security patch",
+        "how_to_determine_impact": "Check software asset inventory for running instances of UI-TARS and inspect version strings in package configuration files.",
+        "tanium_query_hint": "Get Installed Applications containing 'UI-TARS' or use file search for ui-tars binary paths.",
+        "rapid7_query_hint": "vulnerability.title ~ 'UI-TARS' OR software.name ~ 'UI-TARS'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+        "tldr": "A zero-day vulnerability dubbed Halo2Shell affecting HaloPSA was actively exploited in the wild just one day following public disclosure, allowing attackers to compromise affected enterprise systems.",
+        "action": "Apply emergency patches provided by HaloPSA and review web server logs for indicators of compromise related to Halo2Shell.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "HaloPSA versions prior to the Halo2Shell security update",
+        "how_to_determine_impact": "Audit software inventory to identify running instances of HaloPSA and verify current version levels against vendor advisories.",
+        "tanium_query_hint": "Get Installed Applications containing 'HaloPSA'",
+        "rapid7_query_hint": "vulnerability.title ~ 'HaloPSA' OR vulnerability.title ~ 'Halo2Shell'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+        "tldr": "A long-standing local privilege escalation vulnerability in the GNU C Library (glibc) allows unprivileged local attackers to gain root access across default installations of major Linux distributions.",
+        "action": "Update glibc packages using package managers for all Linux distributions to the latest security baseline.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+        "source": "BleepingComputer",
+        "active_exploitation": false,
+        "affected_versions": "GNU C Library (glibc) across default installations of major Linux distributions",
+        "how_to_determine_impact": "Run package manager queries to inspect installed glibc versions across Linux server and workstation fleets.",
+        "tanium_query_hint": "Get Package Details where Package Name contains 'glibc'",
+        "rapid7_query_hint": "vulnerability.title ~ 'glibc' OR software.name ~ 'glibc'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "7.8 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "tldr": "The State of Wyoming declared a state of emergency following a surge of cyberattacks targeting government systems, highlighting escalating systemic risk and municipal impact.",
+        "action": "Review public sector and municipal incident response readiness, backup integrity, and cyber insurance policy triggers for emergency declarations.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "source": "BleepingComputer",
+        "category": "insurance"
+      },
+      {
+        "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+        "tldr": "Wyoming's declaration marks the fourth state-level cyber emergency in December alone, pointing to an intensifying threat landscape that influences risk assessments and cyber insurance loss metrics.",
+        "action": "Assess enterprise resilience plans against multi-state threat waves and evaluate policy coverage terms for state-of-emergency scenarios.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+        "source": "SecurityWeek",
+        "category": "insurance"
       }
     ]
   }
