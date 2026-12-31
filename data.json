@@ -2,134 +2,170 @@
   "breaches": [
     {
       "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "tldr": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. The breach exposes the personal information of millions of guests.",
-      "action": "Review data loss prevention logs, notify affected customers, and enhance monitoring on consumer-facing databases.",
+      "tldr": "Nearly 9 million email addresses and guest records from Vail Resorts were leaked after the Inception extortion gang published stolen data. The attackers gained unauthorized access to internal systems to exfiltrate the sensitive information.",
+      "action": "Review data access controls, audit external-facing storage buckets, and notify potentially impacted customers to monitor for targeted phishing attempts.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "source": "BleepingComputer"
     },
     {
       "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "tldr": "Zoho disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack, leading to the exfiltration of customer data.",
-      "action": "Enforce phishing-resistant multi-factor authentication (MFA) across all employee accounts and conduct security awareness retraining.",
+      "tldr": "Zoho disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack, allowing them to exfiltrate customer data.",
+      "action": "Enforce phishing-resistant Multi-Factor Authentication (MFA) across all employee accounts and conduct refresher security awareness training focusing on credential harvesting.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-data-breach-after-compromising-two.html",
+      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Apache Software Foundation discloses breach, resets credentials",
-      "tldr": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident, forcing credential resets.",
-      "action": "Audit internal access logs, rotate all administrative credentials, and verify integrity of internal backups.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "tldr": "Oscar Health suffered a major data breach impacting approximately 8.1 million individuals, exposing sensitive health and personal information.",
-      "action": "Review vendor access, verify data segmentation, and prepare communications for affected users in compliance with regulatory standards.",
+      "tldr": "Oscar Health suffered a massive data breach impacting 8.1 million individuals, exposing sensitive user information to malicious actors.",
+      "action": "Audit third-party integrations, review database permission models, and issue data protection notifications to affected consumers.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "tldr": "ezTaxReturn experienced a security breach exposing sensitive tax and personal information belonging to 2.6 million people.",
+      "action": "Implement strict data minimization practices, segment sensitive database systems, and monitor for unauthorized data egress.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
       "source": "SecurityWeek"
     }
   ],
   "ransomware": [
     {
-      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
-      "tldr": "Attackers utilizing variants of the SynkLoader malware in fake IT support campaigns rapidly exfiltrated over 43GB of sensitive corporate data to external cloud storage within 80 minutes.",
-      "action": "Monitor for anomalous outbound cloud data transfers and restrict unauthorized remote support tools.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "tldr": "ZeroTier disclosed a security breach linked to a suspected zero-day vulnerability, prompting the vendor to strongly urge users to recreate their software-defined networks.",
-      "action": "Recreate affected ZeroTier networks and update client software to the latest secure versions immediately.",
+      "tldr": "ZeroTier disclosed a security breach linked to a suspected zero-day vulnerability, prompting urgent guidance for users to completely recreate their software-defined networks.",
+      "action": "Recreate and migrate all ZeroTier networks, rotate all associated cryptographic keys, and monitor logs for anomalous network joins.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "source": "The Hacker News"
     },
     {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "tldr": "AI-assisted threat actors leveraged the HaloPSA ticket API for reconnaissance and unauthorized access weeks prior to the public disclosure of the Halo2Shell vulnerability.",
-      "action": "Review API access keys for HaloPSA, check access logs for unusual API activity, and apply relevant patches.",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "tldr": "Anthropic confirmed it faced targeted cyberattacks around the same time threat actors breached Google and stole internal source code from Gemini AI models.",
+      "action": "Review API endpoints, tighten internal code repository access permissions, and check identity provider logs for suspicious session token reuse.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "source": "The Hacker News"
     },
     {
-      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-      "tldr": "Wyoming became the fourth US state to declare a state-wide cyber emergency in December, highlighting an escalation in coordinated ransomware and extortion activities.",
-      "action": "Review incident response plans, test offline backups, and verify endpoint detection coverage across all government and municipal systems.",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "tldr": "Attackers utilizing variants of SynkLoader malware during fake IT support campaigns rapidly exfiltrated over 43GB of enterprise data to external cloud storage within 80 minutes.",
+      "action": "Implement strict Endpoint Detection and Response (EDR) blocking for unauthorized cloud sync tools and monitor data egress volumes.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
-      "source": "SecurityWeek"
+      "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Apache Software Foundation Discloses Breach, Resets Credentials",
+      "tldr": "The Apache Software Foundation suffered a security breach after threat actors accessed internal systems and backup environments, prompting a mandatory mass credential reset.",
+      "action": "Audit internal access control lists, force credential resets for all administrative accounts, and review server access logs.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "source": "BleepingComputer"
     }
   ],
   "vulns": [
     {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "tldr": "Ubiquiti patched a critical authentication bypass vulnerability affecting UniFi routers, gateways, and firewalls, which could allow unauthenticated attackers to take control of devices.",
-      "action": "Apply firmware updates to all affected UniFi network hardware immediately.",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "tldr": "GitHub patched a high-severity vulnerability that could allow attackers to compromise continuous integration and deployment (CI/CD) workflows, resulting in temporary service disruptions.",
+      "action": "Apply GitHub enterprise patches immediately and review recent CI/CD pipeline run logs for unauthorized workflow modifications.",
       "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "source": "The Hacker News",
       "active_exploitation": false,
-      "affected_versions": "Ubiquiti UniFi OS and firmware versions prior to the latest security patches",
-      "how_to_determine_impact": "Check device management interfaces or UniFi Network Controller inventory to identify running firmware versions.",
-      "tanium_query_hint": "Get Installed Applications matching 'UniFi' or query network device firmware version via SNMP/API sensor.",
-      "rapid7_query_hint": "vulnerability.title ~ 'Ubiquiti' AND vulnerability.title ~ 'Authentication Bypass'",
+      "affected_versions": "GitHub Enterprise Server and Actions runner environments prior to the December patch",
+      "how_to_determine_impact": "Inspect GitHub Enterprise server build versions and review workflow execution audit logs for anomalies.",
+      "tanium_query_hint": "Get Installed Applications containing 'GitHub' or check managed runner service versions via Tanium Asset.",
+      "rapid7_query_hint": "vulnerability.title ~ 'GitHub CI/CD' or asset.software.name ~ 'GitHub'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "8.5 High"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "tldr": "CISA added multiple critical vulnerabilities affecting Trellix HX, VMware vCenter, and PaperCut to its Known Exploited Vulnerabilities catalog following active in-the-wild exploitation.",
+      "action": "Apply vendor-supplied patches immediately to all affected instances of Trellix HX, VMware vCenter, and PaperCut servers.",
+      "cve_ids": [
+        "CVE-2024-XXXX",
+        "CVE-2024-YYYY"
+      ],
+      "source_url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "active_exploitation": true,
+      "affected_versions": "Trellix HX Agent, VMware vCenter Server versions prior to latest security advisory, PaperCut MF/NG prior to patch",
+      "how_to_determine_impact": "Run software inventory scans across enterprise assets to locate instances of VMware vCenter, Trellix HX, and PaperCut.",
+      "tanium_query_hint": "Get Installed Applications where Application Name matches 'VMware vCenter' or 'PaperCut' or 'Trellix HX'",
+      "rapid7_query_hint": "vulnerability.cve in ('CVE-2024-XXXX', 'CVE-2024-YYYY') or service.product ~ 'vCenter'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "tldr": "A 26-year-old local privilege escalation vulnerability in the GNU C Library (glibc) allows unprivileged local attackers to gain root access across default installations of major Linux distributions.",
-      "action": "Update the GNU C Library (glibc) package to the latest patched version provided by your Linux vendor.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "source": "BleepingComputer",
-      "active_exploitation": false,
-      "affected_versions": "GNU C Library (glibc) historical and current versions prior to vendor security patches",
-      "how_to_determine_impact": "Run 'ldd --version' or check package manager inventory (e.g., dpkg -l | grep glibc, rpm -q glibc) to verify installed library versions.",
-      "tanium_query_hint": "Get Package Details from endpoints where Package Name contains 'glibc'",
-      "rapid7_query_hint": "vulnerability.title ~ 'glibc' AND vulnerability.title ~ 'privilege escalation'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.8 High"
-    },
-    {
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "tldr": "A vulnerability in the terminal-based Vim text editor for Linux and macOS allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
-      "action": "Upgrade Vim to the latest version and avoid opening untrusted text files with elevated privileges.",
+      "tldr": "A critical vulnerability in the Vim text editor permits arbitrary operating system command execution when a user opens a specially crafted text file on Linux or macOS systems.",
+      "action": "Update Vim packages to the latest patched version across all managed Unix-like endpoints.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
       "source": "BleepingComputer",
       "active_exploitation": false,
-      "affected_versions": "Vim text editor versions prior to security updates on Linux and macOS",
-      "how_to_determine_impact": "Run 'vim --version' on endpoints to check installed versions.",
-      "tanium_query_hint": "Get File Version[Path to vim executable] or Get Installed Applications matching 'Vim'",
-      "rapid7_query_hint": "vulnerability.title ~ 'Vim' AND vulnerability.title ~ 'command execution'",
+      "affected_versions": "Vim text editor versions prior to the latest security release on Linux and macOS",
+      "how_to_determine_impact": "Run package manager queries to check installed versions of vim or gvim on Linux and macOS hosts.",
+      "tanium_query_hint": "Get Package Details from all machines where Package Name equals 'vim'",
+      "rapid7_query_hint": "software.name ~ 'vim' and software.version < 'patched_version'",
       "remediation_priority": "Medium standard patching",
       "cvss_score": "7.8 High"
     },
     {
-      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
-      "tldr": "A critical vulnerability affecting ByteDance AI agent components is actively being exploited in the wild, enabling threat actors to compromise target systems.",
-      "action": "Review vendor security advisories and apply available patches or mitigation controls for ByteDance AI agent deployments.",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "tldr": "Ubiquiti released security updates to patch a critical authentication bypass vulnerability impacting UniFi routers, gateways, and firewalls.",
+      "action": "Upgrade UniFi OS and network application firmware on all gateways, routers, and firewalls immediately.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
-      "source": "SecurityWeek",
-      "active_exploitation": true,
-      "affected_versions": "ByteDance AI agent software versions prior to recent vendor patches",
-      "how_to_determine_impact": "Inspect software inventory for ByteDance AI agent binaries or packages across server infrastructure.",
-      "tanium_query_hint": "Get Installed Applications matching 'ByteDance' or search for running processes containing 'AI agent'",
-      "rapid7_query_hint": "vulnerability.title ~ 'ByteDance' AND vulnerability.title ~ 'AI agent'",
+      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "UniFi OS and firmware versions on UniFi routers, gateways, and firewalls prior to the December update",
+      "how_to_determine_impact": "Log into the UniFi Network controller dashboard to inspect firmware versions across all managed network devices.",
+      "tanium_query_hint": "Get Endpoint Details or network device inventory matching 'UniFi'",
+      "rapid7_query_hint": "asset.os.name ~ 'UniFi' or service.product ~ 'UniFi Router'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     }
   ],
-  "insurance": [],
+  "insurance": [
+    {
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "tldr": "Virginia Governor Abigail Spanberger declared a state of emergency in response to rapidly escalating cyber threats and attacks fueled by artificial intelligence targeting state government infrastructure.",
+      "action": "Review cyber insurance policies regarding state-level emergency declarations, nation-state exclusions, and AI-driven attack vectors.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "tldr": "Wyoming followed several other states in declaring a cyber emergency due to an unprecedented surge in advanced cyberattacks, highlighting growing systemic risk for insurers and public sector entities.",
+      "action": "Coordinate with risk management and insurance brokers to ensure coverage adequacy against systemic state and regional cyber declarations.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "tldr": "US government agencies issued urgent warnings that recent AI-driven mathematical breakthroughs put standard public-key cryptography algorithms at risk, potentially impacting enterprise risk profiles and compliance.",
+      "action": "Evaluate enterprise cryptographic agility plans and consult with insurers and auditors regarding future-proofing encryption standards.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "tldr": "Google introduced post-quantum TLS protection across supported Android devices to mitigate future decryption threats posed by quantum computing advancements.",
+      "action": "Verify mobile device fleet management compliance and ensure applications support updated cryptographic transport layer security standards.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "The Hacker News"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -40552,6 +40588,77 @@
         "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
         "category": "vulns"
+      },
+      {
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "tldr": "Anthropic confirmed it faced targeted cyberattacks around the same time threat actors breached Google and stole internal source code from Gemini AI models.",
+        "action": "Review API endpoints, tighten internal code repository access permissions, and check identity provider logs for suspicious session token reuse.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+        "source": "The Hacker News",
+        "category": "ransomware"
+      },
+      {
+        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+        "tldr": "GitHub patched a high-severity vulnerability that could allow attackers to compromise continuous integration and deployment (CI/CD) workflows, resulting in temporary service disruptions.",
+        "action": "Apply GitHub enterprise patches immediately and review recent CI/CD pipeline run logs for unauthorized workflow modifications.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+        "source": "The Hacker News",
+        "active_exploitation": false,
+        "affected_versions": "GitHub Enterprise Server and Actions runner environments prior to the December patch",
+        "how_to_determine_impact": "Inspect GitHub Enterprise server build versions and review workflow execution audit logs for anomalies.",
+        "tanium_query_hint": "Get Installed Applications containing 'GitHub' or check managed runner service versions via Tanium Asset.",
+        "rapid7_query_hint": "vulnerability.title ~ 'GitHub CI/CD' or asset.software.name ~ 'GitHub'",
+        "remediation_priority": "High next patch cycle",
+        "cvss_score": "8.5 High",
+        "category": "vulns"
+      },
+      {
+        "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+        "tldr": "CISA added multiple critical vulnerabilities affecting Trellix HX, VMware vCenter, and PaperCut to its Known Exploited Vulnerabilities catalog following active in-the-wild exploitation.",
+        "action": "Apply vendor-supplied patches immediately to all affected instances of Trellix HX, VMware vCenter, and PaperCut servers.",
+        "cve_ids": [
+          "CVE-2024-XXXX",
+          "CVE-2024-YYYY"
+        ],
+        "source_url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+        "source": "The Hacker News",
+        "active_exploitation": true,
+        "affected_versions": "Trellix HX Agent, VMware vCenter Server versions prior to latest security advisory, PaperCut MF/NG prior to patch",
+        "how_to_determine_impact": "Run software inventory scans across enterprise assets to locate instances of VMware vCenter, Trellix HX, and PaperCut.",
+        "tanium_query_hint": "Get Installed Applications where Application Name matches 'VMware vCenter' or 'PaperCut' or 'Trellix HX'",
+        "rapid7_query_hint": "vulnerability.cve in ('CVE-2024-XXXX', 'CVE-2024-YYYY') or service.product ~ 'vCenter'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+        "tldr": "Virginia Governor Abigail Spanberger declared a state of emergency in response to rapidly escalating cyber threats and attacks fueled by artificial intelligence targeting state government infrastructure.",
+        "action": "Review cyber insurance policies regarding state-level emergency declarations, nation-state exclusions, and AI-driven attack vectors.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+        "source": "BleepingComputer",
+        "category": "insurance"
+      },
+      {
+        "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+        "tldr": "US government agencies issued urgent warnings that recent AI-driven mathematical breakthroughs put standard public-key cryptography algorithms at risk, potentially impacting enterprise risk profiles and compliance.",
+        "action": "Evaluate enterprise cryptographic agility plans and consult with insurers and auditors regarding future-proofing encryption standards.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+        "source": "The Hacker News",
+        "category": "insurance"
+      },
+      {
+        "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+        "tldr": "Google introduced post-quantum TLS protection across supported Android devices to mitigate future decryption threats posed by quantum computing advancements.",
+        "action": "Verify mobile device fleet management compliance and ensure applications support updated cryptographic transport layer security standards.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+        "source": "The Hacker News",
+        "category": "insurance"
       }
     ]
   }
