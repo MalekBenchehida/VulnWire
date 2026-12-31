@@ -1,113 +1,135 @@
 {
   "breaches": [
     {
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "tldr": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. The breach exposes the personal information of millions of guests.",
+      "action": "Review data loss prevention logs, notify affected customers, and enhance monitoring on consumer-facing databases.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "tldr": "Zoho disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack, leading to the exfiltration of customer data.",
+      "action": "Enforce phishing-resistant multi-factor authentication (MFA) across all employee accounts and conduct security awareness retraining.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/zoho-confirms-data-breach-after-compromising-two.html",
+      "source": "The Hacker News"
+    },
+    {
       "title": "Apache Software Foundation discloses breach, resets credentials",
-      "tldr": "The Apache Software Foundation suffered a security breach after attackers gained unauthorized access to internal systems and backups via a public Syncope demo in early December. The organization promptly revoked and reset credentials across affected systems.",
-      "action": "Audit internal service accounts, verify backup integrity, and review access control lists for any publicly exposed demo instances.",
+      "tldr": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident, forcing credential resets.",
+      "action": "Audit internal access logs, rotate all administrative credentials, and verify integrity of internal backups.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "source": "BleepingComputer"
     },
     {
       "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-      "tldr": "Oscar Health experienced a massive data breach affecting 8.1 million individuals, exposing sensitive personal and health insurance information to unauthorized parties.",
-      "action": "Notify affected customers, monitor dark web marketplaces for leaked personally identifiable information (PII), and enforce stricter database access permissions.",
+      "tldr": "Oscar Health suffered a major data breach impacting approximately 8.1 million individuals, exposing sensitive health and personal information.",
+      "action": "Review vendor access, verify data segmentation, and prepare communications for affected users in compliance with regulatory standards.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
       "source": "SecurityWeek"
+    }
+  ],
+  "ransomware": [
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "tldr": "Attackers utilizing variants of the SynkLoader malware in fake IT support campaigns rapidly exfiltrated over 43GB of sensitive corporate data to external cloud storage within 80 minutes.",
+      "action": "Monitor for anomalous outbound cloud data transfers and restrict unauthorized remote support tools.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer"
     },
     {
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "tldr": "Tax preparation service ezTaxReturn disclosed a data breach that exposed sensitive tax and personal information belonging to approximately 2.6 million customers.",
-      "action": "Conduct an emergency forensic review of web applications and database layers, and offer credit monitoring to impacted users.",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "tldr": "ZeroTier disclosed a security breach linked to a suspected zero-day vulnerability, prompting the vendor to strongly urge users to recreate their software-defined networks.",
+      "action": "Recreate affected ZeroTier networks and update client software to the latest secure versions immediately.",
       "cve_ids": [],
-      "source_url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "tldr": "Google confirmed that threat actors stole proprietary code related to the Gemini 4 AI model during a sophisticated cyberattack executed on Christmas Day.",
-      "action": "Review source code repository access logs, enforce hardware-backed multi-factor authentication (MFA) for all internal developers, and audit Git repository permissions.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
       "source": "The Hacker News"
-    }
-  ],
-  "ransomware": [],
-  "vulns": [
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "tldr": "A critical remote code execution vulnerability in ByteDance's open-source AI agent project, UI-TARS, is actively exploited by unauthenticated attackers to execute arbitrary system commands.",
-      "action": "Immediately apply available vendor patches or isolate internet-exposed UI-TARS agent instances until updated.",
-      "cve_ids": [
-        "CVE-2026-81735"
-      ],
-      "source_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "ByteDance UI-TARS open-source AI agent project prior to the security patch",
-      "how_to_determine_impact": "Inspect software inventory for UI-TARS deployments and check network listening ports for exposed web interfaces.",
-      "tanium_query_hint": "Get Installed Applications containing 'UI-TARS'",
-      "rapid7_query_hint": "vulnerability.title ~ 'UI-TARS' OR vulnerability.cve = 'CVE-2026-81735'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
     },
     {
-      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-      "tldr": "PaperCut released emergency updates for its NG and MF print management software to fix seven vulnerabilities, some of which are actively targeted in zero-day attacks against internet-facing servers.",
-      "action": "Apply the latest security patches for PaperCut NG and MF immediately and ensure print servers are not directly exposed to the public internet.",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "tldr": "AI-assisted threat actors leveraged the HaloPSA ticket API for reconnaissance and unauthorized access weeks prior to the public disclosure of the Halo2Shell vulnerability.",
+      "action": "Review API access keys for HaloPSA, check access logs for unusual API activity, and apply relevant patches.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-      "source": "BleepingComputer",
-      "active_exploitation": true,
-      "affected_versions": "PaperCut NG and MF print management software versions prior to the latest security patch",
-      "how_to_determine_impact": "Review asset inventory for PaperCut NG/MF installations and verify if the application is accessible from external IPs.",
-      "tanium_query_hint": "Get Installed Applications containing 'PaperCut'",
-      "rapid7_query_hint": "vulnerability.title ~ 'PaperCut'",
-      "remediation_priority": "Emergency out-of-band",
-      "cvss_score": "9.8 Critical"
+      "source_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News"
     },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "tldr": "Ubiquiti addressed a critical authentication bypass vulnerability affecting UniFi routers, gateways, and firewalls, which could allow unauthorized administrative access if exploited.",
-      "action": "Update firmware on all deployed UniFi routers, gateways, and firewalls to the latest available vendor release.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "Ubiquiti UniFi Routers, Gateways, and Firewalls running unpatched firmware versions",
-      "how_to_determine_impact": "Query network management tools to list UniFi hardware model numbers and current firmware versions.",
-      "tanium_query_hint": "Get Network Devices where Manufacturer matches 'Ubiquiti'",
-      "rapid7_query_hint": "plugin.id = 'ubiquiti' OR vulnerability.title ~ 'UniFi'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.8 High"
-    },
-    {
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "tldr": "A 26-year-old local privilege escalation vulnerability in the GNU C Library (glibc) allows unprivileged local attackers to gain root access on default installations of major Linux distributions.",
-      "action": "Update the GNU C Library (glibc) package across all enterprise Linux servers to the latest patched version provided by your vendor.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "source": "BleepingComputer",
-      "active_exploitation": false,
-      "affected_versions": "GNU C Library (glibc) across default installations of major Linux distributions spanning decades",
-      "how_to_determine_impact": "Run package manager queries (e.g., rpm -q glibc or dpkg -l libc6) to verify installed glibc package versions across Linux fleets.",
-      "tanium_query_hint": "Get Package Details['glibc'] or Get Package Details['libc6']",
-      "rapid7_query_hint": "vulnerability.title ~ 'glibc'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "7.8 High"
-    }
-  ],
-  "insurance": [
     {
       "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
-      "tldr": "Wyoming has declared a state of cyber emergency, becoming the fourth US state to do so in December amid an escalating wave of sophisticated cyberattacks and infrastructure threats, potentially impacting public sector risk profiles and cyber insurance mechanisms.",
-      "action": "Review public sector and municipal cyber insurance policy limits, incident response SLAs, and state-mandated reporting requirements.",
+      "tldr": "Wyoming became the fourth US state to declare a state-wide cyber emergency in December, highlighting an escalation in coordinated ransomware and extortion activities.",
+      "action": "Review incident response plans, test offline backups, and verify endpoint detection coverage across all government and municipal systems.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
       "source": "SecurityWeek"
     }
   ],
+  "vulns": [
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "tldr": "Ubiquiti patched a critical authentication bypass vulnerability affecting UniFi routers, gateways, and firewalls, which could allow unauthenticated attackers to take control of devices.",
+      "action": "Apply firmware updates to all affected UniFi network hardware immediately.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "active_exploitation": false,
+      "affected_versions": "Ubiquiti UniFi OS and firmware versions prior to the latest security patches",
+      "how_to_determine_impact": "Check device management interfaces or UniFi Network Controller inventory to identify running firmware versions.",
+      "tanium_query_hint": "Get Installed Applications matching 'UniFi' or query network device firmware version via SNMP/API sensor.",
+      "rapid7_query_hint": "vulnerability.title ~ 'Ubiquiti' AND vulnerability.title ~ 'Authentication Bypass'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "tldr": "A 26-year-old local privilege escalation vulnerability in the GNU C Library (glibc) allows unprivileged local attackers to gain root access across default installations of major Linux distributions.",
+      "action": "Update the GNU C Library (glibc) package to the latest patched version provided by your Linux vendor.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "source": "BleepingComputer",
+      "active_exploitation": false,
+      "affected_versions": "GNU C Library (glibc) historical and current versions prior to vendor security patches",
+      "how_to_determine_impact": "Run 'ldd --version' or check package manager inventory (e.g., dpkg -l | grep glibc, rpm -q glibc) to verify installed library versions.",
+      "tanium_query_hint": "Get Package Details from endpoints where Package Name contains 'glibc'",
+      "rapid7_query_hint": "vulnerability.title ~ 'glibc' AND vulnerability.title ~ 'privilege escalation'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "8.8 High"
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "tldr": "A vulnerability in the terminal-based Vim text editor for Linux and macOS allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
+      "action": "Upgrade Vim to the latest version and avoid opening untrusted text files with elevated privileges.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "active_exploitation": false,
+      "affected_versions": "Vim text editor versions prior to security updates on Linux and macOS",
+      "how_to_determine_impact": "Run 'vim --version' on endpoints to check installed versions.",
+      "tanium_query_hint": "Get File Version[Path to vim executable] or Get Installed Applications matching 'Vim'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Vim' AND vulnerability.title ~ 'command execution'",
+      "remediation_priority": "Medium standard patching",
+      "cvss_score": "7.8 High"
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "tldr": "A critical vulnerability affecting ByteDance AI agent components is actively being exploited in the wild, enabling threat actors to compromise target systems.",
+      "action": "Review vendor security advisories and apply available patches or mitigation controls for ByteDance AI agent deployments.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "ByteDance AI agent software versions prior to recent vendor patches",
+      "how_to_determine_impact": "Inspect software inventory for ByteDance AI agent binaries or packages across server infrastructure.",
+      "tanium_query_hint": "Get Installed Applications matching 'ByteDance' or search for running processes containing 'AI agent'",
+      "rapid7_query_hint": "vulnerability.title ~ 'ByteDance' AND vulnerability.title ~ 'AI agent'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    }
+  ],
+  "insurance": [],
   "history": {
     "2026-06-22": [
       {
@@ -40453,6 +40475,83 @@
         "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
         "source": "SecurityWeek",
         "category": "insurance"
+      },
+      {
+        "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "tldr": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. The breach exposes the personal information of millions of guests.",
+        "action": "Review data loss prevention logs, notify affected customers, and enhance monitoring on consumer-facing databases.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "source": "BleepingComputer",
+        "category": "breaches"
+      },
+      {
+        "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+        "tldr": "Zoho disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack, leading to the exfiltration of customer data.",
+        "action": "Enforce phishing-resistant multi-factor authentication (MFA) across all employee accounts and conduct security awareness retraining.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/zoho-confirms-data-breach-after-compromising-two.html",
+        "source": "The Hacker News",
+        "category": "breaches"
+      },
+      {
+        "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+        "tldr": "Attackers utilizing variants of the SynkLoader malware in fake IT support campaigns rapidly exfiltrated over 43GB of sensitive corporate data to external cloud storage within 80 minutes.",
+        "action": "Monitor for anomalous outbound cloud data transfers and restrict unauthorized remote support tools.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+        "source": "BleepingComputer",
+        "category": "ransomware"
+      },
+      {
+        "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+        "tldr": "ZeroTier disclosed a security breach linked to a suspected zero-day vulnerability, prompting the vendor to strongly urge users to recreate their software-defined networks.",
+        "action": "Recreate affected ZeroTier networks and update client software to the latest secure versions immediately.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+        "source": "The Hacker News",
+        "category": "ransomware"
+      },
+      {
+        "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+        "tldr": "AI-assisted threat actors leveraged the HaloPSA ticket API for reconnaissance and unauthorized access weeks prior to the public disclosure of the Halo2Shell vulnerability.",
+        "action": "Review API access keys for HaloPSA, check access logs for unusual API activity, and apply relevant patches.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+        "source": "The Hacker News",
+        "category": "ransomware"
+      },
+      {
+        "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+        "tldr": "A vulnerability in the terminal-based Vim text editor for Linux and macOS allows attackers to execute arbitrary operating system commands when users open specially crafted text files.",
+        "action": "Upgrade Vim to the latest version and avoid opening untrusted text files with elevated privileges.",
+        "cve_ids": [],
+        "source_url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "source": "BleepingComputer",
+        "active_exploitation": false,
+        "affected_versions": "Vim text editor versions prior to security updates on Linux and macOS",
+        "how_to_determine_impact": "Run 'vim --version' on endpoints to check installed versions.",
+        "tanium_query_hint": "Get File Version[Path to vim executable] or Get Installed Applications matching 'Vim'",
+        "rapid7_query_hint": "vulnerability.title ~ 'Vim' AND vulnerability.title ~ 'command execution'",
+        "remediation_priority": "Medium standard patching",
+        "cvss_score": "7.8 High",
+        "category": "vulns"
+      },
+      {
+        "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+        "tldr": "A critical vulnerability affecting ByteDance AI agent components is actively being exploited in the wild, enabling threat actors to compromise target systems.",
+        "action": "Review vendor security advisories and apply available patches or mitigation controls for ByteDance AI agent deployments.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "ByteDance AI agent software versions prior to recent vendor patches",
+        "how_to_determine_impact": "Inspect software inventory for ByteDance AI agent binaries or packages across server infrastructure.",
+        "tanium_query_hint": "Get Installed Applications matching 'ByteDance' or search for running processes containing 'AI agent'",
+        "rapid7_query_hint": "vulnerability.title ~ 'ByteDance' AND vulnerability.title ~ 'AI agent'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
       }
     ]
   }
