@@ -2,32 +2,32 @@
   "breaches": [
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-      "tldr": "Foxit has confirmed a security breach affecting its admin console. The company has urged Microsoft Entra users to immediately revoke app secrets to prevent unauthorized access.",
-      "action": "Review and revoke any exposed app secrets within Microsoft Entra ID connected to Foxit services.",
+      "tldr": "Foxit confirmed an administrative console breach affecting their systems. Organizations utilizing Microsoft Entra integration are advised to immediately revoke existing app secrets to prevent unauthorized access.",
+      "action": "Audit Microsoft Entra tenant integrations for Foxit applications and revoke any compromised app secrets or API tokens immediately.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "source": "The Hacker News"
     },
     {
       "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "tldr": "A security breach at Zapier has exposed customer records. The incident may have also compromised critical API keys and access tokens.",
-      "action": "Audit and rotate all API keys, webhook secrets, and access tokens associated with Zapier integrations.",
+      "tldr": "Zapier experienced a data breach exposing core customer records, with potential compromise extending to sensitive API keys and access tokens. Affected users must rotate their authentication tokens and review connected integrations.",
+      "action": "Identify and rotate all API keys, access tokens, and connected webhook secrets associated with Zapier accounts.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "source": "The Hacker News"
     },
     {
       "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "tldr": "Nearly 9 million guest email addresses and personal information from Vail Resorts' systems were leaked after the Inception extortion gang published stolen data.",
-      "action": "Notify potentially impacted customers and review internal access controls and third-party data repositories.",
+      "tldr": "Nearly 9 million guest records from Vail Resorts systems were leaked online after the Inception extortion gang published stolen customer information. The exposed data includes email addresses and potentially other sensitive customer details.",
+      "action": "Alert impacted customers, monitor for credential stuffing attacks leveraging the leaked email addresses, and review internal access logs.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "source": "BleepingComputer"
     },
     {
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "tldr": "Zoho disclosed a data breach following a social engineering attack that compromised the work accounts of two employees, leading to customer data exfiltration.",
-      "action": "Enforce phishing-resistant multi-factor authentication (MFA) across all employee accounts and review recent login anomalies.",
+      "title": "Zoho Confirms Data Breach After Hackers Compromise Employee Accounts",
+      "tldr": "Zoho suffered a data breach after threat actors successfully compromised two employee work accounts via a targeted social engineering campaign. Customer data was exfiltrated during the incident.",
+      "action": "Review email access logs for anomalous behavior, enforce phishing-resistant MFA across all corporate accounts, and monitor for downstream phishing.",
       "cve_ids": [],
       "source_url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
       "source": "BleepingComputer"
@@ -35,77 +35,134 @@
   ],
   "ransomware": [
     {
-      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "tldr": "The Inception extortion group has published stolen data containing personal info of nearly 9 million Vail Resorts guests following a successful network breach.",
-      "action": "Monitor dark web intelligence for leaked corporate credentials and ensure robust endpoint detection and response (EDR) coverage.",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "tldr": "A comprehensive security roundup highlights emerging threats including AI-driven ransomware campaigns capable of automating target discovery and encryption routines without human intervention.",
+      "action": "Ensure offline immutable backups are tested regularly and review endpoint detection configurations for automated behavior anomalous to standard administrator tooling.",
       "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "source_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record-openSSH.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "tldr": "ZeroTier disclosed a security breach linked to a suspected zero-day vulnerability affecting their infrastructure. Users are strongly urged to recreate their software-defined networks to maintain security.",
+      "action": "Evaluate ZeroTier network memberships, recreate sensitive virtual networks, and review access control lists.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "tldr": "Attackers utilizing variants of the SynkLoader malware during fake IT support operations rapidly exfiltrated over 43GB of sensitive corporate data to cloud storage providers within 80 minutes.",
+      "action": "Implement Data Loss Prevention (DLP) controls to monitor and block unauthorized mass data uploads to consumer cloud storage destinations.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Apache Software Foundation Discloses Breach, Resets Credentials",
+      "tldr": "The Apache Software Foundation suffered a security breach in early December where attackers gained unauthorized access to internal systems and backup data, prompting an immediate credential reset.",
+      "action": "Force credential resets across affected internal developer infrastructure and verify integrity of software build pipelines.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
       "source": "BleepingComputer"
     }
   ],
   "vulns": [
     {
       "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "tldr": "CISA has issued an emergency directive ordering federal agencies to patch HaloPSA by January 3 due to active exploitation in the wild.",
-      "action": "Immediately apply the latest security patches provided by HaloPSA to all instances.",
+      "tldr": "CISA has added a critical vulnerability affecting HaloPSA to its Known Exploited Vulnerabilities catalog, mandating immediate patching by federal agencies due to active in-the-wild exploitation.",
+      "action": "Apply the latest vendor patches for HaloPSA immediately and audit system logs for signs of unauthorized access.",
       "cve_ids": [],
       "source_url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
       "source": "The Hacker News",
       "active_exploitation": true,
-      "affected_versions": "HaloPSA versions prior to the January 2027 patch release",
-      "how_to_determine_impact": "Inventory all internal and external HaloPSA deployments and check build/version numbers in the administration dashboard.",
-      "tanium_query_hint": "Get Installed Applications containing 'HaloPSA'",
+      "affected_versions": "HaloPSA versions prior to the January 2027 advisory patch",
+      "how_to_determine_impact": "Query software inventory systems for HaloPSA installations and check build version metadata within the administration console.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'HaloPSA'",
       "rapid7_query_hint": "vulnerability.title ~ 'HaloPSA'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
     },
     {
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-      "tldr": "GitHub implemented a rapid fix for a high-risk security flaw that could allow attackers to compromise CI/CD workflows, causing temporary disruptions to GitHub Actions.",
-      "action": "Review recent workflow execution logs for unauthorized modifications or unexpected pipeline behaviors.",
-      "cve_ids": [],
-      "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "source": "The Hacker News",
-      "active_exploitation": false,
-      "affected_versions": "GitHub Enterprise Server and cloud-managed workflow components prior to December 2026 patch",
-      "how_to_determine_impact": "Inspect GitHub organization audit logs for abnormal repository changes, workflow modifications, and secret accesses.",
-      "tanium_query_hint": "Get File Version['git']",
-      "rapid7_query_hint": "vulnerability.title ~ 'GitHub Actions'",
-      "remediation_priority": "High next patch cycle",
-      "cvss_score": "8.5 High"
-    },
-    {
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "tldr": "A vulnerability in the terminal-based Vim text editor allows attackers to execute arbitrary operating system commands when users open specially crafted text files on Linux and macOS.",
-      "action": "Update Vim to the latest patched version across all Unix-like systems and avoid opening untrusted text files.",
-      "cve_ids": [],
-      "source_url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "source": "BleepingComputer",
-      "active_exploitation": false,
-      "affected_versions": "Vim versions prior to latest security release on Linux and macOS",
-      "how_to_determine_impact": "Query endpoint software inventory for installed Vim packages and check version numbers.",
-      "tanium_query_hint": "Get Installed Applications containing 'vim'",
-      "rapid7_query_hint": "software.name ~ 'vim'",
-      "remediation_priority": "Medium standard patching",
-      "cvss_score": "7.8 High"
-    },
-    {
       "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
-      "tldr": "Security researchers and vendors have flagged a third VMware vCenter vulnerability being actively exploited in the wild within a two-month span.",
-      "action": "Apply the latest VMware security patches immediately and restrict management interface access to trusted networks.",
+      "tldr": "Security researchers and vendors have flagged a critical VMware vCenter Server vulnerability being actively exploited in the wild, marking the third such flaw within a two-month timeframe.",
+      "action": "Apply official VMware patches immediately and restrict vCenter management network access to trusted administrative segments.",
       "cve_ids": [],
       "source_url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
       "source": "SecurityWeek",
       "active_exploitation": true,
-      "affected_versions": "VMware vCenter Server versions prior to recent vendor advisory patches",
-      "how_to_determine_impact": "Enumerate all vCenter Server instances in the infrastructure and verify build versions via the vSphere Client.",
-      "tanium_query_hint": "Get Installed Applications containing 'VMware vCenter'",
+      "affected_versions": "VMware vCenter Server versions 7.0 and 8.0 prior to latest patches",
+      "how_to_determine_impact": "Inspect VMware vCenter build numbers via the vSphere Client or by querying the vCenter appliance management interface (VAMI).",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'VMware vCenter'",
       "rapid7_query_hint": "vulnerability.title ~ 'VMware vCenter'",
       "remediation_priority": "Emergency out-of-band",
       "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "tldr": "A critical vulnerability impacting ByteDance AI agent frameworks is being actively targeted and exploited in malicious attacks in the wild.",
+      "action": "Review deployment parameters of AI agent instances, apply vendor-supplied updates, and isolate affected services from external networks if patches are unavailable.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "source": "SecurityWeek",
+      "active_exploitation": true,
+      "affected_versions": "ByteDance AI agent packages prior to latest security release",
+      "how_to_determine_impact": "Audit asset inventories for running ByteDance AI agent containers or packages using package management inspection scripts.",
+      "tanium_query_hint": "Get Process Details where Name contains 'bytedance' or 'ai-agent'",
+      "rapid7_query_hint": "vulnerability.title ~ 'ByteDance'",
+      "remediation_priority": "Emergency out-of-band",
+      "cvss_score": "9.8 Critical"
+    },
+    {
+      "title": "New Vim Flaw Allows Linux, macOS Command Execution When Opening Files",
+      "tldr": "A security vulnerability discovered in the terminal-based Vim text editor for Linux and Unix-like operating systems permits attackers to achieve arbitrary OS command execution when a user opens a specially crafted text file.",
+      "action": "Update Vim packages across all managed Linux and macOS endpoints to the latest secure version.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/new-vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "active_exploitation": false,
+      "affected_versions": "Vim text editor versions prior to latest security patch across Linux and macOS",
+      "how_to_determine_impact": "Run package manager queries (e.g., dpkg -l vim, rpm -qa | grep vim) to identify vulnerable package versions across host inventories.",
+      "tanium_query_hint": "Get Installed Applications with Software Name contains 'vim'",
+      "rapid7_query_hint": "vulnerability.title ~ 'Vim'",
+      "remediation_priority": "High next patch cycle",
+      "cvss_score": "7.8 High"
     }
   ],
-  "insurance": [],
+  "insurance": [
+    {
+      "title": "Virginia Declares State of Emergency Over Escalating AI Cyberattacks",
+      "tldr": "Virginia Governor Abigail Spanberger declared a state of emergency in response to an escalation of sophisticated cyberthreats and attacks targeting state infrastructure, increasingly augmented by artificial intelligence.",
+      "action": "Review public sector compliance requirements, evaluate cyber insurance policy coverage thresholds regarding state-of-emergency declarations, and reinforce multi-layered defense postures.",
+      "cve_ids": [],
+      "source_url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "tldr": "Wyoming followed multiple other states in declaring a cyber emergency due to mounting security incidents, emphasizing the increasing systemic risk facing government networks and the corresponding pressure on municipal insurance pools.",
+      "action": "Verify municipal and state contractor risk management frameworks, ensure incident response retainers are active, and check policy clauses concerning systemic emergency events.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "tldr": "The US government issued warnings regarding cryptographic algorithms at risk from mathematical breakthroughs by AI labs, which could impact compliance certifications required by cyber insurance underwriters.",
+      "action": "Inventory cryptographic assets, begin migration planning toward post-quantum resistant algorithms, and consult with insurance providers regarding cryptography compliance mandates.",
+      "cve_ids": [],
+      "source_url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "tldr": "Enterprise security strategies are shifting from traditional raw vulnerability counts to autonomous pentesting and proof-of-exploit validation, directly influencing how cyber insurance risk assessments are performed.",
+      "action": "Incorporate automated exploit validation tools into vulnerability management workflows to demonstrate active risk reduction to insurance auditors.",
+      "cve_ids": [],
+      "source_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "source": "The Hacker News"
+    }
+  ],
   "history": {
     "2026-06-22": [
       {
@@ -40832,6 +40889,49 @@
         "remediation_priority": "Emergency out-of-band",
         "cvss_score": "9.8 Critical",
         "category": "vulns"
+      },
+      {
+        "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+        "tldr": "A comprehensive security roundup highlights emerging threats including AI-driven ransomware campaigns capable of automating target discovery and encryption routines without human intervention.",
+        "action": "Ensure offline immutable backups are tested regularly and review endpoint detection configurations for automated behavior anomalous to standard administrator tooling.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record-openSSH.html",
+        "source": "The Hacker News",
+        "category": "ransomware"
+      },
+      {
+        "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+        "tldr": "A critical vulnerability impacting ByteDance AI agent frameworks is being actively targeted and exploited in malicious attacks in the wild.",
+        "action": "Review deployment parameters of AI agent instances, apply vendor-supplied updates, and isolate affected services from external networks if patches are unavailable.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+        "source": "SecurityWeek",
+        "active_exploitation": true,
+        "affected_versions": "ByteDance AI agent packages prior to latest security release",
+        "how_to_determine_impact": "Audit asset inventories for running ByteDance AI agent containers or packages using package management inspection scripts.",
+        "tanium_query_hint": "Get Process Details where Name contains 'bytedance' or 'ai-agent'",
+        "rapid7_query_hint": "vulnerability.title ~ 'ByteDance'",
+        "remediation_priority": "Emergency out-of-band",
+        "cvss_score": "9.8 Critical",
+        "category": "vulns"
+      },
+      {
+        "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+        "tldr": "The US government issued warnings regarding cryptographic algorithms at risk from mathematical breakthroughs by AI labs, which could impact compliance certifications required by cyber insurance underwriters.",
+        "action": "Inventory cryptographic assets, begin migration planning toward post-quantum resistant algorithms, and consult with insurance providers regarding cryptography compliance mandates.",
+        "cve_ids": [],
+        "source_url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+        "source": "SecurityWeek",
+        "category": "insurance"
+      },
+      {
+        "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+        "tldr": "Enterprise security strategies are shifting from traditional raw vulnerability counts to autonomous pentesting and proof-of-exploit validation, directly influencing how cyber insurance risk assessments are performed.",
+        "action": "Incorporate automated exploit validation tools into vulnerability management workflows to demonstrate active risk reduction to insurance auditors.",
+        "cve_ids": [],
+        "source_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+        "source": "The Hacker News",
+        "category": "insurance"
       }
     ]
   }
